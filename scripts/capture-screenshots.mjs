@@ -34,7 +34,7 @@ if (!targets.length) {
   process.exit(1);
 }
 
-const BLOCK_PAGE = /acesso negado|access denied|anubis|just a moment|checking your browser|request cannot be processed|request was blocked|attention required/i;
+const BLOCK_PAGE = /acesso negado|access denied|anubis|just a moment|checking your browser|request cannot be processed|request was blocked|attention required|verificação de segurança|verificación de seguridad|security verification|verify you are human|confirme que é humano/i;
 async function isBlocked(page) {
   const text = await page.locator('body').innerText({ timeout: 3000 }).catch(() => '');
   return text.length < 2000 && BLOCK_PAGE.test(text);
@@ -81,6 +81,17 @@ for (const id of targets) {
         }
       }
     }
+    // Fecha pop-ups (pedido de doação, newsletter): Esc e, se sobrar, um botão de fechar visível.
+    // Alguns aparecem segundos depois de a página carregar.
+    await page.waitForTimeout(3000);
+    await page.keyboard.press('Escape').catch(() => {});
+    for (const target of await page.locator('[aria-label*="close" i], [aria-label*="fechar" i], [aria-label*="cerrar" i], :text-is("×"), :text-is("✕"), .close, .modal-close, .popup-close').all()) {
+      if (await target.isVisible().catch(() => false)) {
+        await target.click({ timeout: 2000 }).catch(() => {});
+        break;
+      }
+    }
+    await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(500);
     const shot = await page.screenshot({ type: 'png' });
 

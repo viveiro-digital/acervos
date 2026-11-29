@@ -49,3 +49,13 @@ pending:
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: museu-virtual-origens.jpg
+  page: https://www.museuvirtualorigens.com.br/
+  width: 980
+  height: 665
+screen:
+  file: museu-virtual-origens-detail.jpg
+  page: https://www.museuvirtualorigens.com.br/
+  width: 1280
+  height: 875

@@ -56,3 +56,13 @@ pending:
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: imagoteca-paraguay.jpg
+  page: https://imagoteca.com.py/
+  width: 980
+  height: 665
+screen:
+  file: imagoteca-paraguay-detail.jpg
+  page: https://imagoteca.com.py/
+  width: 1280
+  height: 875

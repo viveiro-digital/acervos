@@ -65,7 +65,7 @@ for (const f of files) {
   if (r.status === 'publicado') {
     if (r.sample?.url && r.site && r.sample.url.replace(/\/$/, '') === r.site.replace(/\/$/, ''))
       warn(file, 'a amostra é a página inicial do site; prefira um item específico');
-    if (!r.cover) warn(file, 'entrada publicada sem cover: o card mostra só o nome');
+    if (!r.cover) err(file, 'entrada publicada sem cover: sem imagem, fica como rascunho');
   }
 }
 
