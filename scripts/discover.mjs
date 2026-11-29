@@ -26,7 +26,7 @@ const opt = (name, fallback) => (args.includes(`--${name}`) ? args[args.indexOf(
 const LIMIT = Number(opt('limit', 200));
 const SEEDS_ONLY = args.includes('--seeds-only');
 const OUT = '.discovery';
-const UA = 'acervos-digitais-discovery/1.0 (+https://github.com/viveiro-digital/acervos-digitais)';
+const UA = 'acervos-discovery/1.0 (+https://github.com/viveiro-digital/acervos)';
 
 const COUNTRIES = ['BR', 'AR', 'CL', 'MX', 'BO', 'CO', 'CR', 'CU', 'DO', 'EC', 'GT', 'HN', 'HT', 'NI', 'PA', 'PE', 'PR', 'PY', 'SV', 'UY', 'VE'];
 const CLASSES = {

@@ -11,11 +11,11 @@ export const siteConfig = {
   locale: 'pt-BR',
   analytics: {
     id: 'G-ZWH8XGYVVG',
-    site: 'https://viveiro-digital.github.io/acervos-digitais/',
+    site: 'https://viveiro-digital.github.io/acervos/',
   },
   contactUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScd36uSvVGrMqDMPIS7kQ7NP8kD6Y-TvEVmO4k2Hz90jSF8bQ/viewform',
   contactEmail: 'bibliotecadezines@gmail.com',
-  repoUrl: 'https://github.com/viveiro-digital/acervos-digitais' as string | null,
+  repoUrl: 'https://github.com/viveiro-digital/acervos' as string | null,
   /** Ainda sem site institucional: o link aponta para o repositório de documentação. */
   viveiro: {
     name: 'Viveiro Digital',
