@@ -1,0 +1,57 @@
+id: museu-virtual-amazonida
+name: Museu Virtual do Patrimônio Arqueológico Amazônida
+short_name: Museu Virtual Amazônida
+status: publicado
+axes: [ indigena, territorio ]
+kind: museu
+summary:
+  text: Preservando e compartilhando o patrimônio arqueológico da Amazônia.
+  lang: pt
+  url: https://museuvirtualamazonida.com/
+description: Catálogo online da coleção arqueológica Ubirajara Bentes de Sousa, do Centro Cultural João Fona, em Santarém (PA). Reúne peças de cerâmica das culturas Santarém e Konduri, cada uma com fotografia, nome e dimensões. O site também tem um tour virtual do museu, e outros dois espaços aparecem como "em breve".
+site: https://museuvirtualamazonida.com/
+collection: https://museuvirtualamazonida.com/catalogo-joao-fona/
+sections:
+  - label: Catálogo
+    url: https://museuvirtualamazonida.com/catalog/
+    note: Texto sobre o projeto de curadoria da coleção Ubirajara Bentes de Sousa e entrada para o catálogo das peças.
+place:
+  countries: [ BR ]
+  region: Pará
+  city: Santarém
+languages: [ pt ]
+types: [ objetos, fotografia ]
+themes: [ indigena, territorio ]
+formats: [ imagem ]
+maintainers:
+  kind: nao-informado
+  note: O site apresenta o museu como projeto de difusão científica coordenado por Caroline Arapiun, com equipe multidisciplinar. Diz que tem apoio da Prefeitura de Santarém, e o catálogo vem de projeto contemplado pelo edital da Lei Paulo Gustavo no Pará (Secult/PA). Não informa quem administra o site.
+  source: https://museuvirtualamazonida.com/catalog/
+access:
+  level: abre-direto
+sample:
+  title: Vaso cariátides
+  url: https://museuvirtualamazonida.com/catalogo-joao-fona/
+  seen: A página do catálogo mostra a fotografia de cada peça com título e uma linha descritiva. O Vaso cariátides é descrito como peça da cerâmica pré-colonial da Cultura Tapajônica (ou Santarém).
+sources:
+  - text: Página inicial do museu virtual
+    url: https://museuvirtualamazonida.com/
+  - text: Catálogo da coleção Ubirajara Bentes de Sousa
+    url: https://museuvirtualamazonida.com/catalog/
+  - text: Notícia sobre o lançamento, Portal Amazônia
+    url: https://portalamazonia.com/cultura/santarem-museu-virtual-oeste-pa/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o número total de peças do catálogo.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: museu-virtual-amazonida.jpg
+  page: https://museuvirtualamazonida.com/catalogo-joao-fona/
+  width: 980
+  height: 665
+screen:
+  file: museu-virtual-amazonida-detail.jpg
+  page: https://museuvirtualamazonida.com/catalogo-joao-fona/
+  width: 1280
+  height: 875

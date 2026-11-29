@@ -1,0 +1,68 @@
+id: memorial-penha-de-franca
+name: Memorial Penha de França
+status: publicado
+axes: [ territorio ]
+kind: acervo
+summary:
+  text: O Memorial é um espaço museal localizado no bairro da Penha, na Zona Leste de São Paulo e, após mais de 20 anos de trabalho, o acervo comunitário começa a ser disponibilizado integralmente para população
+  lang: pt
+  url: https://acervo.movimentoculturalpenha.com.br/
+description: O acervo digital reúne fotografias e documentos do bairro da Penha doados por moradores, comerciantes, escritores e pela imprensa local, organizados em cerca de 30 fundos com o nome de cada doador (Hedemir Linguitte, Zilpa Magalhães, Ieda Falzoni e outros) e em coleções temáticas, como as da Gazeta Penhense e da Light and Power. Nos fundos, os documentos foram digitalizados e os originais voltaram às famílias. Cada item traz descrição da imagem, ano ou década estimados e bairro, e o site permite navegar por assunto. O projeto que publicou o acervo no Tainacan se chama Memórias Herdadas.
+site: https://acervo.movimentoculturalpenha.com.br/
+collection: https://acervo.movimentoculturalpenha.com.br/colecoes/
+sections:
+  - label: Fundo Hedemir Linguitte
+    url: https://acervo.movimentoculturalpenha.com.br/hedemir-linguitte/
+    note: O maior fundo do acervo, com 255 itens publicados.
+  - label: Assuntos
+    url: https://acervo.movimentoculturalpenha.com.br/assuntos/
+    note: Navegação do acervo pelos assuntos usados como filtros de pesquisa.
+  - label: História do acervo
+    url: https://acervo.movimentoculturalpenha.com.br/historia-do-acervo/
+    note: Etapas da formação do acervo, de 2002 a 2026, e quem cuidou dele em cada fase.
+place:
+  countries: [ BR ]
+  region: São Paulo
+  city: São Paulo
+languages: [ pt ]
+types: [ fotografia, documentos, jornais ]
+themes: [ cotidiano, territorio ]
+formats: [ imagem, texto ]
+size: "894 itens publicados, segundo a contagem da plataforma Tainacan do site em novembro de 2026."
+maintainers:
+  kind: comunitario
+  name: Movimento Cultural Penha
+  note: O acervo foi formado a partir de 2002 com doações de antigos moradores e comerciantes. Entre 2018 e 2023 o Grupo Ururay catalogou o acervo físico, e desde 2024 o Movimento Cultural Penha tem parte da guarda. A equipe do site lista José Francisco Folco como curador e Mauricio Dias Duarte na coordenação do projeto de acervo.
+  source: https://acervo.movimentoculturalpenha.com.br/sobre-o-projeto/
+access:
+  level: abre-direto
+rights:
+  text: "Os conteúdos pertencem ao Movimento Cultural Penha ou a terceiros que licitamente cederam seu direito de uso; para pessoas físicas, a página indica a licença Creative Commons BY-NC-SA 2.5 Brasil."
+  url: https://acervo.movimentoculturalpenha.com.br/politica-de-acesso-e-uso/
+care: Boa parte das fotos é de famílias do bairro e mostra pessoas identificáveis; o site pede que visitantes comentem as fotos com datas e memórias.
+sample:
+  title: Mulheres posando com vestidos de festa
+  url: https://acervo.movimentoculturalpenha.com.br/fundo-zilpa-magalhaes/mulhere-posando-com-vestidos-de-festa/
+  seen: Foto de estúdio de um grupo de mulheres em vestidos de festa, do Fundo Zilpa Magalhães, com ano estimado de 1962, bairro Penha de França e forma de incorporação por doação.
+sources:
+  - text: Página inicial do acervo digital
+    url: https://acervo.movimentoculturalpenha.com.br/
+  - text: Página "História do acervo"
+    url: https://acervo.movimentoculturalpenha.com.br/historia-do-acervo/
+  - text: Página "Sobre o projeto", com a equipe
+    url: https://acervo.movimentoculturalpenha.com.br/sobre-o-projeto/
+checked_at: "2026-11-29"
+pending:
+  - A página "Sobre o projeto" não informa financiamento.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: memorial-penha-de-franca.jpg
+  page: https://acervo.movimentoculturalpenha.com.br/colecoes/
+  width: 980
+  height: 665
+screen:
+  file: memorial-penha-de-franca-detail.jpg
+  page: https://acervo.movimentoculturalpenha.com.br/colecoes/
+  width: 1280
+  height: 875

@@ -1,0 +1,61 @@
+id: npc-catalogo-de-videos-populares
+name: Catálogo de Vídeos Populares do Núcleo Piratininga de Comunicação
+short_name: Catálogo de Vídeos do NPC
+status: publicado
+axes: [ movimentos ]
+kind: diretorio
+summary:
+  text: Com o objetivo de conhecer, selecionar, organizar e divulgar a produção de vídeos e DVD’s populares, o Núcleo Piratininga de Comunicação (NPC) organiza um catálogo de vídeos populares.
+  lang: pt
+  url: https://nucleopiratininga.org.br/dicas-do-npc/catalogo-de-videos/
+description: "Reúne documentários e reportagens feitos por sindicatos, movimentos de moradia e sem-terra, coletivos de mídia e realizadores independentes, divididos em 16 temas, como Lutas Urbanas, Lutas pela Terra, Movimento Sindical, Comunicação Alternativa e Trabalho Escravo. Cada filme tem uma página com sinopse, sugestão de uso em debates, realização, ano e duração, e muitas trazem o vídeo do YouTube incorporado. A ideia nasceu nos cursos que o NPC dá a sindicatos e movimentos pelo país; o catálogo avisa que não reproduz nem vende as produções."
+site: https://nucleopiratininga.org.br/
+collection: https://nucleopiratininga.org.br/dicas-do-npc/catalogo-de-videos/
+sections:
+  - label: Lutas Urbanas
+    url: https://nucleopiratininga.org.br/category/catalogo-de-videos/lutas-urbanaslu/
+    note: Filmes sobre ocupações e movimentos de sem-teto, como Ocupação Carlos Lamarca, Ocupação da Conder e Revolta do Buzu, de Carlos Pronzato (2003).
+  - label: Movimento Sindical
+    url: https://nucleopiratininga.org.br/category/catalogo-de-videos/movimento-sindicalms/
+    note: Vídeos de greves, campanhas e da história de categorias de trabalhadores.
+place:
+  countries: [ BR ]
+languages: [ pt ]
+types: [ filmes, audiovisual ]
+themes: [ cinema, trabalho, luta-pela-terra, periferias ]
+formats: [ video, texto ]
+maintainers:
+  kind: ong
+  name: Núcleo Piratininga de Comunicação (NPC)
+  note: "Organização civil sem fins lucrativos com sede no Rio de Janeiro, formada por comunicadores, jornalistas, professores, artistas gráficos e fotógrafos que trabalham com a comunicação de movimentos populares e sindicatos. As atividades começaram em 1992 e a entidade se formalizou em 1997, segundo o site."
+  source: https://nucleopiratininga.org.br/about/npc-quem-somos/
+access:
+  level: acesso-parcial
+  note: Os vídeos aparecem incorporados do YouTube, publicados pelos realizadores ou por outros canais. O NPC não hospeda os filmes.
+sample:
+  title: Ocupação Carlos Lamarca
+  url: https://nucleopiratininga.org.br/ocupacao-carlos-lamarca-2/
+  seen: "A página abriu com o vídeo incorporado, uma sinopse sobre o acampamento organizado pelo MTST, sugestão de uso para associações de moradores e grupos sem-teto e a ficha técnica: Centro de Mídia Independente (CMI), 2002, 5 min."
+sources:
+  - text: Página de apresentação do catálogo de vídeos
+    url: https://nucleopiratininga.org.br/dicas-do-npc/catalogo-de-videos/
+  - text: Página "Quem somos" do NPC
+    url: https://nucleopiratininga.org.br/about/npc-quem-somos/
+  - text: Reportagem do Brasil de Fato sobre o lançamento do catálogo online (2022)
+    url: https://www.brasildefato.com.br/2022/02/22/npc-lanca-catalogo-digital-de-filmes-de-movimentos-sindicais-e-populares-do-brasil-todo/
+checked_at: "2026-11-29"
+pending:
+  - Não foi conferido se todas as páginas do catálogo têm vídeo incorporado; três páginas abertas tinham.
+  - O site não informa o número total de filmes. A reportagem do Brasil de Fato de 2022 fala em 236.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: npc-catalogo-de-videos-populares.jpg
+  page: https://nucleopiratininga.org.br/dicas-do-npc/catalogo-de-videos/
+  width: 980
+  height: 665
+screen:
+  file: npc-catalogo-de-videos-populares-detail.jpg
+  page: https://nucleopiratininga.org.br/dicas-do-npc/catalogo-de-videos/
+  width: 1280
+  height: 875

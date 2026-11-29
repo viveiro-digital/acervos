@@ -1,0 +1,61 @@
+id: tipografia-paulistana
+name: Tipografia Paulistana
+status: publicado
+axes: [ grafica ]
+kind: diretorio
+summary:
+  text: Um acervo digital reunindo imagens dos tipos utilizados nas oficinas tipográficas instaladas na cidade de São Paulo entre 1827 e 1927.
+  lang: pt
+  url: https://www.fau.usp.br/tipografiapaulistana/
+description: "Letras recortadas de jornais, revistas, almanaques e outros impressos paulistanos, agrupadas por família de tipos e ligadas às oficinas que as usaram. Cada oficina tem endereços com datas e nomes de quem trabalhou nela, e tudo aparece também num mapa da cidade e numa linha do tempo. Entre os impressos de origem estão jornais operários como O 1º de Maio, de 1892."
+site: https://www.fau.usp.br/tipografiapaulistana/
+collection: https://www.fau.usp.br/tipografiapaulistana/tipos/mosaico
+sections:
+  - label: Empresas
+    url: https://www.fau.usp.br/tipografiapaulistana/empresas/listagem
+    note: Lista de oficinas tipográficas, litografias e fornecedores de tipos, com endereços e anos de atividade.
+  - label: Pessoas
+    url: https://www.fau.usp.br/tipografiapaulistana/pessoas/listagem
+    note: Proprietários e trabalhadores das oficinas, ligados às empresas em que atuaram.
+place:
+  countries: [ BR ]
+  region: São Paulo
+  city: São Paulo
+languages: [ pt, en ]
+types: [ tipografia, jornais ]
+themes: [ design-grafico, trabalho ]
+formats: [ imagem, metadados, visualizacao ]
+period:
+  start: 1827
+  end: 1927
+  note: Segundo a página inicial.
+size: "Mais de 370 oficinas tipográficas identificadas, segundo o site."
+maintainers:
+  kind: universidade
+  name: Memória Gráfica Paulistana / LabVisual, FAU-USP
+  note: "Pesquisa coordenada por Priscila Lena Farias desde 2011, com pesquisadoras, bolsistas de iniciação científica e desenvolvimento do DobraLab, segundo a seção de equipe."
+  source: https://www.fau.usp.br/tipografiapaulistana/
+access:
+  level: abre-direto
+sample:
+  title: Título N.º 57 (Halbfette Egyptienne)
+  url: https://www.fau.usp.br/tipografiapaulistana/familia/358
+  seen: "A página mostra as letras do tipo recortadas da Revista Acadêmica e do jornal O 1º de Maio, ambos de 1892 e impressos por Hennies Irmãos, com exemplares nas Obras Raras da Biblioteca Nacional."
+sources:
+  - text: Página inicial, com a descrição da pesquisa, equipe e publicações
+    url: https://www.fau.usp.br/tipografiapaulistana/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o total de famílias de tipos catalogadas.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: tipografia-paulistana.jpg
+  page: https://www.fau.usp.br/tipografiapaulistana/tipos/mosaico
+  width: 980
+  height: 665
+screen:
+  file: tipografia-paulistana-detail.jpg
+  page: https://www.fau.usp.br/tipografiapaulistana/tipos/mosaico
+  width: 1280
+  height: 875

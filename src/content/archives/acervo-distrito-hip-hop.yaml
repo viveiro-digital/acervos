@@ -1,0 +1,67 @@
+id: acervo-distrito-hip-hop
+name: Acervo Distrito Hip Hop
+status: publicado
+axes: [ territorio, som ]
+kind: acervo
+summary:
+  text: O Acervo Distrito Hip Hop é uma iniciativa de preservação, pesquisa e circulação da memória cultural do Hip Hop no Distrito Federal.
+  lang: pt
+  url: https://acervodistritohiphop.com.br/quem-somos
+description: "Guarda fotografias, cartazes, flyers, credenciais, letras e documentos do hip hop do Distrito Federal e do Entorno, reunidos a partir dos arquivos pessoais de artistas. As coleções abertas até agora são as de Dino Black e de Vera Verônika, que cresceu em Valparaíso de Goiás e começou no grupo Missionárias, citado pelo acervo como o primeiro grupo de rap com mulheres no DF, além de um Mapa das Batalhas georreferenciado com batalhas de rima ativas e encerradas. O acervo filtra por coleção, tipo de arquivo e período, e tem ainda seções de revista e audiovisual. O site foi lançado em 2025, com recursos do Fundo de Apoio à Cultura do DF."
+site: https://acervodistritohiphop.com.br/
+collection: https://acervodistritohiphop.com.br/acervo
+sections:
+  - label: Coleção Vera Verônika
+    url: https://backend.acervodistritohiphop.com.br/vera-veronika/
+    note: Cerca de 70 itens do arquivo pessoal da rapper, com fotos de shows, gravações e das Missionárias nos anos 1990 e 2000.
+  - label: Coleção Dino Black
+    url: https://backend.acervodistritohiphop.com.br/dino-black/
+    note: Cerca de 50 itens, entre fotos, composições e traduções de letras feitas por Dino Black.
+  - label: Mapa
+    url: https://acervodistritohiphop.com.br/mapa
+    note: Batalhas de rima, bailes e outros lugares do hip hop no DF e no Entorno, com dia, horário e local de cada batalha.
+place:
+  countries: [ BR ]
+  region: Distrito Federal
+  city: Brasília
+languages: [ pt ]
+types: [ fotografia, cartazes, documentos, mapas ]
+themes: [ hip-hop, periferias, musica ]
+formats: [ imagem, pdf, visualizacao ]
+period:
+  start: 1990
+  end: 2024
+  note: "Intervalo do filtro de cronologia do acervo."
+maintainers:
+  kind: parceria
+  note: "O site diz que o projeto nasceu do encontro entre cultura periférica, universidade e território, e liga sua origem à Batalha da Escada, criada em 2015 no Teatro de Arena da UnB, e a disciplinas sobre hip hop na universidade. Não informa os nomes da equipe."
+  source: https://acervodistritohiphop.com.br/quem-somos
+access:
+  level: abre-direto
+  note: As páginas dos itens abrem num endereço separado, backend.acervodistritohiphop.com.br.
+rights:
+  text: Os itens consultados trazem a licença CC BY-NC no campo Direitos e informam que o original fica no acervo físico do artista.
+sample:
+  title: Débora (Missionárias) e rapaziada na Ocidental entre 1992 e 1993
+  url: https://backend.acervodistritohiphop.com.br/vera-veronika/debora-missionarias-e-rapaziada-na-ocidental-entre-1992-e-1993/
+  seen: "O item abriu com a fotografia, descrição, local (Cidade Ocidental, GO), data, nota de que é foto da foto e de que o original está com Vera Verônika, e licença CC BY-NC."
+sources:
+  - text: Página "Quem somos", com a linha do tempo do projeto
+    url: https://acervodistritohiphop.com.br/quem-somos
+  - text: Página inicial do acervo
+    url: https://acervodistritohiphop.com.br/
+checked_at: "2026-11-29"
+pending:
+  - O site não diz qual universidade nem quem coordena o projeto; a linha do tempo cita a UnB.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: acervo-distrito-hip-hop.jpg
+  page: https://acervodistritohiphop.com.br/acervo
+  width: 980
+  height: 665
+screen:
+  file: acervo-distrito-hip-hop-detail.jpg
+  page: https://acervodistritohiphop.com.br/acervo
+  width: 1280
+  height: 875

@@ -17,9 +17,8 @@ test('início: busca ignora acentos', async ({ page }) => {
   await page.goto('/');
   await page.fill('#q', 'amapa');
   await expect(page).toHaveURL(/q=amapa/);
-  const resultados = page.locator('#lista > li:visible');
-  await expect(resultados).toHaveCount(1);
-  await expect(resultados.first()).toHaveAttribute('data-id', 'museu-kuahi');
+  await expect(page.locator('#lista > li:visible[data-id="museu-kuahi"]')).toHaveCount(1);
+  await expect(page.locator('#lista > li:visible[data-id="zumvi"]')).toHaveCount(0);
 });
 
 test('início: remover chip limpa o filtro', async ({ page }) => {

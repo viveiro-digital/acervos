@@ -1,0 +1,52 @@
+id: museu-memorial-iya-davina
+name: Museu Memorial Iyá Davina
+alternative_names:
+  - Ilê Omolu Oxum
+status: rascunho
+axes: [ negra ]
+kind: museu
+summary:
+  text: Museu Memorial Iyá Davina foi criado em 1997, por Mãe Meninazinha de Oxum, em homenagem à Iyá Davina de Omolu, sacerdotisa que teve papel fundamental na formação do candomblé no Rio de Janeiro.
+  lang: pt
+  url: https://artsandculture.google.com/partner/museu-memorial-iya-davina?hl=pt-BR
+description: "O memorial é ligado ao Ilê Omolu Oxum, terreiro fundado por Mãe Meninazinha de Oxum em 6 de julho de 1968, e guarda objetos sagrados e de uso cotidiano, fotografias e documentos conservados pela matriarca. Online, o terreiro publica pelo Google Arts & Culture duas histórias da série Respect My Terreiro, com retratos de sacerdotisas e sacerdotes da casa feitos por Alex Ferro durante o isolamento da pandemia, a visita de 2021 à Marambaia, em Nova Iguaçu, onde ficava a primeira sede, e um álbum de fotos de memórias da casa. A curadoria é de Marco Antonio Teobaldo, iniciado na casa."
+site: https://artsandculture.google.com/partner/museu-memorial-iya-davina?hl=pt-BR
+collection: https://artsandculture.google.com/partner/museu-memorial-iya-davina?hl=pt-BR
+sections:
+  - label: "Respect My Terreiro, parte 1"
+    url: https://artsandculture.google.com/story/iwWRtb_xZYwFWg
+    note: Retratos de Mãe Meninazinha, Mãe Nilce de Iansã, Pai Carlinhos de Nanã e outros da casa, um detalhe do Quarto de Omolu e a ida à Marambaia em março de 2021.
+place:
+  countries: [ BR ]
+  region: Rio de Janeiro
+  city: São João de Meriti
+languages: [ pt, en ]
+types: [ fotografia ]
+themes: [ matriz-africana ]
+formats: [ imagem, texto ]
+size: "77 itens e 2 histórias na página do Google Arts & Culture."
+maintainers:
+  kind: comunitario
+  name: Ilê Omolu Oxum, Museu Memorial Iyá Davina
+  note: A página no Google Arts & Culture é publicada em nome do terreiro e do memorial. A série teve curadoria de Marco Antonio Teobaldo (Iyawò de Oxóssi), revisão de texto de Letícia Peçanha (Iyawò de Ogun) e produção da Quimera Empreendimentos Culturais.
+  source: https://artsandculture.google.com/story/iwWRtb_xZYwFWg
+access:
+  level: acesso-parcial
+  note: Online há só a série fotográfica recente e algumas imagens antigas; as peças do memorial não estão catalogadas na página.
+care: Material de uma comunidade religiosa em atividade, com fotos de sacerdotes e de espaços rituais. As imagens publicadas foram escolhidas pela própria casa.
+sample:
+  title: "Respect My Terreiro - Part 1"
+  url: https://artsandculture.google.com/story/iwWRtb_xZYwFWg
+  seen: História com texto de apresentação do terreiro e sequência de retratos das mães e pais da casa, foto do Quarto de Omolu e imagens da visita à Marambaia, todas creditadas a Alex Ferro.
+sources:
+  - text: Página do memorial no Google Arts & Culture
+    url: https://artsandculture.google.com/partner/museu-memorial-iya-davina?hl=pt-BR
+  - text: História "Respect My Terreiro - Part 1", com a ficha técnica
+    url: https://artsandculture.google.com/story/iwWRtb_xZYwFWg
+checked_at: "2026-11-29"
+pending:
+  - Não foi encontrado site próprio do terreiro ou do memorial; o acervo online fica só no Google Arts & Culture.
+  - A segunda parte da série (https://artsandculture.google.com/story/EwXRfeRes34oPA) não foi aberta.
+  - O título original em português da série não aparece na versão consultada da página.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"

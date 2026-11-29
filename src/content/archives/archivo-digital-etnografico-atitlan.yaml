@@ -1,6 +1,6 @@
 id: archivo-digital-etnografico-atitlan
 name: Archivo Digital Etnográfico Atitlán
-status: rascunho
+status: publicado
 axes: [ indigena ]
 kind: arquivo
 summary:
@@ -44,3 +44,13 @@ pending:
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: archivo-digital-etnografico-atitlan.jpg
+  page: https://web.archive.org/web/20240223143030if_/https://archivoatitlan.org/SQL_searchform.php
+  width: 980
+  height: 665
+screen:
+  file: archivo-digital-etnografico-atitlan-detail.jpg
+  page: https://web.archive.org/web/20240223143030if_/https://archivoatitlan.org/SQL_searchform.php
+  width: 1280
+  height: 875

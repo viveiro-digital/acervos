@@ -1,0 +1,61 @@
+id: cultura-na-praca
+name: Cultura na Praça
+status: publicado
+axes: [ territorio ]
+kind: plataforma
+summary:
+  text: O Cultura na Praça promove e democratiza a cultura e a arte, valorizando identidades regionais.
+  lang: pt
+  url: https://www.culturanapraca.art.br/o-projeto/
+description: Sala virtual com curtas-metragens feitos por jovens em oficinas de cinema, agrupados por ano de produção, de 2019 a 2026. A reportagem do Diário do Pará situa o projeto no interior do Pará e do Maranhão, com oficinas gratuitas desde 2017. As páginas dos filmes trazem sinopse, ficha dos realizadores e versões com audiodescrição, legenda e Libras.
+site: https://www.culturanapraca.art.br/
+collection: https://www.culturanapraca.art.br/#salas
+sections:
+  - label: O projeto
+    url: https://www.culturanapraca.art.br/o-projeto/
+    note: Texto sobre as oficinas, as sessões ao ar livre e o total de 50 filmes produzidos.
+place:
+  countries: [ BR ]
+  region: Pará
+languages: [ pt ]
+types: [ filmes, audiovisual ]
+themes: [ cinema, cultura-popular ]
+formats: [ video ]
+period:
+  start: 2019
+  end: 2026
+  note: Anos das listas de filmes no site.
+maintainers:
+  kind: parceria
+  note: O site traz "Ministério da Cultura e Vale apresentam" e cita parceria com o Instituto Tatajuba. A reportagem do Diário do Pará nomeia Cris Azzi como coordenadora.
+  source: https://www.culturanapraca.art.br/o-projeto/
+access:
+  level: abre-direto
+care: Os filmes são feitos por estudantes jovens e mostram pessoas de comunidades do interior.
+sample:
+  title: Descobrindo o meu passado
+  url: https://www.culturanapraca.art.br/curtas/descobrindo-o-meu-passado/
+  seen: A página traz a sinopse (um jovem pesquisa a história de Novo Oriente, misturando realidade e ficção), a lista dos 11 realizadores e links para as versões com audiodescrição e com legenda e Libras.
+sources:
+  - text: Página inicial
+    url: https://www.culturanapraca.art.br/
+  - text: Página do projeto
+    url: https://www.culturanapraca.art.br/o-projeto/
+  - text: Reportagem sobre filme do projeto, Diário do Pará
+    url: https://diariodopara.com.br/entretenimento/voce/filme-criado-por-jovens-do-interior-do-para-ganha-destaque-nacional/
+checked_at: "2026-11-29"
+pending:
+  - O site não lista as cidades das oficinas; a atuação no Pará e no Maranhão vem da reportagem.
+  - Não foi confirmado em que estado fica Novo Oriente, tema do filme da amostra.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: cultura-na-praca.jpg
+  page: https://www.culturanapraca.art.br/o-projeto/
+  width: 980
+  height: 665
+screen:
+  file: cultura-na-praca-detail.jpg
+  page: https://www.culturanapraca.art.br/o-projeto/
+  width: 1280
+  height: 875

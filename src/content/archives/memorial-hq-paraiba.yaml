@@ -1,0 +1,62 @@
+id: memorial-hq-paraiba
+name: Memorial da História em Quadrinhos da Paraíba
+short_name: Memorial HQPB
+status: publicado
+axes: [ grafica ]
+kind: plataforma
+summary:
+  text: O Memorial da História em Quadrinhos da Paraíba é um projeto da Associação Marca de Fantasia
+  lang: pt
+  url: https://memorialhqpb.org/
+description: "Reúne a história dos quadrinhos feitos na Paraíba desde As aventuras do Flama, de Deodato Borges, lançado em Campina Grande em 1963, contada em capítulos. Há páginas de autores, personagens, grupos e eventos, e um inventário de álbuns e revistas independentes, cada um com resenha. Algumas publicações têm a edição completa para baixar em PDF, como o catálogo do humor gráfico de Luzardo Alves e o álbum Maria: queerlombola, de Henrique Magalhães."
+site: https://memorialhqpb.org/
+collection: https://memorialhqpb.org/publicacoes/publicacoes.html
+sections:
+  - label: História
+    url: https://memorialhqpb.org/historia/historia.html
+    note: Capítulos sobre as fases da produção de quadrinhos paraibana, a partir de 1963.
+  - label: Autores
+    url: https://memorialhqpb.org/autores/autores.html
+    note: Biografias de autores como Luzardo Alves, Shiko, Paloma Diniz e Jailson Barros.
+place:
+  countries: [ BR ]
+  region: Paraíba
+languages: [ pt ]
+types: [ publicacoes, zines ]
+themes: [ quadrinhos, publicacao-independente ]
+formats: [ texto, imagem, pdf ]
+period:
+  start: 1963
+  note: Ano de As aventuras do Flama, primeira publicação citada pelo site.
+maintainers:
+  kind: ong
+  name: Associação Marca de Fantasia
+  note: "Dirigido por Henrique Magalhães, com equipe editorial de Henrique Magalhães e Paloma Diniz. Começou em julho de 2013 como projeto de extensão do Programa de Pós-Graduação em Comunicação da UFPB, segundo o rodapé do site."
+  source: https://memorialhqpb.org/
+access:
+  level: abre-direto
+sample:
+  title: O humor gráfico de Luzardo Alves
+  url: https://memorialhqpb.org/publicacoes/albuns/humor_luzardo/humor_luzardo.html
+  seen: "A página traz um texto de Henrique Magalhães sobre o cartunista, que trabalhou em O Cruzeiro e criou a Bat-Madame com Anco Márcio no jornal Edição Extra, e um link para o catálogo em PDF, com 55 páginas."
+sources:
+  - text: Página inicial, com créditos e origem do projeto
+    url: https://memorialhqpb.org/
+  - text: Página de publicações, com o inventário de álbuns e revistas
+    url: https://memorialhqpb.org/publicacoes/publicacoes.html
+checked_at: "2026-11-29"
+pending:
+  - O inventário de publicações é parcial e o site diz que será completado aos poucos.
+  - O servidor recusa alguns acessos automáticos (mod_security, erro 406), como o site da Marca de Fantasia.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: memorial-hq-paraiba.jpg
+  page: https://memorialhqpb.org/publicacoes/publicacoes.html
+  width: 980
+  height: 665
+screen:
+  file: memorial-hq-paraiba-detail.jpg
+  page: https://memorialhqpb.org/publicacoes/publicacoes.html
+  width: 1280
+  height: 875

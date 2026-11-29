@@ -1,0 +1,68 @@
+id: memorias-do-sul-da-bahia
+name: Centro Digital de Documentação e Pesquisa Memórias do Sul da Bahia
+short_name: Memórias do Sul da Bahia
+status: publicado
+axes: [ territorio, indigena, negra ]
+kind: centro-de-documentacao
+summary:
+  text: O acervo digital do Centro Digital de Documentação e Pesquisa Memórias do Sul da Bahia está organizado por coleções temáticas
+  lang: pt
+  url: https://memoriasulbahia.com.br/
+description: O repositório, montado no Tainacan e sediado em Porto Seguro, junta fotografias, textos, mapas e vídeos sobre o Sul e o Extremo Sul da Bahia, boa parte reunida de outros acervos públicos e particulares. As coleções temáticas tratam de história indígena, memórias quilombolas e de terreiro, jesuítas na capitania de Porto Seguro, cozinha e comida, a fala espontânea da costa (coleção Marola) e cidades como Belmonte e Porto Seguro. Uma das coleções, Mensagens na garrafa, traz 43 textos escritos por pessoas presas no Conjunto Penal de Teixeira de Freitas. O site aceita que visitantes cadastrem documentos.
+site: https://memoriasulbahia.com.br/
+collection: https://memoriasulbahia.com.br/repositorio-digital-memorias-do-sul-da-bahia/
+sections:
+  - label: Memórias de Belmonte
+    url: https://memoriasulbahia.com.br/colecoes-e-sub-colecoes-tematicas/memorias-de-belmonte
+    note: Fotos recentes de Belmonte, incluindo uma subcoleção da Associação das marisqueiras e pescadoras de Belmonte.
+  - label: Mensagens na garrafa
+    url: https://memoriasulbahia.com.br/colecao-tematica-mensagens-na-garrafa/
+    note: 43 textos escritos por internos do Conjunto Penal de Teixeira de Freitas.
+  - label: Marola
+    url: https://memoriasulbahia.com.br/colecao-marola/
+    note: Corpus de fala espontânea do português falado na costa do sul e extremo sul da Bahia, com cartografia afetiva das pessoas participantes.
+place:
+  countries: [ BR ]
+  region: Bahia
+  city: Porto Seguro
+languages: [ pt ]
+types: [ fotografia, documentos, mapas, audiovisual, publicacoes ]
+themes: [ territorio, indigena, quilombola, matriz-africana, cultura-popular ]
+formats: [ imagem, texto, pdf, video ]
+size: "1.224 itens publicados no repositório, segundo a contagem da plataforma Tainacan do site em novembro de 2026."
+maintainers:
+  kind: universidade
+  name: Grupo de Pesquisa Memórias do Sul da Bahia (CFCHS/UFSB)
+  note: Projeto coordenado pelo Grupo de Pesquisa Memórias do Sul da Bahia, do Centro de Formação em Ciências Humanas e Sociais da Universidade Federal do Sul da Bahia, com coordenação geral de Pablo Antunha Barbosa. Cada coleção temática tem coordenação própria, e o site diz trabalhar em rede com outros coletivos do território.
+  source: https://memoriasulbahia.com.br/quem-somos/
+access:
+  level: abre-direto
+rights:
+  text: "Segundo o site, a maior parte dos materiais não é de autoria do centro e já está online ou em acervos públicos e particulares; o uso é voltado a pesquisa, ensino e extensão, sem fins lucrativos, e pedidos de retirada vão para faleconosco@memoriasulbahia.com.br."
+  url: https://memoriasulbahia.com.br/quem-somos/
+care: O acervo inclui material sobre retomadas de terra Pataxó, terreiros e textos de pessoas presas; parte trata de conflitos em curso.
+sample:
+  title: Boa viagem
+  url: https://memoriasulbahia.com.br/repositorio-digital-memorias-do-sul-da-bahia/boa-viagem/
+  seen: Foto de Ana Carneiro Cerqueira, de 2025, de um homem remando em pé no barco Boa viagem, em Belmonte, na subcoleção da Associação das marisqueiras e pescadoras de Belmonte.
+sources:
+  - text: Página "Quem somos", com objetivos, política de uso e equipe
+    url: https://memoriasulbahia.com.br/quem-somos/
+  - text: Página inicial, com a lista de coleções temáticas
+    url: https://memoriasulbahia.com.br/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o ano de criação do centro.
+  - As páginas dos itens não trazem licença de uso.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: memorias-do-sul-da-bahia.jpg
+  page: https://memoriasulbahia.com.br/
+  width: 980
+  height: 665
+screen:
+  file: memorias-do-sul-da-bahia-detail.jpg
+  page: https://memoriasulbahia.com.br/
+  width: 1280
+  height: 875

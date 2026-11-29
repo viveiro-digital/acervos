@@ -1,0 +1,64 @@
+id: thydewa
+name: Thydêwá – Livros, discos e relatórios
+short_name: Thydêwá
+status: publicado
+axes: [ indigena, som ]
+kind: biblioteca
+summary:
+  text: "Livros, e-books, discos e relatórios de protagonismo indígena. Gratuitos: baixe, leia e compartilhe."
+  lang: pt
+  url: https://www.thydewa.org/downloads
+description: "Página de downloads da Thydêwá com cerca de 45 publicações. O centro é a série Índios na Visão dos Índios, 21 livros publicados de 2001 a 2016, vários dedicados a um único povo do Nordeste (Fulni-ô, Pankararu, Kariri-Xocó, Tumbalalá, Truká, Kiriri, Tupinambá, Pataxó, Pataxó Hãhãhãe, Potiguara). Há também e-books, relatórios e três discos de toré e toantes Kariri-Xocó e Pankararu para baixar em ZIP."
+site: https://www.thydewa.org/
+collection: https://www.thydewa.org/downloads
+sections:
+  - label: Povos indígenas
+    url: https://www.thydewa.org/povos
+    note: 26 povos com quem a Thydêwá trabalhou desde 2002, a maioria do Nordeste, cada um com página que lista os projetos, livros e notícias ligados a ele.
+place:
+  countries: [ BR ]
+  region: Bahia e Nordeste
+  city: Ilhéus
+languages: [ pt, es, en, fr ]
+types: [ publicacoes, fotografia, discos, audiovisual ]
+themes: [ indigena, cultura-popular, musica ]
+formats: [ pdf, audio, imagem, video ]
+period:
+  start: 2001
+  note: "Datas das publicações listadas na página de downloads."
+size: "Cerca de 45 publicações, contadas na página de downloads."
+maintainers:
+  kind: ong
+  name: Thydêwá
+  note: "Organização da sociedade civil fundada em 2002 por indígenas de diferentes povos do Nordeste e não indígenas, com sede em Olivença, Ilhéus (BA), segundo a página Quem Somos."
+  source: https://www.thydewa.org/que-somos
+access:
+  level: abre-direto
+  note: Os livros antigos se baixam em PDF; os mais recentes abrem no Google Drive.
+rights:
+  text: "Os livros publicados [...] possuem ISBN e licença Creative Commons (CC-BY), o que os classifica como Recursos Educacionais Abertos (REA)."
+  url: https://www.thydewa.org/que-somos
+sample:
+  title: "Índios na Visão dos Índios: Fulni-ô"
+  url: https://www.thydewa.org/storage/legacy/thydewa.org/downloads/fulni-o.pdf
+  seen: "PDF de cerca de 20 MB; a capa traz fotos de pessoas Fulni-ô e a folha de rosto o título da série, o nome do povo e o editor Sebastián Gerlic."
+sources:
+  - text: Página "Quem Somos"
+    url: https://www.thydewa.org/que-somos
+  - text: Página de downloads
+    url: https://www.thydewa.org/downloads
+checked_at: "2026-11-29"
+pending:
+  - Conferir se todos os títulos da série Índios na Visão dos Índios saíram sob CC-BY.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: thydewa.jpg
+  page: https://www.thydewa.org/downloads
+  width: 980
+  height: 665
+screen:
+  file: thydewa-detail.jpg
+  page: https://www.thydewa.org/downloads
+  width: 1280
+  height: 875

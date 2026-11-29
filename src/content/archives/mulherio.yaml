@@ -1,0 +1,65 @@
+id: mulherio
+name: Mulherio
+status: publicado
+axes:
+  - feminista
+kind: acervo
+summary:
+  text: A coleção de Mulherio e Nexo, mantida no acervo da Biblioteca Ana Maria Poppovic, da Fundação Carlos Chagas, agora encontra-se disponível para consulta virtual.
+  lang: pt
+  url: https://www.fcc.org.br/repositorios/mulherio
+description: "Edições em PDF do jornal feminista Mulherio, que começou como boletim em março de 1981, com a pesquisadora Fúlvia Rosemberg à frente do projeto e a jornalista Adélia Borges na edição, e virou tabloide. Em 1984 o jornal saiu da fundação e passou a ser feito pelo Núcleo de Comunicação Mulherio, com Inês Castilho na edição; em 1988 mudou o nome para Nexo, Feminismo, Informação e Cultura e fechou depois de dois números. A página organiza as edições por ano, de 1981 a 1988, e tem uma aba com depoimentos de quem fez o jornal."
+site: https://www.fcc.org.br/
+collection: https://www.fcc.org.br/repositorios/mulherio
+sections:
+  - label: Depoimentos
+    url: https://www.fcc.org.br/repositorios/mulherio/depoimentos
+    note: Textos de Fúlvia Rosemberg, Adélia Borges e Inês Castilho, do Conselho Editorial, sobre como o jornal era feito, e link para relatos escritos em 2022.
+place:
+  countries:
+    - BR
+  region: São Paulo
+  city: São Paulo
+languages:
+  - pt
+types:
+  - jornais
+  - publicacoes
+themes:
+  - feminismos
+  - imprensa-alternativa
+formats:
+  - pdf
+period:
+  start: 1981
+  end: 1988
+  note: "De março de 1981 a julho de 1988, segundo o histórico na página do acervo."
+size: "Segundo o histórico do site, 15 números na primeira fase, 24 na segunda e 2 como Nexo."
+maintainers:
+  kind: ong
+  name: Fundação Carlos Chagas
+  note: A coleção impressa fica na Biblioteca Ana Maria Poppovic, da Fundação Carlos Chagas, instituição de pesquisa em educação de São Paulo onde o jornal nasceu. A fundação digitalizou as edições e as publica no próprio site.
+  source: https://www.fcc.org.br/repositorios/mulherio
+access:
+  level: abre-direto
+  note: Cada edição abre como PDF, sem cadastro.
+sample:
+  title: Mulherio, ano I, número 0, março-abril de 1981
+  url: https://www.fcc.org.br/conteudosespeciais/mulherio/arquivo/I_0_1981menor.pdf
+  seen: O PDF da edição zero abriu com a capa e os textos "Por que Mulherio?", "Os objetivos do jornal" e "Nossa pauta".
+sources:
+  - text: Página do acervo, com o histórico do jornal
+    url: https://www.fcc.org.br/repositorios/mulherio
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: mulherio.jpg
+  page: https://www.fcc.org.br/repositorios/mulherio
+  width: 980
+  height: 665
+screen:
+  file: mulherio-detail.jpg
+  page: https://www.fcc.org.br/repositorios/mulherio
+  width: 1280
+  height: 875

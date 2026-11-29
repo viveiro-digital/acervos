@@ -1,0 +1,53 @@
+id: acervo-ligas-camponesas
+name: Acervo Memória e Documentação das Ligas e Lutas Camponesas
+short_name: Acervo das Ligas Camponesas
+status: publicado
+axes: [ movimentos ]
+kind: acervo
+summary:
+  text: Memória e Documentação das Ligas e Lutas Camponesas da Paraíba
+  lang: pt
+  url: https://www.ligascamponesas.org.br/acervo/
+description: "Reúne documentos, recortes de jornal, roteiros, pesquisas acadêmicas, vídeos e fotos sobre as Ligas Camponesas da Paraíba e as lutas por terra, água e direitos dos trabalhadores rurais que vieram depois. Há material sobre Elizabeth Teixeira e João Pedro Teixeira e sobre a desapropriação da Fazenda Antas. Começou pela digitalização do arquivo de documentos e notícias guardado pela Comissão Pastoral da Terra em João Pessoa e incorporou fitas VHS do antigo Centro de Documentação Popular da Arquidiocese da Paraíba. Os itens são organizados por temáticas e podem ser vistos por coleção ou por pasta; o documento completo costuma abrir num link do Google Drive."
+site: https://www.ligascamponesas.org.br/
+collection: https://www.ligascamponesas.org.br/acervo/acervo-mllc/
+place:
+  countries: [ BR ]
+  region: Paraíba
+  city: Sapé
+languages: [ pt ]
+types: [ documentos, jornais, fotografia, audiovisual ]
+themes: [ luta-pela-terra, ditadura ]
+formats: [ imagem, pdf, texto ]
+size: "Cerca de 500 itens publicados na coleção principal, segundo a plataforma."
+maintainers:
+  kind: parceria
+  name: Memorial das Ligas e Lutas Camponesas (MLLC)
+  note: "O projeto foi concebido por Emilia de Rodat Fernandes Moreira, com financiamento do CNPq, e feito com a CPT, integrantes do MLLC e estudantes da UFPB, segundo a apresentação do acervo. O Memorial fica na comunidade de Barra de Antas, em Sapé."
+  source: https://www.ligascamponesas.org.br/acervo/
+access:
+  level: abre-direto
+  note: A página de cada item mostra a miniatura e os metadados; o arquivo completo fica no Google Drive.
+care: Parte do material trata de assassinatos de lideranças camponesas e da repressão durante a ditadura.
+sample:
+  title: "\"Após 60 anos, Fazenda Antas é desapropriada\""
+  url: https://www.ligascamponesas.org.br/acervo/acervo-mllc/apos-60-anos-fazenda-antas-e-desapropriada/
+  seen: "O item abriu com a miniatura da reportagem do Jornal da Paraíba de 2 de março de 2014, temática, dimensão (4 p.), descrição e link para o documento no Google Drive."
+sources:
+  - text: Apresentação do Acervo Digital MLLC, com a história do projeto
+    url: https://www.ligascamponesas.org.br/acervo/
+checked_at: "2026-11-29"
+pending:
+  - Não foi conferido quantas das fitas VHS do CEDOP já estão digitalizadas e publicadas.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: acervo-ligas-camponesas.jpg
+  page: https://www.ligascamponesas.org.br/acervo/acervo-mllc/
+  width: 980
+  height: 665
+screen:
+  file: acervo-ligas-camponesas-detail.jpg
+  page: https://www.ligascamponesas.org.br/acervo/acervo-mllc/
+  width: 1280
+  height: 875

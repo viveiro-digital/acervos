@@ -1,0 +1,53 @@
+id: narrativas-indigenas-do-nordeste
+name: Narrativas Indígenas do Nordeste
+status: publicado
+axes: [ indigena ]
+kind: plataforma
+summary:
+  text: "A plataforma “Narrativas Indígenas” é uma das ações do projeto de pesquisa “Narrativas, memórias e diálogos interculturais: construindo uma rede audiovisual indígena do Nordeste"
+  lang: pt
+  url: https://narrativasindigenas.ensp.fiocruz.br/quem-somos/
+description: "Reúne filmes feitos por coletivos audiovisuais indígenas do Nordeste e do norte de Minas Gerais, como Ororubá Filmes (Xukuru), Tinguí Filmes (Tingui-Botó), Coletivo Fulni-ô de Cinema, Pajé Filmes e as oficinas da Casa de Cinema. A lista de filmes pode ser filtrada por povo, gênero e coletivo, e cada página tem o vídeo incorporado do YouTube, sinopse e ficha técnica com direção, povo, ano e duração."
+site: https://narrativasindigenas.ensp.fiocruz.br/
+collection: https://narrativasindigenas.ensp.fiocruz.br/filmes
+place:
+  countries: [ BR ]
+  region: Nordeste e norte de Minas Gerais
+languages: [ pt ]
+types: [ filmes, audiovisual ]
+themes: [ indigena, cinema, territorio ]
+formats: [ video ]
+size: "Cerca de 125 filmes, somando os filtros por gênero da página de filmes."
+maintainers:
+  kind: parceria
+  name: Lasat/Fiocruz-PE, Neepes/ENSP/Fiocruz e pesquisadores Xukuru de Ororubá e Tingui-Botó
+  note: "Segundo a página Quem Somos, o projeto foi coordenado por André Monteiro, Marina Fasanello, Marcelo Tingui e Kleber Xukuru, com a Apoinme e universidades do Nordeste como colaboradoras. O site é hospedado pela ENSP/Fiocruz e foi desenvolvido pela cooperativa EITA."
+  source: https://narrativasindigenas.ensp.fiocruz.br/quem-somos/
+access:
+  level: abre-direto
+  note: Os vídeos tocam na própria página, incorporados do YouTube.
+sample:
+  title: Xikão Xukuru
+  url: https://narrativasindigenas.ensp.fiocruz.br/filme/xikao-xukuru/
+  seen: "Documentário de 16 minutos, de 2008, sobre a luta de Xikão Xukuru e a organização do povo Xukuru, feito em oficina para a Nação Xukuru Ororubá. A página tem o vídeo incorporado e a ficha técnica com a equipe."
+sources:
+  - text: Página "Quem Somos"
+    url: https://narrativasindigenas.ensp.fiocruz.br/quem-somos/
+  - text: Lista de filmes com filtros
+    url: https://narrativasindigenas.ensp.fiocruz.br/filmes
+checked_at: "2026-11-29"
+pending:
+  - A página inicial exibia texto promocional de apostas online sem relação com o projeto, sinal de que o site pode ter sido invadido. Conferir antes de publicar.
+  - Conferir as seções Rede Audiovisual, Mostra Maracá e Sementes.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: narrativas-indigenas-do-nordeste.jpg
+  page: https://narrativasindigenas.ensp.fiocruz.br/filmes
+  width: 980
+  height: 665
+screen:
+  file: narrativas-indigenas-do-nordeste-detail.jpg
+  page: https://narrativasindigenas.ensp.fiocruz.br/filmes
+  width: 1280
+  height: 875

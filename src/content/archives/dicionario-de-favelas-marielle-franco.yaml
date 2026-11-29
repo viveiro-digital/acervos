@@ -1,0 +1,57 @@
+id: dicionario-de-favelas-marielle-franco
+name: Dicionário de Favelas Marielle Franco
+alternative_names:
+  - Wikifavelas
+status: publicado
+axes: [ territorio ]
+kind: plataforma
+summary:
+  text: Nós somos uma plataforma virtual de acesso aberto para a coleção e produção de conhecimentos sobre favelas e periferias.
+  lang: pt
+  url: https://wikifavelas.com.br/index.php/P%C3%A1gina_principal
+description: "Wiki colaborativa em que moradores, coletivos e pesquisadores escrevem verbetes sobre favelas, periferias, chacinas policiais, movimentos e lideranças, com fotos, documentos e vídeos anexados. Além dos verbetes, tem uma Galeria de fotos de favelas do Rio de Janeiro e de São Paulo e a série Memória Viva, com entrevistas em vídeo com lideranças comunitárias como Itamar Silva e Benedita da Silva. Foi lançada em 2019 no ICICT, da Fiocruz, e qualquer pessoa cadastrada pode enviar um verbete."
+site: https://wikifavelas.com.br/
+collection: https://wikifavelas.com.br/index.php/Wikifavelas:Verbetes
+sections:
+  - label: Galeria de fotos de favelas
+    url: https://wikifavelas.com.br/index.php/Galeria_de_fotos_de_favelas
+    note: Fotos organizadas por favela, como Rocinha, Santa Marta, Acari e Cidade de Deus no Rio, e Jardim São Luís e Jardim Monte Azul em São Paulo.
+  - label: Memória Viva
+    url: https://wikifavelas.com.br/index.php/Mem%C3%B3ria_Viva
+    note: Entrevistas em vídeo com lideranças de favelas do Rio, apresentadas por Mônica Francisco, do Morro do Borel.
+place:
+  countries: [ BR ]
+  region: Rio de Janeiro
+languages: [ pt, en ]
+types: [ fotografia, historia-oral, audiovisual ]
+themes: [ periferias, territorio ]
+formats: [ texto, imagem, video ]
+size: "Cerca de 4.500 verbetes e 8.700 arquivos de mídia, segundo as estatísticas da plataforma."
+maintainers:
+  kind: parceria
+  name: Fundação Oswaldo Cruz (Fiocruz), Instituto de Comunicação e Informação Científica e Tecnológica em Saúde (ICICT)
+  note: "O projeto é da Fiocruz e começou a ser formulado em 2016 por uma rede de lideranças comunitárias, instituições acadêmicas e coletivos locais, que hoje forma o Conselho Editorial, segundo o site."
+  source: https://wikifavelas.com.br/index.php/Wikifavelas:Projeto
+access:
+  level: abre-direto
+care: Parte dos verbetes trata de chacinas e de vítimas de violência policial.
+sample:
+  title: Memória Viva
+  url: https://wikifavelas.com.br/index.php/Mem%C3%B3ria_Viva
+  seen: A página abriu com apresentação da série, fotos das gravações e as entrevistas em vídeo incorporadas, uma por liderança.
+sources:
+  - text: Página do projeto, com histórico e financiamento
+    url: https://wikifavelas.com.br/index.php/Wikifavelas:Projeto
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: dicionario-de-favelas-marielle-franco.jpg
+  page: https://wikifavelas.com.br/index.php/Wikifavelas:Verbetes
+  width: 980
+  height: 665
+screen:
+  file: dicionario-de-favelas-marielle-franco-detail.jpg
+  page: https://wikifavelas.com.br/index.php/Wikifavelas:Verbetes
+  width: 1280
+  height: 875

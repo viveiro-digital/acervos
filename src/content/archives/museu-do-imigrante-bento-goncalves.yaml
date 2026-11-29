@@ -1,0 +1,67 @@
+id: museu-do-imigrante-bento-goncalves
+name: Museu do Imigrante de Bento Gonçalves
+short_name: Museu do Imigrante
+status: publicado
+axes: [ territorio ]
+kind: museu
+summary:
+  text: O Museu possui um acervo amplo sobre a história local e está avançando no processo de digitalização.
+  lang: pt
+  url: https://museudoimigrante.bentogoncalves.rs.gov.br/
+description: O repositório no Tainacan publica coleções de fotografias, objetos, documentos, jornais e livros sobre Bento Gonçalves, na Serra Gaúcha, cidade de colonização italiana. O Banco de Memória Oral traz transcrições em PDF de entrevistas com moradores gravadas em minifitas cassete nos anos 1990, divididas por temas como vida urbana, comércio e indústria, além de documentário e audiolivro sobre o artesanato em palha de trigo (dressa). A coleção Laços Patrimoniais reúne roteiros culturais online por bairro e distrito, como Eulália e São Roque. O museu nasceu de uma exposição escolar de objetos em 1968 e abriu ao público em 1975.
+site: https://museudoimigrante.bentogoncalves.rs.gov.br/
+collection: https://museudoimigrante.bentogoncalves.rs.gov.br/colecoes/
+sections:
+  - label: Banco de Memória Oral
+    url: https://museudoimigrante.bentogoncalves.rs.gov.br/colecao-acervo-imaterial/
+    note: 78 itens, em geral transcrições de entrevistas com moradores, com entrevistadores, bairro e assuntos.
+  - label: Coleção fotográfica
+    url: https://museudoimigrante.bentogoncalves.rs.gov.br/colecao-fotografica/
+    note: 2.756 fotografias publicadas; muitas aparecem sem título na listagem.
+  - label: Hemeroteca
+    url: https://museudoimigrante.bentogoncalves.rs.gov.br/hemeroteca/
+    note: 199 itens publicados na coleção de jornais do museu.
+place:
+  countries: [ BR ]
+  region: Rio Grande do Sul
+  city: Bento Gonçalves
+languages: [ pt ]
+types: [ fotografia, objetos, historia-oral, documentos, jornais ]
+themes: [ migracao, cotidiano, trabalho ]
+formats: [ imagem, pdf, texto, video, audio ]
+size: "Cerca de 11 mil itens publicados nas coleções (4.474 objetos, 2.756 fotos, 1.905 documentos e outros), segundo a contagem da plataforma Tainacan do site em novembro de 2026."
+maintainers:
+  kind: governo
+  name: Museu do Imigrante (Prefeitura de Bento Gonçalves)
+  note: Museu municipal instituído pelo Decreto de Lei nº 556, de 1974, a partir de uma exposição organizada em 1968 pela professora Ancilla Dall'Onder Zat e outros docentes da Escola Estadual Mestre Santa Bárbara. Funciona em prédio de 1913 tombado pelo município.
+  source: https://museudoimigrante.bentogoncalves.rs.gov.br/
+access:
+  level: abre-direto
+rights:
+  text: "As transcrições do Banco de Memória Oral são disponibilizadas para fins de preservação, pesquisa, educação e difusão da memória; a disponibilização não implica transferência de direitos autorais."
+  url: https://museudoimigrante.bentogoncalves.rs.gov.br/colecao-acervo-imaterial/alcides-grazia-centro/
+sample:
+  title: Alcides Grazia – Centro
+  url: https://museudoimigrante.bentogoncalves.rs.gov.br/colecao-acervo-imaterial/alcides-grazia-centro/
+  seen: Transcrição em PDF de entrevista gravada em minifita nos anos 1990 por Terciane Ângela Lucchesi e Bernardete Schiavo Caprara, sobre a iluminação pública a querosene de 1923 e o primeiro calçamento do centro.
+sources:
+  - text: Página inicial do repositório, com a história do museu
+    url: https://museudoimigrante.bentogoncalves.rs.gov.br/
+  - text: Ficha do museu na página de casos de uso do Tainacan
+    url: https://tainacan.org/casos-de-uso/museu-do-imigrante-de-bento-goncalves/
+checked_at: "2026-11-29"
+pending:
+  - A descrição do item de exemplo chama o entrevistado de "Alcides Delorenzi", diferente do título e do campo de entrevistado ("Alcides Grazia").
+  - As fotografias não tiveram licença de uso conferida.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: museu-do-imigrante-bento-goncalves.jpg
+  page: https://museudoimigrante.bentogoncalves.rs.gov.br/colecoes/
+  width: 980
+  height: 665
+screen:
+  file: museu-do-imigrante-bento-goncalves-detail.jpg
+  page: https://museudoimigrante.bentogoncalves.rs.gov.br/colecoes/
+  width: 1280
+  height: 875

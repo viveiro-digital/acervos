@@ -1,0 +1,63 @@
+id: chanacomchana-um-outro-olhar
+name: Coleção Chanacomchana
+short_name: Chanacomchana
+status: rascunho
+axes:
+  - lgbt
+  - feminista
+  - grafica
+kind: acervo
+summary:
+  text: Iniciado em dezembro de 1982, como fanzine, o Chanacomchana teve 12 edições até maio de 1987, dando visibilidade às lésbicas e às lutas pelos direitos homossexuais do período.
+  lang: pt
+  url: https://www.umoutroolhar.com.br/2024/08/chanacomchana-todas-as-edicoes.html
+description: "As 12 edições do boletim do Grupo Ação Lésbica-Feminista (GALF), de São Paulo, publicadas de dezembro de 1982 a maio de 1987, apresentadas por Míriam Martinho, que fez e editou o boletim. Cada edição tem um post com resenha e contexto político; no da edição 5, há reproduções de páginas e a capa leva ao PDF da edição inteira no Google Drive. Os posts também linkam números do boletim Um Outro Olhar, que o GALF começou a publicar em 1987. Ficam no site Um Outro Olhar, no ar desde 2004, sobre o universo LGB com enfoque lésbico."
+site: https://www.umoutroolhar.com.br/
+collection: https://www.umoutroolhar.com.br/2024/08/chanacomchana-todas-as-edicoes.html
+place:
+  countries:
+    - BR
+  region: São Paulo
+  city: São Paulo
+languages:
+  - pt
+types:
+  - zines
+  - publicacoes
+themes:
+  - memoria-lesbica
+  - feminismos
+  - publicacao-independente
+  - imprensa-alternativa
+formats:
+  - pdf
+  - imagem
+  - texto
+period:
+  start: 1982
+  end: 1987
+  note: "Segundo a apresentação da coleção."
+size: "12 edições, segundo o site."
+maintainers:
+  kind: independente
+  name: Míriam Martinho
+  note: Míriam Martinho, cofundadora do GALF e editora do Chanacomchana, publica e comenta as edições no próprio site. Ela diz que começou a resenhar os números para responder a estudantes que a procuram e para situar o boletim no contexto da época.
+  source: https://www.umoutroolhar.com.br/2024/08/chanacomchana-todas-as-edicoes.html
+access:
+  level: abre-direto
+  note: Os PDFs ficam no Google Drive e abrem sem cadastro.
+rights:
+  text: Um Outro Olhar está licenciado sob uma licença Creative Commons Atribuição-Uso não-comercial-Vedada a criação de obras derivadas 3.0 Unported.
+  url: https://www.umoutroolhar.com.br/
+sample:
+  title: ChanacomChana 5, maio de 1984
+  url: https://www.umoutroolhar.com.br/2023/06/chanacomchana-5-resgate-e-edicao.html
+  seen: Post com a capa (com as chamadas "Ser ou estar homossexual?", "As lágrimas amargas de Petra von Kant" e "Desarmamento nuclear"), reproduções de páginas internas e link para o PDF "CCC 5" no Google Drive.
+sources:
+  - text: Apresentação da coleção, com a lista das 12 edições
+    url: https://www.umoutroolhar.com.br/2024/08/chanacomchana-todas-as-edicoes.html
+checked_at: "2026-11-29"
+pending:
+  - Só o PDF da edição 5 foi aberto; os outros links não foram conferidos um a um.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"

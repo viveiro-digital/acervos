@@ -1,0 +1,62 @@
+id: centro-de-memoria-da-amazonia
+name: Centro de Memória da Amazônia (UFPA)
+short_name: Centro de Memória da Amazônia
+status: publicado
+axes: [ territorio ]
+kind: centro-de-documentacao
+summary:
+  text: Salvaguarda, restauração e difusão do patrimônio judiciário e histórico da nossa Amazônia.
+  lang: pt
+  url: https://cma.ufpa.br/
+description: Guarda documentos do Tribunal de Justiça do Estado do Pará, do final do século XVIII a 1970, sobretudo processos cíveis e criminais. O site tem uma galeria com litografias de Belém de 1867 e fotografias do início do século XX do Acervo Clóvis Moraes Rêgo, além de bibliografia e área do pesquisador.
+site: https://cma.ufpa.br/
+collection: https://cma.ufpa.br/galeriaGeral.html
+sections:
+  - label: Galeria
+    url: https://cma.ufpa.br/galeriaGeral.html
+    note: Série Panorama do Pará em Doze Vistas, de J. L. Righini (1867), com 13 imagens de praças e prédios de Belém, e fotografias do Acervo Clóvis Moraes Rêgo.
+place:
+  countries: [ BR ]
+  region: Pará
+  city: Belém
+languages: [ pt ]
+types: [ documentos, fotografia, obras-de-arte ]
+themes: [ territorio, cotidiano ]
+formats: [ imagem ]
+period:
+  start: 1780
+  end: 1970
+  note: Os processos judiciais vão do final do século XVIII a 1970, segundo o site; a data inicial é aproximada.
+maintainers:
+  kind: universidade
+  name: Universidade Federal do Pará
+  note: Órgão suplementar ligado à Reitoria da UFPA, criado pela Resolução CONSUN nº 662/2009 em parceria com o Tribunal de Justiça do Estado do Pará.
+  source: https://cma.ufpa.br/
+access:
+  level: acesso-parcial
+  note: A galeria abre direto. Os documentos dos fundos são consultados pelo CMA, por e-mail, e o acervo de fotografias fica numa pasta no SharePoint da UFPA.
+care: Os processos judiciais envolvem pessoas comuns, inclusive vítimas e réus. O CMA restringe o acesso a casos de crimes sexuais.
+sample:
+  title: Panorama do Pará em Doze Vistas, de J. L. Righini
+  url: https://cma.ufpa.br/galeriaGeral.html
+  seen: A galeria mostra litografias de 1867 com legendas dos locais, como Largo das Mercês, Largo de Nazareth e Theatro de Nossa Senhora da Paz, com o nome atual de cada um.
+sources:
+  - text: Página inicial do CMA
+    url: https://cma.ufpa.br/
+  - text: Galeria
+    url: https://cma.ufpa.br/galeriaGeral.html
+checked_at: "2026-11-29"
+pending:
+  - Não foi confirmado quais documentos dos fundos judiciais já estão digitalizados e consultáveis online.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: centro-de-memoria-da-amazonia.jpg
+  page: https://cma.ufpa.br/galeriaGeral.html
+  width: 980
+  height: 665
+screen:
+  file: centro-de-memoria-da-amazonia-detail.jpg
+  page: https://cma.ufpa.br/galeriaGeral.html
+  width: 1280
+  height: 875

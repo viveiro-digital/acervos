@@ -1,0 +1,49 @@
+id: acervo-origens
+name: Acervo Origens
+status: rascunho
+axes: [ som ]
+kind: acervo
+summary:
+  text: O Acervo Origens é uma iniciativa do violeiro, pesquisador e produtor musical Cacai Nunes e visa pesquisar, catalogar, divulgar e compartilhar conteúdos musicais na internet
+  lang: pt
+  url: https://www.acervoorigens.com/
+description: "Blog de discos de música brasileira fora de catálogo, com destaque para pífano, viola, forró, samba e cantos de terreiro. Cada post traz a capa do LP ou compacto, um texto sobre o artista e o disco e um link para baixar o áudio. O blog também guarda os episódios do programa de rádio do mesmo nome, com a lista de faixas e o áudio no SoundCloud, além de vídeos e projetos. Os posts são marcados por artista, gênero e formato."
+site: https://www.acervoorigens.com/
+collection: https://www.acervoorigens.com/search/label/Lp%27s
+sections:
+  - label: Programa Acervo Origens
+    url: https://www.acervoorigens.com/search/label/Programa%20Acervo%20Origens
+    note: Episódios semanais do programa de rádio, cada um com a lista de faixas e o player do SoundCloud.
+  - label: Pífano
+    url: https://www.acervoorigens.com/search/label/P%C3%ADfano
+    note: Discos de bandas e tocadores de pífano, como o LP de João do Pife de 1967.
+place:
+  countries: [ BR ]
+languages: [ pt ]
+types: [ discos, som ]
+themes: [ musica, cultura-popular, radio ]
+formats: [ imagem, audio, texto ]
+maintainers:
+  kind: independente
+  name: Cacai Nunes
+  note: "Criado e mantido pelo violeiro, pesquisador e produtor Cacai Nunes, que assina os posts. Alguns textos são de colaboradores, como Gabriela Tunes."
+  source: https://www.acervoorigens.com/
+access:
+  level: abre-direto
+  note: Os discos são baixados num serviço externo (mega.nz) e os programas tocam pelo SoundCloud.
+care: Os discos são gravações comerciais, muitas fora de catálogo; os direitos continuam com artistas e gravadoras.
+sample:
+  title: João do Pife e seu conjunto - 1967
+  url: https://www.acervoorigens.com/2016/01/joao-do-pife-e-seu-conjunto-1967.html
+  seen: "O post, de 29 de janeiro de 2016, mostra a capa do LP, um texto de Gabriela Tunes sobre João Bibi dos Santos, tocador de pífano de Arapiraca (AL), e o botão para baixar o disco."
+sources:
+  - text: Apresentação do Acervo Origens, na barra lateral do blog
+    url: https://www.acervoorigens.com/
+  - text: Post sobre o fim do programa na Rádio Nacional
+    url: https://www.acervoorigens.com/2025/12/encerramento-do-acervo-origens-na-radio.html
+checked_at: "2026-11-29"
+pending:
+  - "O post de dezembro de 2025 diz que o programa ficou 15 anos no ar na Rádio Nacional e que 2026 marca 20 anos do Acervo Origens, mas o site não dá as datas de início."
+  - O site não informa quantos discos foram publicados.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"

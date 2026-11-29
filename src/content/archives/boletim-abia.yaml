@@ -1,0 +1,67 @@
+id: boletim-abia
+name: Boletim ABIA
+status: publicado
+axes:
+  - movimentos
+kind: acervo
+summary:
+  text: Boletim da Associação Brasileira Interdisciplinar de AIDS, do nº 1, de janeiro de 1988, ao nº 68, de 2025, com os números em PDF.
+  lang: pt
+description: "O boletim acompanha a epidemia de HIV e aids no Brasil desde janeiro de 1988. O nº 1 abre com o editorial \"Pra início de vôo\" e um desenho com trecho de carta de Henfil; o nº 2 se chama \"Quem semeia pânico, colhe epidemia\". Números mais recentes tratam de prevenção, PrEP, o remédio Truvada e ativismo digital. A lista vai da edição mais nova para a mais antiga, e cada edição tem um post com o PDF. O boletim fica na seção Acervo Digital do site da ABIA, ao lado de livros, relatórios, cartilhas e material de campanhas."
+site: https://abiaids.org.br/
+collection: https://abiaids.org.br/boletimabia/
+sections:
+  - label: Material de campanhas
+    url: https://abiaids.org.br/materialdecampanhas/
+    note: Folders, cartazes e cartilhas de prevenção feitos pela ABIA, com filtro por tipo.
+place:
+  countries:
+    - BR
+  region: Rio de Janeiro
+  city: Rio de Janeiro
+languages:
+  - pt
+types:
+  - publicacoes
+  - cartazes
+themes:
+  - aids
+  - imprensa-alternativa
+formats:
+  - pdf
+  - texto
+period:
+  start: 1988
+  note: "Do nº 1, de janeiro de 1988, ao nº 68, de setembro de 2025, segundo as datas da lista de boletins."
+maintainers:
+  kind: ong
+  name: ABIA - Associação Brasileira Interdisciplinar de AIDS
+  note: A ABIA edita o boletim e publica o arquivo no próprio site. Segundo o editorial do primeiro número, a associação foi formada por voluntários em dezembro de 1986, sob a presidência de Herbert de Souza.
+  source: https://abiaids.org.br/boletim-abia-no-01-pra-inicio-de-voo/
+access:
+  level: abre-direto
+  note: Os PDFs abrem sem cadastro. Os números antigos ficam hospedados em outro subdomínio da ABIA.
+sample:
+  title: Boletim ABIA nº 01 – Pra início de voo
+  url: https://abiaids.org.br/boletim-abia-no-01-pra-inicio-de-voo/
+  seen: O PDF digitalizado do boletim de janeiro de 1988, com o carimbo do centro de documentação da ABIA, o editorial "Pra início de vôo" e um trecho manuscrito e desenho de carta de Henfil.
+sources:
+  - text: Lista de boletins no Acervo Digital da ABIA
+    url: https://abiaids.org.br/boletimabia/
+  - text: Boletim nº 1, com o editorial de apresentação da associação
+    url: https://abiaids.org.br/boletim-abia-no-01-pra-inicio-de-voo/
+checked_at: "2026-11-29"
+pending:
+  - Não foi conferido se todos os 68 números têm PDF.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: boletim-abia.jpg
+  page: https://abiaids.org.br/boletimabia/
+  width: 980
+  height: 665
+screen:
+  file: boletim-abia-detail.jpg
+  page: https://abiaids.org.br/boletimabia/
+  width: 1280
+  height: 875

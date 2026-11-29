@@ -1,0 +1,57 @@
+id: velhos-mestres
+name: Velhos Mestres
+alternative_names:
+  - O ABC de Grandes Mestres de Capoeira
+  - The ABC of Old Masters of Capoeira
+status: rascunho
+axes: [ negra ]
+kind: arquivo
+summary:
+  text: Paginas sobre os Grandes Mestres de Capoeira
+  lang: pt
+  url: https://velhosmestres.com/br/pastinha
+description: "O site reúne, em português e inglês, a trajetória de mestres de capoeira da Bahia, com páginas principais para Pastinha, Besouro, Cobrinha Verde, Waldemar e Gato Preto. Cada mestre tem uma cronologia ano a ano em que cada entrada transcreve uma matéria de jornal ou revista (A Tarde, Jornal do Brasil, O Globo, Tribuna da Bahia, entre outros) ou apresenta fotos e depoimentos, além de álbuns de fotografias. Há também estudos temáticos, como O Segredo de São Bento, e notas de aniversário e de morte de outros mestres antigos."
+site: https://velhosmestres.com/
+collection: https://velhosmestres.com/br/pastinha
+sections:
+  - label: Mestre Pastinha
+    url: https://velhosmestres.com/br/pastinha
+    note: Cronologia de 1889 a 1981 com mais de 200 entradas, entre matérias de jornal transcritas e fotos, e álbuns de imagens do mestre e da sua academia no Pelourinho.
+place:
+  countries: [ BR ]
+  region: Bahia
+  city: Salvador
+languages: [ pt, en ]
+types: [ jornais, fotografia ]
+themes: [ cultura-popular ]
+formats: [ texto, imagem ]
+period:
+  start: 1889
+  end: 1981
+  note: "Datas da cronologia de Mestre Pastinha; o site segue publicando notas sobre mestres vivos."
+maintainers:
+  kind: nao-informado
+  note: O site não diz quem o mantém; o rodapé traz apenas "Copyrights © 2015-2026 by Velhos Mestres" e um e-mail de contato. Em 2025 o blog comemorou 10 anos do site.
+  source: https://velhosmestres.com/br/blog-28
+access:
+  level: abre-direto
+  note: As matérias aparecem transcritas, sem a imagem da página original do jornal.
+rights:
+  text: "Copyrights © 2015-2026 by Velhos Mestres"
+  url: https://velhosmestres.com/br/pastinha-1979-3
+sample:
+  title: "A Tarde: Mestre Pastinha tenta reviver, na miséria, o seu passado de glórias (5 de maio de 1979)"
+  url: https://velhosmestres.com/br/pastinha-1979-3
+  seen: Transcrição integral da matéria sobre a reabertura da academia de Pastinha na Rua Gregório de Matos, no Pelourinho, e o abandono do mestre aos 90 anos, com o nome do jornal e a data.
+sources:
+  - text: Página de Mestre Pastinha, com a cronologia e os álbuns
+    url: https://velhosmestres.com/br/pastinha
+  - text: Post "10 anos do site velhosmestres.com"
+    url: https://velhosmestres.com/br/blog-28
+checked_at: "2026-11-29"
+pending:
+  - As matérias transcritas não indicam em que arquivo ou coleção o original foi consultado.
+  - A página inicial em /br/ retorna erro 403; a versão em português abre pelas páginas internas.
+  - O site liga para uma conta no Flickr (https://www.flickr.com/photos/136457066@N02/) que não foi aberta.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"

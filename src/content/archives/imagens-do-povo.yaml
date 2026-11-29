@@ -1,0 +1,81 @@
+id: imagens-do-povo
+name: Imagens do Povo
+status: publicado
+axes:
+  - territorio
+kind: acervo
+summary:
+  text: O Imagens do Povo (IP) é um programa de documentação e pesquisa fotográfica do cotidiano das periferias, de formação e inserção de fotógrafas/os populares no mercado de trabalho.
+  lang: pt
+  url: https://imagensdopovo.org.br/sobre-nos/
+description: "Banco de imagens do programa Imagens do Povo, com fotografias de favelas e periferias feitas por fotógrafas e fotógrafos populares, entre eles ex-alunos da Escola de Fotografia Popular. As imagens ficam em galerias temáticas, como Arquitetura, Favela, Paisagens e Retratos, e cada foto traz legenda com o local, nome do fotógrafo, palavras-chave e dados do arquivo. A busca é por palavras-chave, com filtros, e o programa cita entre os clientes editoras, instituições sem fins lucrativos e agências de comunicação."
+site: https://imagensdopovo.org.br/
+collection: https://imagensdopovo.photoshelter.com/
+sections:
+  - label: Como pesquisar
+    url: https://imagensdopovo.org.br/como-pesquisar/
+    note: Instruções de busca por palavras-chave, sem acento, e lista das palavras mais pesquisadas, como favela, arquitetura, cotidiano e festa popular.
+  - label: Galeria Arquitetura
+    url: https://imagensdopovo.photoshelter.com/gallery/Arquitetura/G0000plE_s27YkuY
+    note: Galeria de fotos de casas, lajes, becos e conjuntos habitacionais de favelas do Rio de Janeiro e do interior de Pernambuco.
+place:
+  countries:
+    - BR
+  region: Rio de Janeiro
+  city: Rio de Janeiro
+languages:
+  - pt
+types:
+  - fotografia
+themes:
+  - periferias
+  - cotidiano
+  - territorio
+formats:
+  - imagem
+  - metadados
+period:
+  start: 2004
+  note: "O programa foi fundado em 2004, segundo a página Sobre nós. O site não informa o período coberto pelas fotos."
+maintainers:
+  kind: ong
+  name: Observatório de Favelas
+  note: O programa foi fundado em 2004 pelo Observatório de Favelas, em parceria com o fotógrafo documentarista João Roberto Ripper. Fotógrafas e fotógrafos populares parceiros atuam como agência-escola, e a Galeria 535, espaço de exposições do programa, fica na sede do Observatório, na Maré.
+  source: https://imagensdopovo.org.br/sobre-nos/
+access:
+  level: abre-direto
+  note: Nas cópias arquivadas, as galerias e as páginas de foto abrem sem cadastro. O banco ao vivo exige verificação reCAPTCHA, o que impediu a consulta direta.
+rights:
+  text: "Copyright Francisco Valdean / Imagens do Povo"
+  url: https://imagensdopovo.photoshelter.com/gallery-image/Arquitetura/G0000plE_s27YkuY/I00009TgwAPm8GJo
+care: Muitas fotos retratam moradoras e moradores de favelas em suas casas. O próprio programa diz trabalhar com "retorno às/aos fotografadas/os" e para desconstruir estigmas sobre esses territórios; o uso das imagens deve seguir esse cuidado e respeitar os direitos informados em cada foto.
+sample:
+  title: "ip000243.jpg, Conjunto Habitacional Nova Maré"
+  url: https://web.archive.org/web/20261113200748if_/https://imagensdopovo.photoshelter.com/gallery-image/Arquitetura/G0000plE_s27YkuY/I00009TgwAPm8GJo
+  seen: Na cópia do Internet Archive, a foto aparece na galeria Arquitetura (imagem 2 de 24), com a legenda "Conjunto Habitacional Nova Maré ao fundo a favela Nova Holanda e Parque União. Conjunto de favelas da Maré, Rio de Janeiro, Brasil", crédito a Francisco Valdean, arquivo de 3008x2000 pixels e palavras-chave como habitação, paisagem e arquitetura.
+sources:
+  - text: Página Sobre nós, com a história do programa e do acervo digital
+    url: https://imagensdopovo.org.br/sobre-nos/
+  - text: Página Nosso acervo
+    url: https://imagensdopovo.org.br/nosso-acervo/
+  - text: Página Como pesquisar
+    url: https://imagensdopovo.org.br/como-pesquisar/
+  - text: Galeria Arquitetura no banco de imagens, em cópia do Internet Archive de 2016
+    url: https://web.archive.org/web/20161113025059if_/http://imagensdopovo.photoshelter.com:80/gallery/Arquitetura/G0000plE_s27YkuY
+checked_at: "2026-11-29"
+pending:
+  - O banco ao vivo (PhotoShelter) exige reCAPTCHA; a conferência foi feita por cópias do Internet Archive (foto de 2026-11-13, galeria de 2016, páginas do site de 2025).
+  - O site não informa o total de fotos do banco nem o período coberto.
+  - Conferir ao vivo se as galerias ainda abrem sem cadastro e quais são as condições de uso das imagens.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: imagens-do-povo.jpg
+  page: https://imagensdopovo.org.br/
+  width: 980
+  height: 665
+screen:
+  file: imagens-do-povo-detail.jpg
+  page: https://imagensdopovo.org.br/
+  width: 1280
+  height: 875

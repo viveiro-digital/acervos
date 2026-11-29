@@ -1,0 +1,66 @@
+id: memoria-ferroviaria-unesp
+name: Memória Ferroviária
+status: publicado
+axes: [ territorio ]
+kind: projeto-de-pesquisa
+summary:
+  text: O projeto visa caracterizar sistemas histórico-espaciais de produção do transporte e a gestão pública de seus vestígios a partir de abordagens baseadas em direitos humanos e humanidades digitais.
+  lang: pt
+  url: https://memoriaferroviaria.assis.unesp.br/?page_id=40
+description: As coleções online, montadas no Tainacan, reúnem entrevistas em áudio com transcrição, fotografias de estações, pontes e viadutos, mapas e plantas, e cópias digitais de relatórios anuais das companhias ferroviárias paulistas, feitas em parceria com o Arquivo Público do Estado de São Paulo. O recorte é o interior de São Paulo, com trechos da Companhia Paulista, da Companhia Mogiana e da E. F. Sorocabana em cidades como Campinas, Jundiaí, Rio Claro, Bauru e Sorocaba. A busca é feita por coleção, com filtros por palavra-chave.
+site: https://memoriaferroviaria.assis.unesp.br/
+collection: https://memoriaferroviaria.assis.unesp.br/colecoes/
+sections:
+  - label: História oral
+    url: https://memoriaferroviaria.assis.unesp.br/colecoes/colecao-audiovisual/
+    note: 143 itens publicados, em geral entrevistas em áudio com transcrição para baixar, indexadas por cidade.
+  - label: Iconográfica
+    url: https://memoriaferroviaria.assis.unesp.br/colecoes/colecao-iconografica/
+    note: 270 imagens de estruturas ferroviárias, como estações, viadutos e pontilhões das linhas Mogiana, Paulista e Sorocabana.
+  - label: Relatórios das companhias
+    url: https://memoriaferroviaria.assis.unesp.br/colecoes/colecao-textual/
+    note: "199 relatórios digitalizados da Companhia Paulista (1869-1971), da Mogiana (1873-1930), da Ituana e das várias fases da Sorocabana."
+place:
+  countries: [ BR ]
+  region: São Paulo
+languages: [ pt ]
+types: [ historia-oral, fotografia, mapas, documentos ]
+themes: [ trabalho, territorio ]
+formats: [ audio, imagem, pdf, texto ]
+period:
+  start: 1867
+  end: 1971
+  note: "Período de operação das companhias estudadas, segundo a página do projeto."
+size: "Cerca de 1.280 itens publicados nas coleções, segundo a contagem da plataforma Tainacan do site em novembro de 2026."
+maintainers:
+  kind: universidade
+  name: Grupo de pesquisa Cultura e Sociedade (UNESP Assis)
+  note: Coordenado pelo professor E. Romero de Oliveira, da UNESP, por meio do grupo de pesquisa Cultura e Sociedade, registrado no CNPq desde 2004. A fase atual tem financiamento da FAPESP (processo 22/15050-2).
+  source: https://memoriaferroviaria.assis.unesp.br/?page_id=40
+access:
+  level: abre-direto
+sample:
+  title: Dejair Aparecido de Oliveira
+  url: https://memoriaferroviaria.assis.unesp.br/colecoes/colecao-audiovisual/dejair-aparecido-de-oliveira/
+  seen: Entrevista em áudio para baixar, com arquivo de transcrição anexo, entrevistadora Ketlyn Moreira Feltrin e palavra-chave SP/Jundiaí.
+sources:
+  - text: Página "O Projeto", com coordenação, fases e financiamento
+    url: https://memoriaferroviaria.assis.unesp.br/?page_id=40
+  - text: Página das coleções
+    url: https://memoriaferroviaria.assis.unesp.br/colecoes/
+checked_at: "2026-11-29"
+pending:
+  - A página do item de história oral não informa a data da entrevista nem a relação da pessoa entrevistada com a ferrovia.
+  - O site não traz declaração de direitos de uso das entrevistas e fotografias.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: memoria-ferroviaria-unesp.jpg
+  page: https://memoriaferroviaria.assis.unesp.br/colecoes/
+  width: 980
+  height: 665
+screen:
+  file: memoria-ferroviaria-unesp-detail.jpg
+  page: https://memoriaferroviaria.assis.unesp.br/colecoes/
+  width: 1280
+  height: 875
