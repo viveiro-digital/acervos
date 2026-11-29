@@ -4,12 +4,11 @@ status: publicado
 axes:
   - grafica
 kind: arquivo
-summary: Exposições online sobre cartazes da América Latina e do Caribe.
-description: A Gráfica Latina mostra seu material em exposições online. A do cartaz anticolonial trata de Porto Rico e do Taller Alacrán, de Antonio Martorell, com cartazes dos anos 1970.
-own_words:
+summary:
   text: Gráfica Latina es un archivo digital y móvil de diseño gráfico latinoamericano
   lang: es
   url: https://graficalatina.com/
+description: "O material aparece em exposições online e em mostras físicas de cartazes de protesto, como as da Cohen Gallery, da Brown University, e do WaterFire Arts Center, em Providence (EUA). A exposição online sobre o cartaz anticolonial trata de Porto Rico e do Taller Alacrán, de Antonio Martorell, com cartazes dos anos 1970."
 site: https://graficalatina.com/
 collection: https://graficalatina.com/
 place:
@@ -31,7 +30,7 @@ period:
   start: 1970
 maintainers:
   kind: nao-informado
-  note: Não encontramos no site quem mantém o arquivo.
+  note: O site não diz quem mantém o arquivo.
 access:
   level: abre-direto
   note: As imagens estão em resolução de tela e não têm ficha própria.
@@ -52,8 +51,9 @@ screen:
   page: https://cartelanticolonial.graficalatina.com/
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 pending:
   - Descobrir quem mantém o arquivo.
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

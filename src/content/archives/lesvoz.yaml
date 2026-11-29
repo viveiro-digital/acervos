@@ -7,8 +7,11 @@ order: 5
 axes:
   - lgbt
 kind: arquivo
-summary: A revista lésbica feminista mexicana LeSVOZ, desde 1996, para ler online.
-description: A LeSVOZ é uma organização lésbica feminista mexicana que publica uma revista desde 1996. No arquivo histórico, as edições, inclusive as esgotadas, podem ser lidas no visualizador do site.
+summary:
+  text: LeSVOZ, la revista de Cultura Lésbica Feminista de México, de lesbianas para todas las mujeres.
+  lang: es
+  url: https://www.lesvoz.org/archivo_revistas/archivo-historico-revista-lesvoz/
+description: "A revista bimestral começou a sair em janeiro de 1996. O arquivo histórico digitaliza os números esgotados, de 1 a 40: em novembro de 2026 abriam no visualizador os números 1 a 6 (1996 a 1998), e os números 7 a 12 apareciam como \"próximamente\". Os números ainda à venda só entram quando se esgotam."
 site: https://www.lesvoz.org/
 collection: https://www.lesvoz.org/archivo_revistas/archivo-historico-revista-lesvoz/
 place:
@@ -29,7 +32,7 @@ period:
   start: 1996
 maintainers:
   kind: ong
-  note: A própria organização mantém o arquivo do que publicou.
+  note: Organização sem fins lucrativos de mulheres lésbicas feministas, que edita a revista e mantém o arquivo do que publicou. Vende coleções reimpressas a bibliotecas e arquivos.
   source: https://www.lesvoz.org/archivo_revistas/lesvoz-01/
 access:
   level: abre-direto
@@ -48,9 +51,10 @@ screen:
   page: https://www.lesvoz.org/archivo_revistas/archivo-historico-revista-lesvoz/
   width: 1280
   height: 875
-checked_at: "2026-11-22"
+checked_at: "2026-11-29"
 created_at: "2026-11-22"
 updated_at: "2026-11-29"
 sources:
   - text: Arquivo histórico da revista
     url: https://www.lesvoz.org/archivo_revistas/archivo-historico-revista-lesvoz/
+link_status: no-ar

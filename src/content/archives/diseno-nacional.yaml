@@ -9,19 +9,20 @@ order: 7
 axes:
   - grafica
 kind: arquivo
-summary: Cartazes, anúncios e impressos da história do design chileno, de 1840 a 2000.
-description: "Diseño Nacional reúne cerca de 5 mil imagens de impressos e produtos chilenos feitos entre 1840 e 2000, em seis áreas: cartazes, editorial, publicidade, marcas, símbolos e ilustração. Cada peça tem ficha com autoria, ano e arquivo de origem. Entre os cartazes políticos está o de Jorge Castillo Rojas para o ano dos direitos humanos de 1978, em plena ditadura."
-own_words:
+summary:
   text: Diseño Nacional - Archivo Gráfico de Chile, es una iniciativa de difusión de la historia del diseño y la cultura material en nuestro país
   lang: es
   url: https://www.disenonacional.cl/
+description: "Cerca de 5 mil imagens de impressos e produtos chilenos feitos entre 1840 e 2000, divididas em cartazes, editorial, publicidade, marcas, produtos e simbologia. Dá para filtrar por setor, década e arquivo de origem, como a Biblioteca Nacional de Chile, as bibliotecas da UC e o INAPI. Cada peça tem ficha com título, ano, autoria, cidade e licença."
 site: https://www.disenonacional.cl/
 collection: https://www.disenonacional.cl/carteles/carteles-politicos/
 sections:
-  - label: Cartazes culturais
+  - label: Carteles Culturales
     url: https://www.disenonacional.cl/carteles/carteles-culturales/
-  - label: Design da informação
+    note: 102 cartazes de teatro, cinema, poesia e exposições, de designers como Mario Tapia, Andrea Goic e Toño Cadima.
+  - label: Diseño de Información
     url: https://www.disenonacional.cl/editorial/diseno-de-informacion/
+    note: "123 peças: atlas, mapas, material de uma campanha contra doenças venéreas de 1941 e documentos como uma cédula de identidade universitária de 1973."
 place:
   countries:
     - CL
@@ -49,7 +50,7 @@ maintainers:
 access:
   level: abre-direto
 rights:
-  text: Uso não comercial com atribuição (CC BY-NC), segundo a ficha que conferimos.
+  text: Uso não comercial com atribuição (CC BY-NC), segundo a ficha do cartaz de 1978 de Jorge Castillo Rojas.
   url: https://www.disenonacional.cl/todo-hombre-tiene-derecho-a-ser-persona-2/
 sample:
   title: Todo hombre tiene derecho a ser persona (1978)
@@ -68,6 +69,7 @@ screen:
   page: https://www.disenonacional.cl/carteles/carteles-culturales/
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 const pages = [
-  '/', '/?pais=BR', '/sobre/', '/metodologia/', '/contribuir/',
+  '/', '/?pais=BR', '/contribuir/',
   '/acervos/casca/', '/acervos/diseno-nacional/', '/acervos/irohin/', '/acervos/museu-kuahi/',
 ];
 
@@ -16,7 +16,7 @@ for (const p of pages) {
   });
 }
 
-test('axe após abrir uma ficha no catálogo', async ({ page }) => {
+test('axe após abrir uma entrada no catálogo', async ({ page }) => {
   await page.goto('/');
   await page.locator('a[data-open="casca"]').click();
   await expect(page.locator('article h1')).toBeVisible();

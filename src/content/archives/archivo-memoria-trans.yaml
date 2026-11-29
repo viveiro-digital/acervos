@@ -8,19 +8,20 @@ order: 11
 axes:
   - lgbt
 kind: arquivo
-summary: Álbuns de família, cartas e recortes guardados pela comunidade trans argentina.
-description: María Belén Correa fundou o arquivo a partir de um projeto pensado com Claudia Pía Baudracco, ambas ativistas trans, reunindo fotos e lembranças de companheiras sobreviventes. São mais de 15 mil documentos, do começo do século XX ao fim dos anos 1990. O catálogo descreve fundos e séries. Muitas imagens aparecem só em miniatura, e as cópias digitais são pedidas por e-mail.
-own_words:
+summary:
   text: El Archivo de la Memoria Trans (AMT) es un espacio para la protección, la construcción y la reivindicación de la memoria trans.
   lang: es
   url: https://archivotrans.ar/index.php/acerca
+description: María Belén Correa e Claudia Pía Baudracco, morta em 2012, imaginaram um lugar para reunir as fotos e lembranças das companheiras sobreviventes, e Correa levou a ideia adiante. O catálogo online foi montado em AtoM, e muitas imagens aparecem nele só em miniatura.
 site: https://archivotrans.ar/
 collection: https://atom.archivotrans.ar/
 sections:
   - label: Fundos e séries
     url: https://atom.archivotrans.ar/index.php/informationobject/browse
+    note: 45 fundos com o nome de cada mulher trans, divididos em seções como Personal, Laboral e Activismo.
   - label: Objetos digitais
     url: https://atom.archivotrans.ar/index.php/informationobject/browse?onlyMedia=1&topLod=0&view=card
+    note: 183 descrições com objeto digital, 167 delas imagens e 16 textos, em cartões com miniatura.
 place:
   countries:
     - AR
@@ -45,7 +46,7 @@ period:
 size: Mais de 15 mil documentos, segundo o site.
 maintainers:
   kind: comunitario
-  note: Fundado e mantido por mulheres trans ativistas e sobreviventes, segundo a página Acerca.
+  note: Mulheres trans ativistas e sobreviventes, que fundaram e mantêm o arquivo, segundo a página Acerca.
   source: https://archivotrans.ar/index.php/acerca
 access:
   level: acesso-parcial
@@ -53,7 +54,7 @@ access:
 rights:
   text: Quem usar os documentos deve citar a procedência.
   url: https://atom.archivotrans.ar/index.php/claudia-pia-baudracco-132
-care: O acervo tem fotografias, documentos de identidade, cartas e registros policiais de pessoas reais, muitas já falecidas. Por isso não reproduzimos imagens do acervo, e a amostra é uma série de anotações, não um retrato.
+care: O acervo tem fotografias, documentos de identidade, cartas e registros policiais de pessoas reais, muitas já falecidas. Por isso nenhuma imagem do acervo é reproduzida aqui, e a amostra é uma série de anotações, não um retrato.
 sample:
   title: Anotaciones personales (série, 1996–2012)
   url: https://atom.archivotrans.ar/index.php/anotaciones-personales
@@ -75,6 +76,7 @@ screen:
   page: https://atom.archivotrans.ar/index.php/informationobject/browse?onlyMedia=1&topLod=0&view=card
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

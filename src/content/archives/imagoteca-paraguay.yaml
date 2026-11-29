@@ -1,0 +1,58 @@
+id: imagoteca-paraguay
+name: Imagoteca
+status: publicado
+axes: [ grafica, indigena ]
+kind: acervo
+summary:
+  text: "El criterio de selección de las imágenes es nacional: son grabados ilustrativos, fotos, mapas, billetes, cartas postales de o sobre el Paraguay"
+  lang: es
+  url: https://imagoteca.com.py/sobre-el-proyecto/
+description: "A historiadora começou a juntar as imagens em 1983, segundo reportagem do La Nación, e o site foi ao ar em 2021, feito por Chacra Creativa e Raver Studio. Os itens estão divididos em cartografia, cartões-postais, gravuras, fotografias, numismática e outras imagens, e cada um traz título, medidas, lugar e data aproximada. Há fotos de povos indígenas do Chaco, festas e vida urbana; parte das fotos sem autor ou data foi identificada com ajuda do público."
+site: https://imagoteca.com.py/
+collection: https://imagoteca.com.py/category/fotografias/
+sections:
+  - label: Cartas postales
+    url: https://imagoteca.com.py/category/cartas-postales/
+    note: Postais de Asunción e de igrejas do interior, como Humaitá e Ybycuí, parte delas doada por Ricardo Scavone Yegros.
+  - label: Cartografía
+    url: https://imagoteca.com.py/category/cartografia/
+    note: Mapas do Paraguai e da região do Prata, de mapas franceses a uma planta de Asunción e o "mapa trágico" da região Oriental.
+  - label: Grabados
+    url: https://imagoteca.com.py/category/grabados/
+    note: Gravuras de animais, como o porco-espinho, o bicho-preguiça e a lhama, e de tipos humanos, como "Un paraguayo".
+  - label: Numismática
+    url: https://imagoteca.com.py/category/numismatica/
+    note: Medalhas, moedas comemorativas e fichas (tokens) de empresas do Chaco, como as de Puerto Sastre e Puerto Pinasco.
+place:
+  countries: [ PY ]
+languages: [ es ]
+types: [ fotografia, postais, mapas, obras-de-arte ]
+themes: [ cultura-popular, indigena ]
+formats: [ imagem ]
+size: "Cerca de 3 mil imagens, 600 mapas e 900 cartões-postais originais, segundo reportagem de 2021."
+maintainers:
+  kind: independente
+  name: Milda Rivarola
+  note: "As imagens pertencem a um acervo privado, citado como \"Acervo Milda Rivarola\"; quem publica os itens no site é a própria historiadora."
+  source: https://imagoteca.com.py/sobre-el-proyecto/
+access:
+  level: abre-direto
+rights:
+  text: "Reprodução permitida em publicações, redes sociais e apresentações acadêmicas, citando \"Acervo Milda Rivarola en www.imagoteca.com.py\"."
+  url: https://imagoteca.com.py/sobre-el-proyecto/
+care: Muitas fotos de pessoas indígenas não identificam quem foi fotografado nem quem fotografou.
+sample:
+  title: Indígenas, apoyados en la pared de una casa
+  url: https://imagoteca.com.py/indigenas-apoyados-en-la-pared-de-una-casa/
+  seen: "A página abriu com a foto e a ficha: fotografia de 10 x 8 cm, Chaco, cerca de 1960, sem autor indicado."
+sources:
+  - text: Página "Sobre el proyecto"
+    url: https://imagoteca.com.py/sobre-el-proyecto/
+  - text: "La Nación (Paraguai), \"La Imagoteca de Milda Rivarola o la historia nacional en imágenes\", 29/8/2021"
+    url: https://www.lanacion.com.py/gran-diario-domingo/2021/08/29/la-imagoteca-de-milda-rivarola-o-la-historia-nacional-en-imagenes/
+checked_at: "2026-11-29"
+pending:
+  - Os números de acervo são da reportagem de 2021; o site não informa o total atual.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

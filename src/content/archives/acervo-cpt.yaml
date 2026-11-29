@@ -1,0 +1,65 @@
+id: acervo-cpt
+name: Acervo da Comissão Pastoral da Terra
+short_name: Acervo CPT
+alternative_names:
+  - Centro de Documentação Dom Tomás Balduino (Cedoc)
+status: publicado
+axes: [ movimentos ]
+kind: centro-de-documentacao
+summary:
+  text: O Centro de Documentação Dom Tomás Balduino (Cedoc) é um dos setores de assessoria da Comissão Pastoral da Terra (CPT).
+  lang: pt
+  url: https://cptnacional.org.br/acervo/cedoc/
+description: A Comissão Pastoral da Terra nasceu em junho de 1975, num encontro de bispos e prelados da Amazônia, e desde então registra conflitos que envolvem trabalhadores do campo. O acervo do site tem edições do jornal Pastoral da Terra, que circula desde dezembro de 1975, e os relatórios anuais Conflitos no Campo Brasil, publicados desde 1985. Tudo em PDF, com filtro por ano.
+site: https://cptnacional.org.br/
+collection: https://cptnacional.org.br/acervo/jornal-pastoral-da-terra/
+sections:
+  - label: Relatórios Conflitos no Campo Brasil
+    url: https://cptnacional.org.br/acervo/conflitos-no-campo/caderno-de-conflitos/
+    note: Os relatórios de 2006 a 2025 aparecem primeiro, cada um com PDF para baixar; o botão "Carregar mais" traz os anteriores.
+place:
+  countries: [ BR ]
+  region: Goiás
+  city: Goiânia
+languages: [ pt ]
+types: [ jornais, publicacoes, documentos ]
+themes: [ luta-pela-terra, trabalho, territorio, imprensa-alternativa ]
+formats: [ pdf, texto ]
+period:
+  start: 1979
+  note: "O filtro do jornal tem edições de 1979 e de 2010 em diante; os relatórios Conflitos no Campo saem desde 1985."
+size: "O Cedoc informa mais de 310 mil páginas digitalizadas no subfundo Conflitos no Campo, ainda fora do ar."
+maintainers:
+  kind: ong
+  name: Comissão Pastoral da Terra (CPT)
+  note: O Cedoc fica junto à Secretaria Nacional da CPT, em Goiânia. Os documentos vêm dos agentes da pastoral, de movimentos parceiros e de clipagem de imprensa, segundo o site.
+  source: https://cptnacional.org.br/acervo/cedoc/
+access:
+  level: acesso-parcial
+  note: Jornais e relatórios abrem direto em PDF. O fundo documental do Cedoc será aberto numa plataforma AtoM, ainda não lançada na data da consulta.
+sample:
+  title: Jornal Pastoral da Terra, edição 272
+  url: https://cptnacional.org.br/documento/jornal-pastoral-da-terra-edicao-272/
+  seen: A página da edição traz o PDF completo do jornal de 2026 para leitura e download.
+sources:
+  - text: Página do Cedoc Dom Tomás Balduino
+    url: https://cptnacional.org.br/acervo/cedoc/
+  - text: Página "Quem somos" da CPT
+    url: https://cptnacional.org.br/sobre-nos/quem-somos/
+checked_at: "2026-11-29"
+pending:
+  - Não abri as edições de 1979 do jornal; conferir se estão digitalizadas.
+  - Acompanhar o lançamento da plataforma AtoM com o Fundo Cedoc Dom Tomás Balduino (o site previa junho de 2025).
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: acervo-cpt.jpg
+  page: https://cptnacional.org.br/acervo/jornal-pastoral-da-terra/
+  width: 980
+  height: 665
+screen:
+  file: acervo-cpt-detail.jpg
+  page: https://cptnacional.org.br/acervo/jornal-pastoral-da-terra/
+  width: 1280
+  height: 875
+link_status: no-ar

@@ -1,0 +1,55 @@
+id: archivo-chile-ceme
+name: Archivo Chile
+status: rascunho
+axes: [ movimentos ]
+kind: centro-de-documentacao
+summary:
+  text: El portal del CEME es un archivo histórico, social, político y cultural básicamente de Chile.
+  lang: es
+  url: https://www.archivochile.com/Ceme/html/ceme1.html
+description: "A seção de movimentos sociais se divide em movimento operário, camponês, de pobladores, juvenil e estudantil, de mulheres, povos indígenas, igreja popular, sindicatos e exílio, com documentos em PDF. Há ainda seções de ditadura, direitos humanos, fotos e gráfica, música, áudio e vídeo. O CEME publicou também os sete números da Revista CEME, que estão no site."
+site: https://www.archivochile.com/
+collection: https://www.archivochile.com/Mov_sociales/html/mov_sociales.html
+sections:
+  - label: Movimiento de pobladores
+    url: https://www.archivochile.com/Mov_sociales/html/movsocia_poblador.html
+    note: Histórias de tomas e poblaciones como La Victoria, La Legua e Nueva La Habana, de 1952 em diante, e documentos de organizações de moradores até 2006, em PDF.
+  - label: Pueblos originarios
+    url: https://www.archivochile.com/Pueblos_originarios/pueblos_originarios.html
+    note: Índice com estudos, declarações, notícias de imprensa e documentos sobre a luta dos povos indígenas no Chile, incluindo textos de José Aylwin Oyarzún.
+  - label: Fotos y gráfica
+    url: https://www.archivochile.com/Fotos_Grafica/fotos_grafica.html
+    note: Séries de fotos e cartazes sobre Salvador Allende e a Unidad Popular, Miguel Enríquez e direitos humanos, em arquivos para baixar.
+place:
+  countries: [ CL, LATAM ]
+languages: [ es ]
+types: [ documentos, publicacoes, jornais, fotografia ]
+themes: [ trabalho, periferias, ditadura, feminismos ]
+formats: [ pdf, texto ]
+maintainers:
+  kind: nao-informado
+  name: Centro de Estudios Miguel Enríquez (CEME)
+  note: O site diz que o centro não tem fins lucrativos, mas não informa quem o integra nem onde fica.
+  source: https://www.archivochile.com/Ceme/html/ceme1.html
+access:
+  level: abre-direto
+  note: Site antigo, em frames; a página inicial indica última atualização em 2014.
+rights:
+  text: Os documentos são oferecidos "únicamente con fines de información y preferentemente educativo culturales".
+  url: https://www.archivochile.com/Ceme/html/ceme1.html
+sample:
+  title: "Memorias de la Dictadura en La Legua. Organizaciones sociales de La Legua y ECO"
+  url: https://www.archivochile.com/Mov_sociales/mov_pobla/MSmovpobla0001.pdf
+  seen: O link da lista de documentos do movimento de pobladores abriu um PDF de 71 páginas.
+sources:
+  - text: Página de apresentação do CEME
+    url: https://www.archivochile.com/Ceme/html/ceme1.html
+  - text: Índice da seção de movimentos sociais
+    url: https://www.archivochile.com/Mov_sociales/html/mov_sociales.html
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o ano de criação nem quem integra o CEME.
+  - Não consegui ler o texto do PDF da amostra (arquivo protegido); título conforme a lista do site.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

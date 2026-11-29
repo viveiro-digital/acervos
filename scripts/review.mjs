@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Lista o que falta conferir em cada ficha (campo `pending`).
+// Lista o que falta conferir em cada entrada (campo `pending`).
 // Uso: pnpm review
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -19,4 +19,4 @@ for (const r of records) {
   console.log(`${r.id} (${r.status})`);
   for (const p of r.pending) console.log(`  - ${p}`);
 }
-console.log(`\n${records.length} ficha(s) com pendências.`);
+console.log(`\n${records.length} entrada(s) com pendências.`);

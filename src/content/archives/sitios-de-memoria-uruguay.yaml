@@ -1,0 +1,62 @@
+id: sitios-de-memoria-uruguay
+name: Sitios de Memoria Uruguay
+status: publicado
+axes: [ movimentos ]
+kind: plataforma
+summary:
+  text: Este es un proyecto colectivo y militante que surge de la necesidad de contar con herramientas que sistematicen información que hasta ahora se encontraba dispersa o de difícil acceso.
+  lang: es
+  url: https://sitiosdememoria.uy/colectivo
+description: "O site foi apresentado em 1º de outubro de 2019, com apoio de Madres y Familiares de Uruguayos Detenidos Desaparecidos e da associação de ex-presos políticos CRYSOL. Tem mapa e lista de locais de repressão entre 1968 e 1985, páginas de vítimas, processos judiciais e arquivos militares e de inteligência. Na biblioteca, jornais, revistas e boletins digitalizados abrem página por página e em PDF, e as notas recortadas se ligam às vítimas e aos lugares citados."
+site: https://sitiosdememoria.uy/
+collection: https://sitiosdememoria.uy/prensa
+sections:
+  - label: Prensa y publicaciones periódicas
+    url: https://sitiosdememoria.uy/prensa
+    note: 4.300 registros entre exemplares completos e notas, em ordem de data, com os meios separados em imprensa crítica, clandestina, do exílio, estrangeira e outras.
+  - label: Publicaciones
+    url: https://sitiosdememoria.uy/publicaciones
+    note: Revistas e boletins digitalizados com organizações sociais, agrupados em sindicais, estudantis, políticos e religiosos, como Tupamaros e El Obrero Vidriero.
+  - label: Colecciones de organizaciones
+    url: https://sitiosdememoria.uy/coleccion
+    note: Publicações reunidas por organização, de Madres y Familiares e CRYSOL a FUCVAM, Serpaj e sindicatos.
+place:
+  countries: [ UY ]
+languages: [ es ]
+types: [ jornais, publicacoes, documentos, mapas ]
+themes: [ ditadura, imprensa-alternativa ]
+formats: [ imagem, pdf, texto ]
+size: 4.300 registros na seção de imprensa, entre exemplares completos e notas.
+maintainers:
+  kind: coletivo
+  note: Uma rede de ativistas e colaboradores envia documentos, materiais para digitalizar e depoimentos. O site não nomeia os integrantes.
+  source: https://sitiosdememoria.uy/colectivo
+access:
+  level: abre-direto
+rights:
+  text: Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional.
+  url: https://sitiosdememoria.uy/colectivo
+care: O site traz nomes e dados de vítimas da ditadura e de pessoas apontadas como repressoras.
+sample:
+  title: El Sol n° 76 (1/9/1961)
+  url: https://sitiosdememoria.uy/prensa/5053
+  seen: A página do jornal abriu com as 15 páginas digitalizadas e um link para o PDF completo; o exemplar vem do acervo da Fundación Vivián Trías.
+sources:
+  - text: Página "Colectivo", com a apresentação do projeto e a licença
+    url: https://sitiosdememoria.uy/colectivo
+  - text: Seção de imprensa digitalizada
+    url: https://sitiosdememoria.uy/prensa
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: sitios-de-memoria-uruguay.jpg
+  page: https://sitiosdememoria.uy/prensa
+  width: 980
+  height: 665
+screen:
+  file: sitios-de-memoria-uruguay-detail.jpg
+  page: https://sitiosdememoria.uy/prensa
+  width: 1280
+  height: 875
+link_status: no-ar

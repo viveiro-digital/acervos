@@ -1,0 +1,57 @@
+id: cuba-material
+name: Cuba Material
+status: publicado
+axes: [ grafica ]
+kind: arquivo
+summary:
+  text: Cuba Material es un archivo de la cultura material cubana, y de las prácticas y significados asociados con esta.
+  lang: es
+  url: https://cubamaterial.com/descripcion-del-proyecto-cuba-material/
+description: "Objetos, documentos e roupas feitos, vendidos ou usados em Cuba entre 1959 e 1989, do sabonete e da caneta aos móveis e eletrodomésticos. Cada item vira um post com fotografia, legenda e texto, muitas vezes com o depoimento de quem viveu a época."
+site: https://cubamaterial.com/
+collection: https://cubamaterial.com/
+place:
+  countries: [ CU ]
+languages: [ es ]
+types: [ objetos, fotografia, documentos, discos ]
+themes: [ cotidiano, cultura-popular, design-grafico ]
+formats: [ imagem, texto ]
+period:
+  start: 1959
+  end: 1989
+  note: Período de maior interesse do projeto, segundo a descrição.
+maintainers:
+  kind: independente
+  name: María A. Cabrera Arús
+  note: Projeto pessoal da autora, doutora em sociologia pela New School for Social Research, que recebe as contribuições por e-mail. Ernesto Sánchez de la Osa, da empresa de software Al Cubo, da Cidade do México, mantém e atualiza o site.
+  source: https://cubamaterial.com/descripcion-del-proyecto-cuba-material/
+access:
+  level: abre-direto
+rights:
+  text: Licença CC BY-NC-SA 4.0, segundo o rodapé do site.
+  url: https://cubamaterial.com/
+sample:
+  title: mercado negro de pitusas
+  url: https://cubamaterial.com/blog/venta-de-pitusas/
+  seen: "O post mostra a foto de uma etiqueta de jeans Franco Pugi (\"Colección Cuba Material\") e o depoimento de um músico sobre a revenda de jeans em Havana nos anos 1990."
+sources:
+  - text: Descrição do projeto
+    url: https://cubamaterial.com/descripcion-del-proyecto-cuba-material/
+  - text: Página da autora
+    url: https://cubamaterial.com/maria-a-cabrera-arus/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o ano de início do projeto.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: cuba-material.jpg
+  page: https://cubamaterial.com/
+  width: 980
+  height: 665
+screen:
+  file: cuba-material-detail.jpg
+  page: https://cubamaterial.com/
+  width: 1280
+  height: 875
+link_status: no-ar

@@ -7,19 +7,17 @@ order: 13
 axes:
   - grafica
 kind: arquivo
-summary: Cartazes mexicanos organizados por designer, com uma cronologia do cartaz no país.
-description: No Cartel México, cada designer tem uma página com biografia e cartazes, como os de Sergio Grande sobre justiça e crianças migrantes. Há também coleções temáticas e uma cronologia de coletivos, exposições e concursos.
-own_words:
+summary:
   text: Somos un archivo digital de acceso libre y abierto que preserva, organiza y difunde el cartel.
   lang: es
   url: https://cartelmexico.org/
+description: O arquivo é organizado por designer. Cada um tem uma página com biografia e cartazes em imagem, como os de Sergio Grande sobre justiça e crianças migrantes. Os cartazes não têm ficha própria nem data.
 site: https://cartelmexico.org/
 collection: https://cartelmexico.org/disenadores/
 sections:
-  - label: Coleções de cartazes
-    url: https://cartelmexico.org/colecciones-de-cartel/
-  - label: Cronologia do cartaz
+  - label: Cronología del cartel en México
     url: https://cartelmexico.org/cronologia/
+    note: Linha do tempo com 29 marcos, do nascimento de José Guadalupe Posada (1852) a 2012, entre coletivos, exposições e concursos.
 place:
   countries:
     - MX
@@ -35,7 +33,7 @@ formats:
 maintainers:
   kind: coletivo
   name: Conselho do Cartel México
-  note: A página Nosotros lista um conselho de designers, um conselho honorário e universidades aliadas, como a UNAM e a Universidad Veracruzana, sem explicar o papel de cada uma.
+  note: Um conselho de designers, ao lado de um conselho honorário e de universidades aliadas, como a UNAM e a Universidad Veracruzana. A página Nosotros não explica o papel de cada um.
   source: https://cartelmexico.org/nosotros/
 access:
   level: abre-direto
@@ -59,6 +57,7 @@ screen:
   page: https://cartelmexico.org/#disenadores
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

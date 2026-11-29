@@ -1,0 +1,65 @@
+id: memorias-indigenas-rondonia
+name: Memórias Indígenas em Rondônia e Noroeste de Mato Grosso
+short_name: Memórias Indígenas RO
+status: publicado
+axes: [ indigena ]
+kind: plataforma
+summary:
+  text: "Este site foi pensado por pesquisadores/pesquisadoras indígenas e não indígenas para trazer informações sobre os povos Makurap, Wajuru, Djeoromitxi, Kanoé, Paiter–Suruí, Karo-Arara"
+  lang: pt
+  url: https://projetomemoriasindigenasro.unir.br/homepage
+description: Começou em 2016 como projeto de pesquisa da Universidade Federal de Rondônia e depois passou a incluir os Karitiana, Aruá, Guarasugwe, Aikanã, Uru-Eu-Wau-Wau, Akuntsu, Ikólóéhj Gavião, Pangỹjej Zoró e Oro Win. O menu é organizado por povo, e cada página reúne histórias, registros de saberes, pintura, cartografia e documentários. Há ainda uma seção de livros e materiais didáticos em PDF, parte deles feita por estudantes da Licenciatura em Educação Intercultural da UNIR. Em 2021 o projeto recebeu recursos da Lei Aldir Blanc em Rondônia para recompor a plataforma.
+site: https://projetomemoriasindigenasro.unir.br/homepage
+collection: https://projetomemoriasindigenasro.unir.br/pagina/exibir/18440
+sections:
+  - label: Makurap
+    url: https://projetomemoriasindigenasro.unir.br/pagina/exibir/2495
+    note: Página do povo Makurap, com história, pinturas, documentário, roça e alimentação, cartografia e o passo a passo da panela de barro.
+  - label: Livros e materiais didáticos
+    url: https://projetomemoriasindigenasro.unir.br/pagina/exibir/15696
+    note: Cerca de 25 PDFs para baixar, entre cadernos da Terra Indígena Sete de Setembro, cartilhas de mediadores Suruí, Arara e Cinta Larga e o livro Histórias Makurap no tempo dos seringais.
+  - label: Cartografias e mapas
+    url: https://projetomemoriasindigenasro.unir.br/pagina/exibir/3748
+    note: Cinco mapas, entre eles o das terras indígenas de Rondônia por município e o das Terras Indígenas Rio Branco e Massaco.
+place:
+  countries: [ BR ]
+  region: Rondônia e noroeste de Mato Grosso
+languages: [ pt ]
+types: [ fotografia, publicacoes, mapas, audiovisual ]
+themes: [ indigena, territorio ]
+formats: [ imagem, texto, pdf ]
+maintainers:
+  kind: universidade
+  name: Departamento de Educação Intercultural da UNIR, campus Ji-Paraná
+  note: Coordenação de Maria Lucia Cereda Gomide e Roseline Mezacasa, com pesquisadoras e pesquisadores indígenas dos povos participantes como colaboradores. Segundo o site, os temas registrados seguiram o interesse dos próprios povos.
+  source: https://projetomemoriasindigenasro.unir.br/pagina/exibir/4047
+access:
+  level: abre-direto
+rights:
+  text: "Para reprodução de textos e imagens do site citar os créditos e o nome do projeto. Todos os direitos reservados aos indígenas e ao projeto."
+  url: https://projetomemoriasindigenasro.unir.br/pagina/exibir/4047
+sample:
+  title: A construção da panela de barro (Makurap)
+  url: https://projetomemoriasindigenasro.unir.br/galeria/exibir/1391
+  seen: Texto de Valdemir Makurap Awiwey descrevendo, passo a passo, como o povo Makurap faz a panela de barro, com duas fotografias.
+sources:
+  - text: Página "História do Projeto"
+    url: https://projetomemoriasindigenasro.unir.br/pagina/exibir/4046
+  - text: Página "Quem somos"
+    url: https://projetomemoriasindigenasro.unir.br/pagina/exibir/4047
+checked_at: "2026-11-29"
+pending:
+  - Não abri as páginas de documentários; conferir se os vídeos tocam no site.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: memorias-indigenas-rondonia.jpg
+  page: https://projetomemoriasindigenasro.unir.br/pagina/exibir/18440
+  width: 980
+  height: 665
+screen:
+  file: memorias-indigenas-rondonia-detail.jpg
+  page: https://projetomemoriasindigenasro.unir.br/pagina/exibir/18440
+  width: 1280
+  height: 875
+link_status: no-ar

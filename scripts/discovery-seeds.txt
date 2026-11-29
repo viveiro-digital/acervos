@@ -1,0 +1,4 @@
+# Links para o `pnpm discover` conferir, um por linha, com um nome opcional depois.
+# Cole aqui sugestões do formulário, links de guias e listas, ou achados soltos.
+# Exemplo:
+# https://exemplo.org/acervo  Nome do acervo

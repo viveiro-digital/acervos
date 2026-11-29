@@ -1,0 +1,59 @@
+id: archivo-comunitario-el-alto
+name: Archivo Comunitario de El Alto
+short_name: ACEA
+status: publicado
+axes: [ territorio, indigena ]
+kind: arquivo
+summary:
+  text: El Archivo Comunitario de El Alto es un repositorio digital destinado a albergar múltiples soportes documentales y bibliografía especializada sobre dicha ciudad
+  lang: es
+  url: https://archivoelalto.org/
+description: "O site, feito em Tainacan, separa o material em texto, imagem, áudio, vídeo e cifras, com fichas que trazem autor, fonte, tema e ponto no mapa da cidade. Há fotos de atos públicos, festas, publicidade e do Outubro Negro de 2003, estudos acadêmicos sobre a cidade e notícias em que a equipe comenta documentos históricos, como um sobre Simón Bolívar em El Alto (1825)."
+site: https://archivoelalto.org/
+collection: https://archivoelalto.org/todas-las-colecciones/
+sections:
+  - label: Imagen
+    url: https://archivoelalto.org/imagen/
+    note: 115 fotos e planos, de militares e tanques no Outubro Negro a festas de bairro, morenadas e o aeroporto de El Alto.
+  - label: Texto
+    url: https://archivoelalto.org/texto/
+    note: 134 textos, a maioria estudos acadêmicos sobre a cidade, como juventude indígena, água, arquitetura de Freddy Mamani e outubro de 2003.
+  - label: Video
+    url: https://archivoelalto.org/video/
+    note: 18 vídeos, entre eles cinejornais e filmes estrangeiros antigos com cenas da cidade, como "Aeropuerto de El Alto en 1969".
+  - label: Cifras
+    url: https://archivoelalto.org/cifras/
+    note: 21 mapas e tabelas do município, a maioria de 2015, com distritos, postos de saúde, centros infantis, rios e igrejas.
+place:
+  countries: [ BO ]
+  region: La Paz
+  city: El Alto
+languages: [ es ]
+types: [ fotografia, documentos, som, audiovisual ]
+themes: [ periferias, territorio, indigena ]
+formats: [ imagem, texto, audio, video ]
+size: "Cerca de 310 itens publicados em novembro de 2026 (115 imagens, 134 textos, 23 áudios, 18 vídeos e 21 tabelas), segundo a API do site."
+maintainers:
+  kind: coletivo
+  name: Archivo Comunitario de El Alto
+  note: Coletivo autogestionado, cofundado por Samuel Hilari, com oito integrantes listados no site. Diz que se mantém só com doações de quem usa o arquivo.
+  source: https://archivoelalto.org/quienes-somos/
+access:
+  level: abre-direto
+care: Algumas imagens mostram pessoas feridas no Outubro Negro.
+sample:
+  title: Concentración de una multitud de personas en el Faro Murillo de la ciudad de El Alto
+  url: https://archivoelalto.org/imagen/concentracion-en-faro-murillo/
+  seen: "A ficha abriu com a foto de uma multidão no Faro Murillo, atribuída a Julio Cordero Castillo, com fonte no Museo Tambo Quirquincho, ponto no mapa e link para baixar a imagem."
+sources:
+  - text: Página "¿Quiénes somos?"
+    url: https://archivoelalto.org/quienes-somos/
+  - text: Bolivian Studies Journal, página de recursos de pesquisa
+    url: https://bsj.pitt.edu/ojs/bsj/research-resources
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o ano de fundação.
+  - As fichas não declaram licença de uso.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

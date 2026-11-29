@@ -1,0 +1,51 @@
+id: museu-virtual-origens
+name: Museu Virtual Origens
+short_name: MVO
+status: publicado
+axes: [ negra, indigena ]
+kind: museu
+summary:
+  text: O MVO é um espaço colaborativo e emancipatório que conta a história dos itaparicanos, também promove o direito à sua memória, a igualdade histórica dos povos originários, africanos e africano-brasileiros.
+  lang: pt
+  url: https://www.museuvirtualorigens.com.br/sobre
+description: O acervo online tem doze galerias de fotos sobre Itaparica, na Bahia, entre elas Caboclos de Itaparica, Quilombo do Tereré, Lavagem de Amoreiras, Saveiros, Marisqueiras, Procissão de São Lourenço e Terreiro do Silêncio, de culto aos Egún. As galerias também cobrem igrejas, o Forte de São Lourenço e a Ópera da Liberdade. O museu foi idealizado com orientação acadêmica do programa de pós-graduação em Educação e Contemporaneidade da UNEB.
+site: https://www.museuvirtualorigens.com.br/
+collection: https://www.museuvirtualorigens.com.br/acervo
+sections:
+  - label: Metaverso
+    url: https://www.museuvirtualorigens.com.br/metaverso
+    note: Espaço 3D sobre a presença indígena e africana em Itaparica, percorrido com as teclas W, A, S, D, Q e E e o mouse.
+place:
+  countries: [ BR ]
+  region: Bahia
+  city: Itaparica
+languages: [ pt ]
+types: [ fotografia, obras-de-arte ]
+themes: [ matriz-africana, quilombola, cultura-popular, indigena ]
+formats: [ imagem, texto ]
+maintainers:
+  kind: parceria
+  name: Museu Virtual Origens
+  note: Idealização e direção de Rosângela Accioly, doutoranda da UNEB. A página "Comunidade" lista como coautores a Associação Ilha das Crianças, a Casa Maria Felipa, o CEPAIA/UNEB, terreiros de Itaparica, grupos culturais, o Olodum e o Quilombo do Tereré e Maragogipinho.
+  source: https://www.museuvirtualorigens.com.br/comunidade
+access:
+  level: abre-direto
+care: Uma das galerias mostra o Terreiro do Silêncio, de culto aos Egún, tradição em que a roupa ritual é considerada sagrada, segundo o próprio site.
+sample:
+  title: Página "Acervo", com as galerias
+  url: https://www.museuvirtualorigens.com.br/acervo
+  seen: A página abre com galerias de fotos por tema (Caboclos de Itaparica, Quilombo do Tereré, Saveiros e outras) e texto sobre o culto aos Egún em Itaparica.
+sources:
+  - text: Página "Sobre"
+    url: https://www.museuvirtualorigens.com.br/sobre
+  - text: Página "Comunidade", com a equipe e os coautores
+    url: https://www.museuvirtualorigens.com.br/comunidade
+  - text: Ficha na Plataforma de Lugares de Memórias (Rebralum)
+    url: https://rebralum.org/plalume/
+checked_at: "2026-11-29"
+pending:
+  - A página "Acervo" anuncia fotos e vídeos; só confirmei as fotos.
+  - O site não traz data de criação do museu.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

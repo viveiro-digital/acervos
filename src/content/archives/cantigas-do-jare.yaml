@@ -1,0 +1,57 @@
+id: cantigas-do-jare
+name: Memória das Cantigas do Jarê
+short_name: Cantigas do Jarê
+status: rascunho
+axes: [ negra, som ]
+kind: arquivo
+summary:
+  text: Tendo a noção de arquivo como um norte, objetivamos aqui criar um grande arquivo digital dessas cantigas que são preservadas e transmitidas pela oralidade.
+  lang: pt
+  url: https://www.cantigasdojare.com.br/projeto.html
+description: Nove lideranças religiosas de Lençóis, na Chapada Diamantina, gravaram as cantigas que entoam nas festas, num total de 445 versões em áudio. As páginas são organizadas por entidade (Ogum, Iansã e Santa Bárbara, Boiadeiro e outras), com a letra transcrita ao lado dos players. Há também fotografias desde os anos 1970, uma biografia do curador Pedro de Laura e um livro digital em PDF. O projeto teve apoio do Programa Aldir Blanc Bahia, na categoria Arquivos.
+site: https://www.cantigasdojare.com.br/
+collection: https://www.cantigasdojare.com.br/sobre-as-cantigas.html
+sections:
+  - label: Ogum
+    url: https://www.cantigasdojare.com.br/cantiga-ogum.html
+    note: As letras das cantigas para Ogum e 24 gravações das lideranças em players do SoundCloud.
+  - label: Galeria de fotos
+    url: https://www.cantigasdojare.com.br/galeria-de-fotos.html
+    note: 37 fotografias do Jarê em Lençóis, sem legenda na página.
+place:
+  countries: [ BR ]
+  region: Bahia
+  city: Lençóis
+languages: [ pt ]
+types: [ som, fotografia, publicacoes ]
+themes: [ matriz-africana, musica ]
+formats: [ audio, texto, imagem, pdf ]
+period:
+  start: 1970
+  note: "As fotografias datam desde os anos 1970, segundo a página do projeto; as gravações foram feitas no projeto."
+size: "445 versões de cantigas em áudio, gravadas por nove lideranças, segundo o site."
+maintainers:
+  kind: comunitario
+  name: Filhos de Santo do Palácio de Ogum e Caboclo Sete Serra
+  note: O projeto nasceu da vontade do grupo, segundo o site. A ficha técnica credita a coordenação e a pesquisa a Paula Zanardi e agradece à diretoria da associação.
+  source: https://www.cantigasdojare.com.br/ficha-tecnica.html
+access:
+  level: abre-direto
+  note: Os áudios tocam em players do SoundCloud embutidos nas páginas.
+care: São cantigas rituais do Jarê, gravadas por lideranças identificadas pelo nome. O site dedica o trabalho a Pai Gil de Ogum (Daso), que morreu antes da conclusão.
+sample:
+  title: Cantigas de Ogum
+  url: https://www.cantigasdojare.com.br/cantiga-ogum.html
+  seen: A página traz as letras das cantigas para Ogum transcritas e mais de vinte players de áudio com as gravações das lideranças.
+sources:
+  - text: Página "O Projeto"
+    url: https://www.cantigasdojare.com.br/projeto.html
+  - text: Ficha técnica e agradecimentos
+    url: https://www.cantigasdojare.com.br/ficha-tecnica.html
+checked_at: "2026-11-29"
+pending:
+  - O certificado HTTPS do site estava vencido em 2026-11-29; o conteúdo abre ignorando o aviso.
+  - O logotipo de "Realização" na ficha técnica não tem texto legível; confirmar a entidade realizadora.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: fora-do-ar

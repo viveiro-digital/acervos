@@ -5,17 +5,17 @@ order: 6
 axes:
   - lgbt
 kind: acervo
-summary: Um memorial da epidemia de aids e publicações sobre memória LGBT+ no Brasil.
-description: "No memorial do Acervo Bajubá, a história da epidemia de aids é contada com fotografias e legendas. O livro Poéticas de vida: escritas de si(da), resultado de uma oficina com o Grupo de Incentivo à Vida e a Casa 1, pode ser lido em PDF."
-own_words:
+summary:
   text: O Acervo Bajubá é um projeto comunitário de registro de memórias das comunidades LGBT+ brasileiras.
   lang: pt
   url: https://acervobajuba.com.br/
+description: O memorial conta a história da epidemia de aids com fotografias e legendas. O site lista também os projetos de que o acervo participa, entre exposições, capacitações e publicações.
 site: https://acervobajuba.com.br/
 collection: https://acervobajuba.com.br/memorial/
 sections:
   - label: "Poéticas de vida: escritas de si(da)"
     url: https://acervobajuba.com.br/poeticas-de-vida-escritas-de-sida/
+    note: Livro de 2022 com textos de 12 participantes de uma oficina com a Casa 1 e o Grupo de Incentivo à Vida (GIV), para ler online ou baixar em PDF.
 place:
   countries:
     - BR
@@ -35,7 +35,7 @@ formats:
   - pdf
 maintainers:
   kind: comunitario
-  note: Projeto comunitário mantido por pessoas educadoras e pesquisadoras voluntárias, segundo o site.
+  note: Pessoas educadoras e pesquisadoras voluntárias cuidam do acervo, segundo o site.
   source: https://acervobajuba.com.br/
 access:
   level: abre-direto
@@ -58,6 +58,7 @@ screen:
   page: https://acervobajuba.com.br/category/projetos/
   width: 1280
   height: 1506
-checked_at: "2026-11-22"
+checked_at: "2026-11-29"
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

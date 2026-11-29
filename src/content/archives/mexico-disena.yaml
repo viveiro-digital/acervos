@@ -4,14 +4,20 @@ status: publicado
 axes:
   - grafica
 kind: plataforma
-summary: Fichas sobre livros e revistas mexicanos e as pessoas que os desenharam.
-description: O México Diseña é um arquivo digital do design editorial mexicano, parte da iniciativa Leer México. As fichas ligam publicações, designers, editoras e coleções. A da revista Artes de México (1953–1963) mostra o trabalho de Vicente Rojo e lista as fontes consultadas. O arquivo ainda é pequeno, e as imagens são miniaturas de capa.
-own_words:
-  text: Un proyecto de Leer México dedicado a documentar la cultura del diseño vinculada con el libro y la edición en México.
+summary:
+  text: México Diseña es un archivo digital dedicado a documentar las prácticas de diseño editorial vinculadas con los libros y otras publicaciones en México.
   lang: es
-  url: https://mexicodisena.com.mx/publicaciones/artes-de-mexico-primera-epoca/
+  url: https://mexicodisena.com.mx/acerca-de/
+description: As entradas ligam publicações, designers, editoras, coleções e projetos, e cada uma lista as fontes consultadas. Vão de Romance (1940–1941) e do suplemento México en la Cultura (1949) a livros dos anos 1980 e 1990 com capas de Rafael López Castro e Germán Montalvo. Vicente Rojo e Miguel Prieto aparecem em boa parte delas. O arquivo ainda é pequeno, e as imagens são miniaturas de capa.
 site: https://mexicodisena.com.mx/
 collection: https://mexicodisena.com.mx/archivo/
+sections:
+  - label: Publicaciones
+    url: https://mexicodisena.com.mx/publicaciones/
+    note: "Oito livros e revistas, de Romance (1940) a uma monografia de 2021, cada um com o nome de quem fez o projeto gráfico."
+  - label: Colecciones y sistemas
+    url: https://mexicodisena.com.mx/colecciones-sistemas/
+    note: Três coleções vistas pelo desenho das capas, como a Serie del Volador, da Joaquín Mortiz, e a Colección Popular do Fondo de Cultura Económica na fase de Vicente Rojo.
 place:
   countries:
     - MX
@@ -27,15 +33,15 @@ formats:
   - texto
   - imagem
   - metadados
-size: 8 publicações, 4 pessoas e 3 coleções, em nossa contagem.
+size: 8 publicações, 4 pessoas, 3 coleções e 2 projetos nas listagens do site.
 maintainers:
   kind: nao-informado
   name: Leer México
-  note: O site diz que o projeto faz parte da Leer México, iniciativa que também mantém México Escribe, México Edita, México Ilustra e México Traduce. Não diz quem está por trás dela.
+  note: Iniciativa que também mantém México Escribe, México Edita, México Ilustra e México Traduce. O site não diz quem está por trás dela.
   source: https://mexicodisena.com.mx/acerca-de/
 access:
   level: so-metadados
-  note: As fichas são descritivas. As publicações não estão digitalizadas.
+  note: As entradas são descritivas. As publicações não estão digitalizadas.
 sample:
   title: Artes de México, primeira época (1953–1963)
   url: https://mexicodisena.com.mx/publicaciones/artes-de-mexico-primera-epoca/
@@ -50,9 +56,10 @@ screen:
   page: https://mexicodisena.com.mx/publicaciones/
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
 sources:
   - text: Página “Acerca de”
     url: https://mexicodisena.com.mx/acerca-de/
+link_status: no-ar

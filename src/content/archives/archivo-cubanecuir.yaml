@@ -1,0 +1,58 @@
+id: archivo-cubanecuir
+name: Archivo Cubanecuir
+status: publicado
+axes: [ lgbt ]
+kind: arquivo
+summary:
+  text: Archivo Cubanecuir is a collection dedicated exclusively to preserving the history of the trans and queer community from Cuba.
+  lang: en
+  url: https://cubanecuir.com/about/
+description: Criado em novembro de 2019, o arquivo fica no Brooklyn, em Nova York. O acervo físico vai de livros, cartas, diários e boletins a fotografias, fitas de vídeo, discos e roupas. A base de dados online publica descrições arquivísticas e, numa parte dos registros, o arquivo digital, como os números de Huellas, boletim clandestino da Asociación Cubana de Homosexuales y Lesbianas (1993-1996), e um folheto do grupo G.A.L.E.E.S.
+site: https://cubanecuir.com/
+collection: https://archivo.cubanecuir.com/
+sections:
+  - label: ACHL and G.A.L.E.E.S. papers
+    url: https://archivo.cubanecuir.com/index.php/usccagp
+    note: 17 itens da Asociación Cubana de Homosexuales y Lesbianas (c.1993-1996), quase todos números do boletim Huellas, com PDF digitalizado.
+place:
+  countries: [ CU ]
+languages: [ es, en ]
+types: [ publicacoes, documentos ]
+themes: [ memoria-lgbt, memoria-trans, imprensa-alternativa, publicacao-independente ]
+formats: [ pdf, metadados ]
+size: "Mais de 900 peças no acervo físico, segundo o site; 18 registros com objeto digital na base online."
+maintainers:
+  kind: independente
+  name: Librada González Fernández
+  note: Arquivista e pesquisadora trans cubana, fundadora do projeto. A maior parte do material foi doada pela própria comunidade.
+  source: https://cubanecuir.com/about/
+access:
+  level: acesso-parcial
+  note: A maior parte da base são descrições; só uma parte tem PDF ou imagem.
+rights:
+  text: Para a coleção ACHL e G.A.L.E.E.S., os direitos autorais estão indeterminados; pedidos de reprodução vão ao arquivo.
+  url: https://archivo.cubanecuir.com/index.php/usccagp
+care: Os boletins circularam de forma clandestina e citam ativistas pelo nome.
+sample:
+  title: "Año 0. 1 de diciembre de 1993. Boletín trimestral # 1 de la ACHL"
+  url: https://archivo.cubanecuir.com/index.php/usccagp-hue-1
+  seen: Ficha do primeiro número de Huellas com miniatura e link para o PDF digitalizado (Huellas_1.pdf).
+sources:
+  - text: Página "About" do projeto
+    url: https://cubanecuir.com/about/
+  - text: Registro do arquivo na base de dados
+    url: https://archivo.cubanecuir.com/index.php/archivo-cubanecuir
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: archivo-cubanecuir.jpg
+  page: https://archivo.cubanecuir.com/
+  width: 980
+  height: 665
+screen:
+  file: archivo-cubanecuir-detail.jpg
+  page: https://archivo.cubanecuir.com/
+  width: 1280
+  height: 875
+link_status: no-ar

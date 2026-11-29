@@ -7,10 +7,23 @@ status: rascunho
 axes:
   - lgbt
 kind: museu
-summary: Museu virtual de história e arte trans, com arquivo histórico e chamada aberta.
-description: O MUTHA, Museu Transgênero de História e Arte, tem um Arquivo Histórico com dezenas de coleções públicas, um arquivo artístico e uma chamada aberta para quem quer arquivar a própria memória.
+summary:
+  text: O Museu Transgênero de História e Arte (MUTHA) é o único museu trans do Brasil e um dos únicos do mundo.
+  lang: pt
+  url: https://mutha.com.br/sobre/
+description: Foi criado pelo artista e pesquisador trans Ian Habib, com apoio da Lei Aldir Blanc na Bahia. O Arquivo Histórico fica numa plataforma Tainacan, com 38 coleções e cerca de 430 itens, e se divide em Acervos de Pesquisa, Acervos Transcestrais, Arquivo Vivo e Acervos MUTHANTES. Há também um Arquivo Artístico de Dados e uma chamada permanente para quem quer arquivar a própria memória.
 site: https://mutha.com.br/
 collection: https://ah.mutha.com.br/acervo-digital/
+sections:
+  - label: Coleções
+    url: https://ah.mutha.com.br/colecoes/
+    note: As 38 coleções do Arquivo Histórico, a maioria acervos de pesquisa de pessoas trans pesquisadoras, com de 1 a 57 itens cada.
+  - label: Acervos Transcestrais
+    url: https://ah.mutha.com.br/acervo-digital/acervos-transcestrais/
+    note: Biografias e materiais de pessoas trans já falecidas, montados pelo museu com familiares e amigos.
+  - label: Arquivo Vivo
+    url: https://ah.mutha.com.br/acervo-digital/arquivo-vivo/
+    note: Coleções enviadas pelas próprias pessoas trans vivas, que fazem a curadoria do que doam.
 place:
   countries:
     - BR
@@ -29,21 +42,24 @@ themes:
 formats:
   - imagem
 maintainers:
-  kind: nao-informado
-  note: O site não diz como o museu é gerido.
+  kind: ong
+  name: Associação do Arquivo Histórico do Museu Transgênero de História e Arte (AAHMUTHA)
+  note: Ian Habib criou e geriu o Arquivo Histórico até 2022/2023. Desde 2023 a gestão passou para a associação, com diretoria presidencial, diretoria executiva e assembleia geral.
+  source: https://ah.mutha.com.br/associacao-mutha/
 access:
   level: acesso-parcial
 sample:
   title: Página de coleções do Arquivo Histórico (não aberta item a item)
   url: https://ah.mutha.com.br/colecoes/
-  seen: A página do Arquivo Histórico lista coleções como Acervos Muthantes, Arquivo Vivo e Acervos Transcestrais. Nenhum item foi aberto.
+  seen: A página lista 38 coleções, como as de Porcina D'Alessandro, Keila Simpson e Acervo Hijikata, com um resumo de cada uma. Nenhum item foi aberto.
 sources:
   - text: Arquivo Histórico do MUTHA
     url: https://ah.mutha.com.br/acervo-digital/
   - text: Guia dos Arquivos que não Existem (FAU-USP, 2026), capítulo “Queer”, p. 49
     url: https://doi.org/10.11606/9788580891874
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 pending:
   - Abrir um item de uma coleção e registrar a amostra.
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

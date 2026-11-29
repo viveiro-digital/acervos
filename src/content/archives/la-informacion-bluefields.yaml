@@ -1,0 +1,51 @@
+id: la-informacion-bluefields
+name: Colección Digital del Periódico "La Información"
+short_name: La Información (Bluefields)
+status: publicado
+axes: [ territorio ]
+kind: acervo
+summary:
+  text: La Información was a newspaper that covered the general affairs of the Atlantic coast of Nicaragua and ran from the 14th of September of 1917 until ceasing its operations in 1981.
+  lang: en
+  url: https://ladi.lib.utexas.edu/collections/cidca01
+description: "O jornal de Bluefields trazia notícias locais e nacionais, esportes e anúncios, e teve edições bilíngues em espanhol e inglês. A digitalização, paga pela LLILAS Benson, da University of Texas em Austin, cobriu 90% da coleção guardada no CIDCA; o resto se perdeu no furacão que destruiu quase toda a cidade no fim dos anos 1980. São 892 edições no LADI, cada uma com visualizador página a página."
+site: https://ladi.lib.utexas.edu/collections/cidca01
+collection: https://ladi.lib.utexas.edu/collections/cidca01
+place:
+  countries: [ NI ]
+  city: Bluefields
+languages: [ es, en ]
+types: [ jornais ]
+themes: [ imprensa-alternativa, territorio ]
+formats: [ imagem, metadados ]
+period:
+  start: 1917
+  end: 1981
+  note: "Datas de circulação do jornal; o LADI indica 1920-1998 como período da coleção."
+size: "892 edições, segundo o LADI."
+maintainers:
+  kind: parceria
+  name: BICU-CIDCA e LLILAS Benson (University of Texas em Austin)
+  note: O Centro de Investigaciones y Documentación de la Costa Atlántica (CIDCA), ligado à universidade BICU, de Bluefields, guarda a coleção física; o LADI, programa da universidade texana, hospeda as cópias digitais.
+  source: https://ladi.lib.utexas.edu/partners
+access:
+  level: abre-direto
+  note: Algumas edições têm páginas faltando ou danificadas.
+rights:
+  text: Uso para pesquisa, ensino e estudo; reprodução exige permissão dos detentores dos direitos.
+  url: https://ladi.lib.utexas.edu/collections/cidca01
+sample:
+  title: La Información, 1935-01-17
+  url: https://ladi.lib.utexas.edu/asset/108064
+  seen: Visualizador com as 4 páginas da edição bilíngue n. 818, com nota de que faltam páginas e o exemplar está danificado.
+sources:
+  - text: Página da coleção no LADI, com a história da digitalização
+    url: https://ladi.lib.utexas.edu/collections/cidca01
+  - text: Página de parceiros do LADI
+    url: https://ladi.lib.utexas.edu/partners
+checked_at: "2026-11-29"
+pending:
+  - O LADI não diz quais comunidades da costa caribenha o jornal cobria; se cobrir a população creole e afrodescendente, cabe o eixo negra.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

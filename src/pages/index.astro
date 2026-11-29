@@ -25,7 +25,6 @@ const facets: Facet[] = [
   { param: 'formato', legend: 'Formato', vocab: V.formats, pick: (r) => r.formats },
   { param: 'lingua', legend: 'Língua', vocab: V.languages, pick: (r) => r.languages },
   { param: 'periodo', legend: 'Período do material', vocab: periodVocab, pick: periodKeys },
-  { param: 'acesso', legend: 'Acesso', vocab: V.accessLevels, pick: (r) => [r.access.level] },
   { param: 'mantem', legend: 'Quem mantém', vocab: V.stewardshipTypes, pick: (r) => [r.maintainers.kind] },
 ];
 
@@ -126,7 +125,7 @@ const jsonLd = {
                 </svg>
               </a>
             </div>
-            <p class="tile-subtitle">{r.summary}</p>
+            <p class="tile-subtitle" lang={r.summary.lang === 'pt' ? undefined : r.summary.lang}>{r.summary.text}</p>
             <p class="tile-location">{placeLabel(r)}</p>
           </li>
         );

@@ -1,0 +1,56 @@
+id: museu-afro-digital-maranhao
+name: Museu Afro Digital do Maranhão
+short_name: MAD/MA
+alternative_names:
+  - MAD/MA-UFMA
+status: publicado
+axes: [ negra ]
+kind: museu
+summary:
+  text: O Museu Afro Digital do Maranhão – MAD/MA-UFMA, vinculado ao Departamento de Sociologia e Antropologia – DESOC/UFMA é um Projeto de Extensão da Universidade Federal do Maranhão/UFMA
+  lang: pt
+  url: https://museuafro.ufma.br/?page_id=5533
+description: Criado em 2012 sob coordenação de Sergio Ferretti, dentro do projeto Arquivo e Museu Digital Memória Negra e Africana no Brasil, que reuniu pesquisadores da UFBA, da UFPE, da UERJ e da UFMA. Boa parte do acervo vem de mais de 40 anos de pesquisa etnográfica de Mundicarmo e Sergio Ferretti e de fotógrafos e pesquisadores do grupo. O site organiza o material em verbetes, cada um com texto e galeria de fotos, sobre terreiros de tambor de mina, bumba-meu-boi, tambor de crioula e comunidades quilombolas.
+site: https://museuafro.ufma.br/
+collection: https://museuafro.ufma.br/?cat=5
+sections:
+  - label: Exposição Quilombos do Maranhão
+    url: https://museuafro.ufma.br/?p=6250
+    note: Cerca de 30 fotos do cotidiano quilombola, feitas por José Ribamar Pereira do Nascimento nas gravações do documentário Kilombos e pela fotógrafa Reinilda de Oliveira Santos.
+  - label: Casa das Minas
+    url: https://museuafro.ufma.br/?p=5794
+    note: Texto sobre o terreiro jeje fundado no século XIX em São Luís, tombado pelo IPHAN em 2002, com uma galeria de 12 fotos.
+  - label: Bumba Meu Boi do Maranhão
+    url: https://museuafro.ufma.br/?p=5808
+    note: Texto sobre o ciclo da festa e os sotaques dos grupos, com uma galeria de 9 fotos.
+place:
+  countries: [ BR ]
+  region: Maranhão
+  city: São Luís
+languages: [ pt ]
+types: [ fotografia ]
+themes: [ matriz-africana, cultura-popular, quilombola ]
+formats: [ imagem, texto ]
+maintainers:
+  kind: universidade
+  name: Grupo de Pesquisa Religião e Cultura Popular (GP Mina), UFMA
+  note: Hoje a coordenação é de Marilande Martins Abreu e Nélio Guilhon. A equipe reúne antropólogas, historiadores, artistas e estudantes da UFMA, do COLUN/UFMA, da UEMA, do IFMA e da SEDUC/MA.
+  source: https://museuafro.ufma.br/?page_id=5535
+access:
+  level: abre-direto
+care: Parte das galerias mostra terreiros e ritos de tambor de mina, e o cotidiano de casas quilombolas.
+sample:
+  title: Quilombos do Maranhão
+  url: https://museuafro.ufma.br/?p=6250
+  seen: A página traz texto de apresentação e galerias de fotos de comunidades quilombolas de José Ribamar Pereira do Nascimento e de Reinilda de Oliveira Santos, com imagens ampliáveis.
+sources:
+  - text: Página "Histórico"
+    url: https://museuafro.ufma.br/?page_id=5535
+  - text: Página "Apresentação"
+    url: https://museuafro.ufma.br/?page_id=5533
+checked_at: "2026-11-29"
+pending:
+  - Não conferi se o documentário e o podcast citados nas notícias tocam no próprio site.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

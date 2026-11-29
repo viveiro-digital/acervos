@@ -4,7 +4,8 @@ test('a página abre com a capa da coleção e as fontes recolhidas', async ({ p
   await page.goto('/acervos/irohin/');
   await expect(page.locator('.record-hero img')).toBeVisible();
   await expect(page.getByRole('link', { name: /Abrir o acervo/ })).toHaveAttribute('target', '_blank');
-  await expect(page.getByRole('heading', { name: 'O que conferimos' })).toBeVisible();
+  await expect(page.getByText('Status do link', { exact: true })).toBeVisible();
+  await expect(page.locator('body')).not.toContainText(/O que conferimos|o que vimos/i);
   const sources = page.locator('details', { has: page.getByText('Fontes', { exact: true }) });
   await expect(sources).not.toHaveAttribute('open', '');
 });
@@ -23,5 +24,5 @@ test('o registro mostra a captura ampliável e aponta para a página de origem',
 
 test('acervos com pessoas retratadas não reproduzem itens, só a nota de cuidado', async ({ page }) => {
   await page.goto('/acervos/archivo-memoria-trans/');
-  await expect(page.getByText(/não reproduzimos imagens do acervo/)).toBeVisible();
+  await expect(page.getByText(/nenhuma imagem do acervo é reproduzida/)).toBeVisible();
 });

@@ -4,13 +4,13 @@ import * as V from '../data/vocabulary';
 
 export type Archive = CollectionEntry<'archives'>['data'];
 
-/** Todas as fichas, inclusive rascunhos, em ordem alfabética. */
+/** Todas as entradas, inclusive rascunhos, em ordem alfabética. */
 export async function getAll(): Promise<Archive[]> {
   const entries = await getCollection('archives');
   return entries.map((e) => e.data).sort((a, b) => a.name.localeCompare(b.name, 'pt'));
 }
 
-/** Fichas publicadas, na ordem da página inicial. */
+/** Entradas publicadas, na ordem da página inicial. */
 export async function getPublished(): Promise<Archive[]> {
   const published = (await getAll()).filter((r) => r.status === 'publicado');
   return published.sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity));
@@ -68,7 +68,7 @@ export function searchFields(r: Archive): [number, string][] {
   const labels = (vocab: Record<string, string>, keys: string[]) => keys.map((k) => V.label(vocab, k));
   return [
     ...[r.name, r.short_name, ...r.alternative_names].filter((v): v is string => Boolean(v)).map((v): [number, string] => [24, v]),
-    ...[r.sample.title, ...r.sections.map((s) => s.label)].map((v): [number, string] => [19, v]),
+    ...r.sections.map((s) => s.label).map((v): [number, string] => [19, v]),
     ...[
       r.place.city, r.place.region, r.maintainers.name,
       ...labels(V.countries, r.place.countries),
@@ -78,12 +78,12 @@ export function searchFields(r: Archive): [number, string][] {
       ...labels(V.languages, r.languages),
       V.label(V.initiativeTypes, r.kind),
     ].filter((v): v is string => Boolean(v)).map((v): [number, string] => [15, v]),
-    [10, r.summary],
-    [5, [r.description, r.own_words?.text, r.sample.seen, r.maintainers.note].filter(Boolean).join(' ')],
+    [10, r.summary.text],
+    [5, [r.description, r.maintainers.note, ...r.sections.map((s) => s.note)].join(' ')],
   ];
 }
 
-/** Contagem de valores de uma faceta entre as fichas. */
+/** Contagem de valores de uma faceta entre as entradas. */
 export function facetCounts(records: Archive[], pick: (r: Archive) => string[]): Map<string, number> {
   const m = new Map<string, number>();
   for (const r of records) for (const k of new Set(pick(r))) m.set(k, (m.get(k) ?? 0) + 1);

@@ -1,0 +1,60 @@
+id: coeqto
+name: Biblioteca da Coordenação Estadual das Comunidades Quilombolas do Tocantins
+short_name: COEQTO
+status: publicado
+axes: [ negra, territorio ]
+kind: biblioteca
+summary:
+  text: A COEQTO defende os direitos das comunidades quilombolas do Tocantins, focando na regularização territorial e acesso a políticas públicas.
+  lang: pt
+  url: https://coeqto.com.br/
+description: "A biblioteca do site reúne em PDF publicações feitas com as comunidades: planos de gestão territorial de quilombos como Lajeado e Ilha de São Vicente, cartografias, cartilhas de educação em direitos, legislação e o livro Os quilombos do Tocantins, herança viva. Segundo a matéria de lançamento do site, o material começou a ser produzido em 2012 com o projeto Nova Cartografia Social da Amazônia e segue com a APA-TO. O site também tem vídeos e o podcast Trilha Quilombola."
+site: https://coeqto.com.br/
+collection: https://coeqto.com.br/biblioteca/
+sections:
+  - label: Áudios
+    url: https://coeqto.com.br/audios/
+    note: Episódios do podcast Trilha Quilombola, de 2023 a 2026, sobre censo, educação escolar quilombola, agricultura familiar, folias e REDD+.
+  - label: Vídeos
+    url: https://coeqto.com.br/videos/
+    note: O documentário sobre a comunidade quilombola Malhadinha e o trailer dele.
+place:
+  countries: [ BR ]
+  region: Tocantins
+languages: [ pt ]
+types: [ publicacoes, mapas, documentos ]
+themes: [ quilombola, territorio ]
+formats: [ pdf, texto ]
+maintainers:
+  kind: comunitario
+  name: Coordenação Estadual das Comunidades Quilombolas do Tocantins (COEQTO)
+  note: Entidade das próprias comunidades quilombolas do estado, fundada em outubro de 2012 e filiada à CONAQ. Tem coordenações de território, mulheres, saúde, educação e produção, segundo a página "Quem Somos".
+  source: https://coeqto.com.br/sobre/
+access:
+  level: abre-direto
+sample:
+  title: Plano de Gestão Territorial da Comunidade Quilombola Lajeado
+  url: https://coeqto.com.br/plano-de-gestao-territorial-da-comunidade-quilombola-lajeado/
+  seen: A página descreve o plano, feito com moradores e lideranças da comunidade Lajeado, em Dianópolis, e traz os PDFs para download.
+sources:
+  - text: Página "Quem Somos"
+    url: https://coeqto.com.br/sobre/
+  - text: Matéria do Tocantins Rural sobre o lançamento do site
+    url: https://tocantinsrural.com.br/site-com-o-maior-acervo-digital-sobre-comunidades-quilombolas-do-tocantins-e-lancado/
+checked_at: "2026-11-29"
+pending:
+  - A matéria de lançamento fala em 56 materiais e, adiante, em 26 arquivos; não contei o total na biblioteca.
+  - O podcast parece hospedado no Spotify; não abri os episódios.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: coeqto.jpg
+  page: https://coeqto.com.br/biblioteca/
+  width: 980
+  height: 665
+screen:
+  file: coeqto-detail.jpg
+  page: https://coeqto.com.br/biblioteca/
+  width: 1280
+  height: 875
+link_status: no-ar

@@ -7,13 +7,23 @@ order: 2
 axes:
   - territorio
 kind: museu
-summary: Fotografias, mapas e documentos sobre a história das comunidades da Maré.
-description: O Arquivo Dona Orosina Vieira, do Museu da Maré, foi inaugurado em 2002 para reunir a história de quem mora na Maré, no Rio de Janeiro. Grande parte do acervo veio de documentos pessoais doados por moradores. O nome homenageia Dona Orosina Vieira, mulher negra que migrou de Ubá, em Minas Gerais. Desde 2023, a pesquisa pode ser feita online.
+summary:
+  text: O Museu da Maré é um conjunto de ações voltadas para o registro, preservação e divulgação da história das comunidades da Maré, em seus diversos aspectos, sejam eles culturais, sociais ou econômicos.
+  lang: pt
+  url: https://www.museumare.org/
+description: O acervo online vem do Arquivo Dona Orosina Vieira, aberto em 2002 e batizado com o nome de uma benzedeira e parteira negra, migrante de Ubá (MG), que chegou ao Morro do Timbau nos anos 1940. Desde 2023 parte dele pode ser consultada numa plataforma Tainacan, dividida em acervos iconográfico, museológico, hemerográfico, cartográfico, bibliográfico e audiovisual. Os itens podem ser filtrados pelas 16 comunidades da Maré.
 site: https://www.museumare.org/
 collection: https://arquivomuseudamare.org/
 sections:
   - label: Acervo iconográfico
     url: https://arquivomuseudamare.org/acervo-iconografico/
+    note: Cerca de 1.000 fotografias, desenhos e impressos do século XX, com destaque para as obras do Projeto-Rio, as associações de moradores do Timbau e da Nova Holanda e álbuns de família.
+  - label: Acervo museológico
+    url: https://arquivomuseudamare.org/acervo-museologico/
+    note: Cerca de 800 objetos do cotidiano da Maré, reunidos com moradores por inventário participativo.
+  - label: Acervo hemerográfico
+    url: https://arquivomuseudamare.org/acervo-hemerografico0/
+    note: Jornais e revistas sobre as favelas do Rio, como o jornal comunitário União da Maré, dos anos 1980, e O Cidadão, do CEASM, desde 1999.
 place:
   countries:
     - BR
@@ -35,14 +45,14 @@ formats:
 maintainers:
   kind: comunitario
   name: Museu da Maré e Centro de Estudos e Ações Solidárias da Maré
-  note: O arquivo é do Museu da Maré, que assina o site com o Centro de Estudos e Ações Solidárias da Maré. Formou-se com documentos doados por moradores.
+  note: A cofundadora Marilene Nunes coordena a biblioteca. O arquivo se formou em grande parte com documentos pessoais doados por moradores.
   source: https://www.museumare.org/arquivo
 access:
   level: abre-direto
 sample:
   title: Ilha do Bom Jesus
   url: https://arquivomuseudamare.org/acervo-iconografico/ilha-do-bom-jesus/
-  seen: A ficha abriu com fotografia, descrição e crédito. A foto é de Augusto Malta e vem de outro acervo, como o museu informa.
+  seen: O item abriu com fotografia, descrição e crédito. A foto é de Augusto Malta e vem de outro acervo, como o museu informa.
 sources:
   - text: Página do Arquivo Dona Orosina Vieira
     url: https://www.museumare.org/arquivo
@@ -56,6 +66,7 @@ screen:
   page: https://arquivomuseudamare.org/acervo-iconografico/
   width: 1280
   height: 875
-checked_at: "2026-11-22"
+checked_at: "2026-11-29"
 created_at: "2026-11-22"
 updated_at: "2026-11-29"
+link_status: no-ar

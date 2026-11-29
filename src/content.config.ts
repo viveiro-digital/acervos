@@ -48,17 +48,23 @@ const archives = defineCollection({
       axes: z.array(z.enum(keysOf(axes))).min(1),
       kind: z.enum(keysOf(initiativeTypes)),
 
-      /** Uma frase para o card: o que há na coleção. */
-      summary: z.string().max(110, 'summary: até 110 caracteres'),
-      /** Um parágrafo para a página do acervo. */
+      /**
+       * Texto do card: como a iniciativa se apresenta, copiado do site e no idioma
+       * original, com a página de onde veio. Sem `url` quando o site não tem uma
+       * frase de apresentação e o texto é do catálogo.
+       */
+      summary: z.object({
+        text: z.string().max(220, 'summary.text: até 220 caracteres'),
+        lang: z.enum(keysOf(languages)),
+        url: url.optional(),
+      }),
+      /** Um parágrafo para a página do acervo, sem repetir o summary. */
       description: z.string(),
-      /** Como a iniciativa se apresenta, citado da fonte e no idioma original. */
-      own_words: z.object({ text: z.string(), lang: z.enum(keysOf(languages)), url }).optional(),
 
       site: url,
       collection: url,
-      /** Partes da coleção que valem um link direto. */
-      sections: z.array(z.object({ label: z.string(), url })).default([]),
+      /** Partes da coleção que valem um link direto, cada uma com o que se encontra lá. */
+      sections: z.array(z.object({ label: z.string(), url, note: z.string() })).default([]),
 
       place: z.object({
         countries: z.array(z.enum(keysOf(countries))).min(1),
@@ -87,6 +93,7 @@ const archives = defineCollection({
         note: z.string(),
         source: url.optional(),
       }),
+      /** Fica só nos dados, não aparece no site. */
       access: z.object({
         level: z.enum(keysOf(accessLevels)),
         note: z.string().optional(),
@@ -97,7 +104,7 @@ const archives = defineCollection({
       /** Vínculo entre quem mantém o catálogo e a iniciativa. */
       disclosure: z.string().optional(),
 
-      /** Item que abrimos para conferir o que dá para consultar. */
+      /** Item aberto para conferir o que dá para consultar. Fica só nos dados. */
       sample: z.object({
         title: z.string(),
         url,
@@ -108,7 +115,10 @@ const archives = defineCollection({
       cover: screenshot.optional(),
       screen: screenshot.optional(),
 
+      /** Data da última verificação do link `collection` (pnpm links). */
       checked_at: isoDate,
+      /** Resultado dessa verificação. */
+      link_status: z.enum(['no-ar', 'fora-do-ar']).default('no-ar'),
       /** O que ainda falta conferir. Não aparece no site. */
       pending: z.array(z.string()).default([]),
       created_at: isoDate,

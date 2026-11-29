@@ -1,0 +1,47 @@
+id: archivo-lgbtqia-vih-venezuela
+name: Archivo de las Comunidades LGBTQIA+ y VIH en Venezuela (1980-2010)
+short_name: Archivo LGBTQIA+ y VIH Venezuela
+status: publicado
+axes: [ lgbt, movimentos ]
+kind: arquivo
+summary:
+  text: Colección documental sobre la movilización y activismo comunitario LGBTQIA+ y VIH en Venezuela provenientes de diversas fuentes privadas.
+  lang: es
+  url: https://archivo.redhistoriave.org/coleccion/archivo-de-las-comunidades-lgbtqia-y-vih-en-venezuela-1980-2010
+description: "O material inclui publicações, entrevistas, sentenças judiciais e uma hemeroteca de 1985 a 1999. Entre as publicações estão Entendido, com números desde 1980, En Ambiente, La Voz de Lambda e Gente Positiva; depois entrou também a Ventana Gay, da Colômbia. Cada peça tem ficha descritiva e PDF para baixar."
+site: https://archivo.redhistoriave.org/
+collection: https://archivo.redhistoriave.org/coleccion/archivo-de-las-comunidades-lgbtqia-y-vih-en-venezuela-1980-2010
+place:
+  countries: [ VE, CO ]
+  city: Caracas
+languages: [ es ]
+types: [ revistas, publicacoes, jornais, historia-oral, documentos ]
+themes: [ memoria-lgbt, aids, imprensa-alternativa ]
+formats: [ pdf, metadados ]
+period:
+  start: 1980
+  end: 2010
+  note: "Recorte indicado no título da coleção."
+size: "Cerca de 5.677 fólios, 13 publicações, 15 entrevistas e 23 sentenças, segundo a página da coleção."
+maintainers:
+  kind: parceria
+  name: Fundación Red de Historia Digital Venezolana e Acción Ciudadana Contra el Sida (ACCSI)
+  note: "Projeto conjunto das duas organizações, com apoio da Embaixada do Reino Unido; a entrada da Ventana Gay (Colômbia) foi facilitada pela pesquisadora Nelly Andrea Guerrero Bautista, segundo a página da coleção."
+  source: https://archivo.redhistoriave.org/coleccion/archivo-de-las-comunidades-lgbtqia-y-vih-en-venezuela-1980-2010
+access:
+  level: abre-direto
+rights:
+  text: CC BY-SA 4.0, Fundación Red de Historia Digital Venezolana.
+  url: https://archivo.redhistoriave.org/coleccion/archivo-de-las-comunidades-lgbtqia-y-vih-en-venezuela-1980-2010
+care: Entrevistas, sentenças e material sobre HIV podem identificar pessoas vivendo com HIV.
+sample:
+  title: En Ambiente N°I a XX
+  url: https://archivo.redhistoriave.org/pieza/en-ambiente-ni-a-xx
+  seen: "A ficha da revista En Ambiente (260 páginas, Caracas) abriu com descrição, origem no arquivo privado de Giovanni Conversi, John Petrizzelli e Renato Gutierrez e link para o PDF."
+sources:
+  - text: Página da coleção, com descrição, números e parceiros
+    url: https://archivo.redhistoriave.org/coleccion/archivo-de-las-comunidades-lgbtqia-y-vih-en-venezuela-1980-2010
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

@@ -30,4 +30,4 @@ writeFileSync('export/acervos.csv', csv);
 
 const sum = (s) => createHash('sha256').update(s).digest('hex');
 writeFileSync('export/SHA256SUMS', `${sum(json)}  acervos.json\n${sum(csv)}  acervos.csv\n`);
-console.log(`${records.length} fichas exportadas em export/ (JSON, CSV e SHA256SUMS)`);
+console.log(`${records.length} entradas exportadas em export/ (JSON, CSV e SHA256SUMS)`);

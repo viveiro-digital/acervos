@@ -1,0 +1,62 @@
+id: radio-haiti
+name: Radio Haiti Archive
+status: publicado
+axes: [ movimentos, som ]
+kind: arquivo
+summary:
+  text: Anba direksyon Jean Dominique ak Michèle Montas, Radyo Ayiti te yon vwa chanjman sosyal ak demokrasi, ki te denonse tout kalite opresyon ak enpinite pandan li te defande dwa moun epi valorize kilti ak eritaj ayisyen.
+  lang: ht
+  url: https://repository.duke.edu/dc/radiohaiti
+description: "A rádio, de Port-au-Prince, transmitia notícias, reportagens, debates como “Face à l’Opinion” e “Pawòl la Pale”, programas culturais e editoriais, a maior parte em kreyòl, e dava a camponeses, organizações de base e braceros haitianos nos bateyes dominicanos o mesmo espaço que a políticos. As fitas foram digitalizadas com dois financiamentos do National Endowment for the Humanities. Cada gravação tem player e descrição em kreyòl, francês e inglês. Os temas vão da ditadura Duvalier e dos golpes militares a direitos de camponeses, vodu e literatura."
+site: https://repository.duke.edu/dc/radiohaiti
+collection: https://repository.duke.edu/dc/radiohaiti
+sections:
+  - label: About the Radio Haiti collection
+    url: https://repository.duke.edu/dc/radiohaiti/about
+    note: História da rádio e da coleção em inglês, francês e kreyòl, com os nomes dos programas e as condições de uso.
+place:
+  countries: [ HT ]
+  city: Port-au-Prince
+languages: [ ht, fr, en ]
+types: [ som, historia-oral, audiovisual ]
+themes: [ radio, ditadura, imprensa-alternativa, cultura-popular, migracao ]
+formats: [ audio, video, texto ]
+period:
+  start: 1957
+  end: 2003
+  note: "A maior parte é de 1972 a 2003, segundo o repositório."
+size: "5.566 itens no repositório, vindos de 1.960 fitas cassete, 1.663 rolos, 5 fitas DAT e 37 VHS."
+maintainers:
+  kind: parceria
+  name: Rubenstein Library, Duke University
+  note: Recebeu as fitas em 2013, dentro do Human Rights Archive, e mantém o repositório. Os direitos sobre o material original da rádio são de Michèle Montas e J.J. Dominique, que o liberaram em licença Creative Commons.
+  source: https://repository.duke.edu/dc/radiohaiti/about
+access:
+  level: abre-direto
+rights:
+  text: "CC BY-NC-SA 4.0 para o material original da Radio Haiti; parte das gravações inclui conteúdo de terceiros fora da licença."
+  url: https://repository.duke.edu/dc/radiohaiti/about
+care: Há reportagens sobre massacres e assassinatos, incluindo o de Jean Dominique e Jean-Claude Louissaint no pátio da rádio em 2000.
+sample:
+  title: Jean Dominique pale avèk dyaspora ayisyen nan Nouyòk (1982)
+  url: https://repository.duke.edu/dc/radiohaiti/RL10059-CS-0033_01
+  seen: Player de áudio com a palestra de Jean Dominique para estudantes haitianos em Nova York, durante o exílio, e descrição em kreyòl, francês e inglês.
+sources:
+  - text: Página "About the Radio Haiti collection"
+    url: https://repository.duke.edu/dc/radiohaiti/about
+  - text: Página inicial da coleção, com números e resumo trilíngue
+    url: https://repository.duke.edu/dc/radiohaiti
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: radio-haiti.jpg
+  page: https://repository.duke.edu/dc/radiohaiti
+  width: 980
+  height: 665
+screen:
+  file: radio-haiti-detail.jpg
+  page: https://repository.duke.edu/dc/radiohaiti
+  width: 1280
+  height: 875
+link_status: no-ar

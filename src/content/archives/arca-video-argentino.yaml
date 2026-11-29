@@ -1,0 +1,54 @@
+id: arca-video-argentino
+name: ARCA Video Argentino
+short_name: ARCA Video
+status: publicado
+axes: [ grafica ]
+kind: arquivo
+summary:
+  text: ARCA Video es un archivo de video experimental argentino sin fines de lucro, donde trabajamos sobre la preservación, investigación y difusión de esta práctica audiovisual.
+  lang: es
+  url: https://arcavideoargentino.com.ar/sobre-el-proyecto/
+description: Ativo desde 2008, o arquivo guarda fundos de artistas em fitas U-Matic, Betacam, VHS, Hi8 e MiniDV, que restaura e digitaliza num laboratório próprio. No site, cada obra tem ficha com realizadores, ano, duração e sinopse, e muitas trazem o vídeo incorporado. Há também fichas de pessoas, publicações e exposições, e quem tem cadastro pode sugerir obras.
+site: https://arcavideoargentino.com.ar/
+collection: https://arcavideoargentino.com.ar/
+sections:
+  - label: Obras de 1990 a 1999
+    url: https://arcavideoargentino.com.ar/1990-1999/
+    note: Obras e mostras da década listadas ano a ano, incluindo as edições do Festival Franco Latinoamericano de Video Arte de 1992 a 1995.
+place:
+  countries: [ AR ]
+  city: La Plata
+languages: [ es ]
+types: [ audiovisual, filmes, publicacoes ]
+themes: [ cinema, arte-contemporanea ]
+formats: [ video, texto, metadados ]
+maintainers:
+  kind: independente
+  note: Tem espaço físico em La Plata. O site diz que o projeto foi feito com apoio do Fondo Nacional de las Artes e da Universidad Nacional de La Plata.
+  source: https://arcavideoargentino.com.ar/sobre-el-proyecto/
+access:
+  level: acesso-parcial
+  note: Os vídeos são incorporados do Vimeo ou do YouTube quando a obra está disponível; outras fichas trazem só os dados.
+sample:
+  title: Los dinosaurios (Mario Chierico, 1996)
+  url: https://arcavideoargentino.com.ar/obra/los-dinosaurios/
+  seen: "A ficha traz o vídeo incorporado do Vimeo, duração de 6'28\", ano de 1996, categoria Derechos Humanos e a sinopse \"Electrodocumental de esos animales verdes dudosamente desaparecidos\"."
+sources:
+  - text: Página "Sobre el proyecto"
+    url: https://arcavideoargentino.com.ar/sobre-el-proyecto/
+checked_at: "2026-11-29"
+pending:
+  - O site não nomeia a equipe. Uma busca indicou origem num projeto de pesquisa da UNLP dirigido por Eduardo Russo, não confirmado no site.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: arca-video-argentino.jpg
+  page: https://arcavideoargentino.com.ar/
+  width: 980
+  height: 665
+screen:
+  file: arca-video-argentino-detail.jpg
+  page: https://arcavideoargentino.com.ar/
+  width: 1280
+  height: 875
+link_status: no-ar

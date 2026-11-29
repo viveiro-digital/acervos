@@ -1,0 +1,69 @@
+id: tafos
+name: Archivo Fotográfico TAFOS/PUCP
+short_name: TAFOS
+status: publicado
+axes: [ movimentos, territorio, indigena ]
+kind: arquivo
+summary:
+  text: El proyecto tenía como objetivo generar sistemas de comunicación mediante el fotodocumentalismo social, sobre la base de dos ejes, la comunicación y la organización popular.
+  lang: es
+  url: https://facultad.pucp.edu.pe/comunicaciones/tafos/proyec_tafos.htm
+description: "O TAFOS (Talleres de Fotografía Social) foi criado em 1986 por Thomas e Helga Müller, em El Agustino (Lima) e em Ocongate (Cusco), e entregava câmeras a moradores que não eram fotógrafos profissionais. Até o fim, em 1998, foram mais de 27 oficinas. No arquivo digital, as oficinas estão separadas por região. A página de cada uma traz datas, setor social, número de fotógrafos e de rolos e os temas, seguidos das miniaturas com código, autor e ano."
+site: https://facultad.pucp.edu.pe/comunicaciones/tafos/
+collection: https://facultad.pucp.edu.pe/comunicaciones/tafos/south_workshops.htm
+sections:
+  - label: Talleres del Norte
+    url: https://facultad.pucp.edu.pe/comunicaciones/tafos/talleres_norte.htm
+    note: Três oficinas, Piura Yapatera, Río Mayo e Tres Unidos.
+  - label: Talleres del Centro
+    url: https://facultad.pucp.edu.pe/comunicaciones/tafos/talleres_centro.htm
+    note: Dez oficinas em Lima e na serra central, como El Agustino, Villa el Salvador, La Oroya, Morococha e uma de músicos.
+  - label: Talleres del Sur
+    url: https://facultad.pucp.edu.pe/comunicaciones/tafos/talleres_sur.htm
+    note: Catorze oficinas, de Ocongate e Cusco a Juliaca, Ayaviri, Espinar e Yanaoca.
+place:
+  countries: [ PE ]
+languages: [ es, en ]
+types: [ fotografia ]
+themes: [ cultura-popular, periferias, trabalho, indigena ]
+formats: [ imagem ]
+period:
+  start: 1986
+  end: 1998
+  note: "Anos de atividade das oficinas, segundo o site."
+size: A fototeca chegou a 150 mil negativos em preto e branco, cor e slides, segundo o site.
+maintainers:
+  kind: universidade
+  name: Pontificia Universidad Católica del Perú (PUCP)
+  note: Thomas Müller doou o arquivo no fim de 1998 à Facultad de Ciencias y Artes de la Comunicación, que limpou os negativos e começou a digitalizar as fotos em 2001.
+  source: https://facultad.pucp.edu.pe/comunicaciones/tafos/about_us.htm
+access:
+  level: abre-direto
+  note: As fotos aparecem em miniatura nas páginas de cada oficina. Cópias em alta resolução e direitos de publicação são pedidos à faculdade.
+care: As fotos mostram comunidades camponesas e organizações locais; muitas legendas trazem só o código e o ano, sem identificar as pessoas retratadas.
+sample:
+  title: Taller de Ocongate (Cusco)
+  url: https://facultad.pucp.edu.pe/comunicaciones/tafos/talleres-sur/?ocongate
+  seen: "A página da oficina de Ocongate (1986-1991) abriu com centenas de miniaturas de fotos de comuneros, cada uma com código, nome de quem fotografou e ano, entre 1987 e 1991."
+sources:
+  - text: Página do projeto TAFOS, com a história das oficinas
+    url: https://facultad.pucp.edu.pe/comunicaciones/tafos/tafos_project.htm
+  - text: Página "About us", sobre a doação à PUCP
+    url: https://facultad.pucp.edu.pe/comunicaciones/tafos/about_us.htm
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o número total de fotos digitalizadas.
+  - Não há licença declarada para as imagens; o rodapé traz "All rights reserved" da PUCP.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: tafos.jpg
+  page: https://facultad.pucp.edu.pe/comunicaciones/tafos/south_workshops.htm
+  width: 980
+  height: 665
+screen:
+  file: tafos-detail.jpg
+  page: https://facultad.pucp.edu.pe/comunicaciones/tafos/south_workshops.htm
+  width: 1280
+  height: 875
+link_status: no-ar

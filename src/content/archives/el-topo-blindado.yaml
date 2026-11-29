@@ -1,0 +1,45 @@
+id: el-topo-blindado
+name: El Topo Blindado
+status: rascunho
+axes: [ movimentos ]
+kind: centro-de-documentacao
+summary:
+  text: Nuestro propósito es contribuir a la difusión de los documentos elaborados por las distintas organizaciones político-militares o que confluyeron en ellas
+  lang: es
+  url: https://eltopoblindado.com/quienes-somos/
+description: "Começou como blog em 2010, virou site em agosto de 2011 e, com os anos, passou de 500 documentos originais para mais de 3.500. Os PDFs estão organizados por corrente (organizações frentistas, marxistas e peronistas), movimento operário, nacionalismo e direita, exílio, documentos militares e policiais e publicações afins, com busca por palavra-chave e filtro por organização. O coletivo também tem dez livros próprios, que vai subindo ao site para baixar de graça."
+site: https://eltopoblindado.com/
+collection: https://eltopoblindado.com/
+place:
+  countries: [ AR ]
+languages: [ es ]
+types: [ documentos, publicacoes, jornais ]
+themes: [ ditadura, trabalho, imprensa-alternativa ]
+formats: [ pdf, texto ]
+size: "Mais de 3.500 documentos, segundo o site."
+maintainers:
+  kind: coletivo
+  name: Colectivo El Topo Blindado
+  note: "Grupo de pesquisadores coordenado por Gabriel Rot; o site agradece doações de material de Roberto Baschetti e Pepe Eliaschev, entre outros."
+  source: https://eltopoblindado.com/quienes-somos/
+access:
+  level: abre-direto
+rights:
+  text: O coletivo autoriza sites e coletivos interessados a reproduzir seus materiais.
+  url: https://eltopoblindado.com/quienes-somos/
+care: Reúne documentos de organizações armadas e também de forças militares e policiais da ditadura, que podem nomear pessoas perseguidas.
+sample:
+  title: Breve Reseña del PRT
+  url: https://eltopoblindado.com/novedades/breve-resena-del-prt-2/
+  seen: A página abriu com a apresentação do documento sobre o Partido Revolucionario de los Trabajadores e um link para o PDF.
+sources:
+  - text: Página "Quiénes somos"
+    url: https://eltopoblindado.com/quienes-somos/
+  - text: Página inicial, com histórico e número de documentos
+    url: https://eltopoblindado.com/
+checked_at: "2026-11-29"
+pending:
+  - Não abri o PDF da amostra; conferir autoria e data do documento.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

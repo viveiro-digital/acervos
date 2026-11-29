@@ -1,0 +1,61 @@
+id: archivo-luchas-campesinas-cinep
+name: Archivo de Luchas Campesinas
+status: publicado
+axes: [ movimentos, territorio ]
+kind: arquivo
+summary:
+  text: Documentos da pesquisa do Cinep sobre o movimento camponês colombiano (ANUC), doados por León Zamosc e escaneados em 2018.
+  lang: pt
+description: "Os documentos vêm da pesquisa sobre a Asociación Nacional de Usuarios Campesinos (ANUC), sobretudo a Línea Sincelejo, feita no fim dos anos 1970 e começo dos 1980 pelo Departamento de Trabajo Rural do Cinep, com León Zamosc, Silvia Rivera, Diana Medrano e Cristina Escobar. O arquivo original se perdeu em meados da década de 2010; o que existe hoje são papéis doados por Zamosc em 2017 e escaneados em 2018."
+site: https://www.cinep.org.co/
+collection: https://cinep.org.co/archivo-de-luchas-campesinas/
+sections:
+  - label: Documentos varios
+    url: https://www.cinep.org.co/publi-files/PDFS/20181009_BaseANUC_Varios.pdf
+    note: PDF escaneado com os textos reunidos na pesquisa dos anos 1970 sobre a ANUC.
+  - label: Encuentros 1983
+    url: https://www.cinep.org.co/publi-files/PDFS/20181009_BaseANUC_Encuentros1983.pdf
+    note: Relatos das oficinas de 1983 com organizações camponesas, num PDF escaneado.
+  - label: Entrevistas
+    url: https://www.cinep.org.co/publi-files/PDFS/20181009_BaseANUC_Entrevistas.pdf
+    note: Trechos de cerca de 150 entrevistas com lideranças camponesas e ex-funcionários do Estado.
+place:
+  countries: [ CO ]
+languages: [ es ]
+types: [ documentos, historia-oral ]
+themes: [ luta-pela-terra, territorio, trabalho ]
+formats: [ pdf ]
+period:
+  start: 1970
+  end: 1983
+  note: "Pesquisa dos anos 1970 e oficinas de 1983, segundo a apresentação do arquivo."
+size: "Três PDFs escaneados."
+maintainers:
+  kind: ong
+  name: Cinep
+  note: "Fez a pesquisa original e guarda na biblioteca os papéis doados. A apresentação do arquivo é assinada por Mauricio Archila Neira."
+  source: https://cinep.org.co/archivo-de-luchas-campesinas/
+access:
+  level: abre-direto
+  note: Os PDFs são grandes; o de entrevistas tem mais de 600 MB.
+sample:
+  title: "Opiniones de algunos sectores de la Anuc-Línea Sincelejo (Encuentros 1983)"
+  url: https://www.cinep.org.co/publi-files/PDFS/20181009_BaseANUC_Encuentros1983.pdf
+  seen: O link abriu um PDF escaneado com os relatos das oficinas de 1983 com organizações camponesas.
+sources:
+  - text: Apresentação do Archivo de Luchas Campesinas (Cinep, 2018)
+    url: https://cinep.org.co/archivo-de-luchas-campesinas/
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: archivo-luchas-campesinas-cinep.jpg
+  page: https://cinep.org.co/archivo-de-luchas-campesinas/
+  width: 980
+  height: 665
+screen:
+  file: archivo-luchas-campesinas-cinep-detail.jpg
+  page: https://cinep.org.co/archivo-de-luchas-campesinas/
+  width: 1280
+  height: 875
+link_status: no-ar

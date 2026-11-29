@@ -1,0 +1,70 @@
+id: acervo-punk
+name: Acervo Punk
+status: publicado
+axes: [ grafica, som, movimentos ]
+kind: arquivo
+summary:
+  text: Pessoas inspiradas pela prática do “Faça Você Mesmo” (Do it your self – DIY), começaram esse trabalho de digitalização, catalogação e disponibilização virtual da Coleção Movimento Punk
+  lang: pt
+  url: https://acervopunk.art.br/
+description: "O material vem da Coleção Movimento Punk do CEDIC/PUC-SP, reunida por Antônio Carlos de Oliveira. O catálogo lista 1.159 documentos, entre cartas, fanzines e panfletos de São Paulo, do Rio de Janeiro e de outros estados, além de países da América do Sul e da Europa. Os PDFs ficam em pastas por caixa, com uma tabela que dá tipo, autoria, local, destinatário e data de cada item."
+site: https://acervopunk.art.br/
+collection: https://acervopunk.art.br/35-2/
+sections:
+  - label: Censuras & Perseguição
+    url: https://acervopunk.art.br/censuras-perseguicao/
+    note: Documentos do Arquivo Nacional sobre punks, dos fundos da Divisão de Censura de Diversões Públicas e do SNI.
+  - label: Discografia
+    url: https://acervopunk.art.br/discografia/
+    note: Catálogo de discos do circuito punk, com banda, álbum, ano, suporte e selo, e digitalizações de alguns álbuns e coletâneas.
+place:
+  countries: [ BR ]
+  region: São Paulo
+  city: São Paulo
+languages: [ pt, es ]
+types: [ zines, documentos, publicacoes ]
+themes: [ punk, publicacao-independente ]
+formats: [ pdf, imagem, metadados ]
+period:
+  start: 1983
+  end: 1995
+  note: "A maior parte do catálogo vai do começo dos anos 1980 a meados dos 1990; há itens isolados fora desse intervalo."
+size: "1.159 documentos, segundo a página Documentação."
+maintainers:
+  kind: parceria
+  note: A página Coletivos credita João Augusto Neves pela digitalização e catalogação, a equipe do CEDIC/PUC-SP pela preservação e um desenvolvedor pago com recursos da FAPESP. Cita também o Centro de Cultura Social Anarquista de São Paulo e a Punk Scholar Network Brazil.
+  source: https://acervopunk.art.br/coletivos/
+access:
+  level: abre-direto
+  note: Os arquivos abrem num navegador de pastas (Google Drive embutido); o catálogo em tabela fica na mesma página.
+rights:
+  text: Creative Commons Atribuição 4.0 Internacional, segundo o rodapé do site.
+  url: https://acervopunk.art.br/
+care: Muitos documentos são cartas pessoais entre militantes, com nomes e endereços.
+sample:
+  title: "CAIXA 1, Arq. 1: carta de membro da banda Necrófago a Gurgel, do Núcleo de Consciência Punk (Santos, 1985)"
+  url: https://acervopunk.art.br/35-2/
+  seen: A pasta "Caixa 1" abriu uma lista de PDFs com miniaturas das páginas digitalizadas; o catálogo descreve o item como carta de 10/11/1985.
+sources:
+  - text: Página Coletivos, com os créditos do projeto
+    url: https://acervopunk.art.br/coletivos/
+  - text: Página Documentação, com o catálogo e as caixas
+    url: https://acervopunk.art.br/35-2/
+  - text: Coleção Movimento Punk no CEDIC/PUC-SP
+    url: https://www5.pucsp.br/cedic/semui/colecoes/movimento_punk.html
+checked_at: "2026-11-29"
+pending:
+  - O servidor bloqueia acessos automáticos simples (Mod_Security); a captura de tela pode precisar de navegador.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: acervo-punk.jpg
+  page: https://acervopunk.art.br/35-2/
+  width: 980
+  height: 665
+screen:
+  file: acervo-punk-detail.jpg
+  page: https://acervopunk.art.br/35-2/
+  width: 1280
+  height: 875
+link_status: no-ar

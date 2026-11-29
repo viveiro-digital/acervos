@@ -1,0 +1,64 @@
+id: archivo-digital-comunitario-de-culebra
+name: Archivo Digital Comunitario de Culebra
+short_name: Archivo de Culebra
+status: publicado
+axes: [ territorio ]
+kind: arquivo
+summary:
+  text: El Archivo Comunitario Digital de Culebra es una iniciativa de la Fundación Culebra cuyo propósito es compartir y divulgar a la comunidad local, nacional e internacional datos e información
+  lang: es
+  url: https://fundacionculebra.omeka.net/aboutproject_es
+description: Guarda os escritos reunidos por Don Juan Romero, mapas e fotos do campamento San Ildefonso da ocupação militar dos Estados Unidos (1905-1976), censos desde 1910, retratos de moradores e entrevistas feitas por estudantes da Abbies School. O arquivo começou em novembro de 2017, depois do furacão María. O site, em Omeka, tem legendas em espanhol e inglês, exposições e um mapa.
+site: https://fundacionculebra.omeka.net/
+collection: https://fundacionculebra.omeka.net/collections/browse
+sections:
+  - label: Fotos Antiguas de Culebra
+    url: https://fundacionculebra.omeka.net/collections/show/5
+    note: 94 fotos antigas da ilha, como moradores vendendo doces a marinheiros (c. 1915) e a Laguna Lobina (c. 1939).
+  - label: Colección de Mapas, Planos e Iconográficos
+    url: https://fundacionculebra.omeka.net/collections/show/3
+    note: 97 mapas e plantas, a maioria ligada à Marinha dos Estados Unidos, com campamentos militares, uso do solo, loteamento e povoados.
+  - label: "Personajes Ilustres de Culebra: Historias Orales"
+    url: https://fundacionculebra.omeka.net/collections/show/4
+    note: 13 vídeos de entrevistas com moradores idosos, gravadas por Sonia Fritz e Luz Rivera, sobre a vida na ilha e os bombardeios da Marinha.
+place:
+  countries: [ PR ]
+  region: Culebra
+languages: [ es, en ]
+types: [ fotografia, mapas, documentos, historia-oral ]
+themes: [ territorio, cultura-popular ]
+formats: [ imagem, texto ]
+size: "507 itens em 9 coleções, segundo a página inicial."
+maintainers:
+  kind: comunitario
+  name: Fundación de Culebra
+  note: Projeto colaborativo iniciado com o Proyecto Diáspora (UPR Río Piedras) e a Fundación Puertorriqueña de las Humanidades; a Fundación de Culebra cuida do arquivo desde setembro de 2019.
+  source: https://fundacionculebra.omeka.net/aboutproject_es
+access:
+  level: abre-direto
+rights:
+  text: Direitos reservados à Fundación de Culebra, conforme as fichas dos itens.
+  url: https://fundacionculebra.omeka.net/items/show/598
+sample:
+  title: Rosa "Sule" Garcia Romero (1970)
+  url: https://fundacionculebra.omeka.net/items/show/598
+  seen: Foto de uma costureira e comerciante de Culebra com o vestido da bandeira porto-riquenha que ela fez, com legenda em espanhol e inglês.
+sources:
+  - text: Página "Sobre el Archivo Digital", com a história do projeto
+    url: https://fundacionculebra.omeka.net/aboutproject_es
+  - text: Lista de coleções
+    url: https://fundacionculebra.omeka.net/collections/browse
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: archivo-digital-comunitario-de-culebra.jpg
+  page: https://fundacionculebra.omeka.net/collections/browse
+  width: 980
+  height: 665
+screen:
+  file: archivo-digital-comunitario-de-culebra-detail.jpg
+  page: https://fundacionculebra.omeka.net/collections/browse
+  width: 1280
+  height: 875
+link_status: no-ar

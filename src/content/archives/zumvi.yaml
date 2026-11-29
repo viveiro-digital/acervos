@@ -5,15 +5,20 @@ order: 3
 axes:
   - negra
 kind: arquivo
-summary: Festas, protestos e cotidiano negro na Bahia, em 35 anos de fotografia.
-description: "O Zumvi foi idealizado em 1990 pelos fotógrafos Lázaro Roberto, Aldemar Marques e Raimundo Monteiro. Hoje reúne o trabalho de sete fotógrafos negros: cerca de 50 mil imagens feitas ao longo de 35 anos. O site tem um catálogo virtual com filtros por fotógrafo, coleção e série e um livro digital com uma seleção das fotos."
+summary:
+  text: O Zumvi é um arquivo fotográfico afro-brasileiro dedicado a preservar e difundir a memória negra na Bahia através da fotografia e da resistência cultural.
+  lang: pt
+  url: https://zumvi.org.br/
+description: "O arquivo foi idealizado em 1990 pelos fotógrafos Lázaro Roberto, Aldemar Marques e Raimundo Monteiro e hoje reúne o trabalho de sete fotógrafos negros, com festas, manifestações políticas, religião e cotidiano de Salvador e do Recôncavo. O acervo online tem filtros por fotógrafo, coleção e série."
 site: https://zumvi.org.br/
 collection: https://acervo.zumvi.org.br/
 sections:
-  - label: Catálogo virtual
+  - label: Catálogo Virtual
     url: https://zumvi.org.br/portfolio_page/catalogo-virtual/
+    note: Livro digital gratuito em PDF, com uma seleção de fotos de mais de três décadas.
   - label: Memórias de Resistências Negras
-    url: https://zumvi.org.br/portfolio_page/exposicao-memorias-resistencias-negras/
+    url: https://zumvi.org.br/exposicao-virtual/
+    note: Exposição virtual com fotos do acervo e texto de Tina Melo, releitura da mostra de 2018.
 place:
   countries:
     - BR
@@ -33,7 +38,7 @@ formats:
 size: Cerca de 50 mil fotografias de sete fotógrafos, segundo o site.
 maintainers:
   kind: ong
-  note: Dirigido por Lázaro Roberto, um dos idealizadores. O Zumvi se descreve como “um quilombo visual”.
+  note: Lázaro Roberto, um dos fundadores, dirige o arquivo, que tem uma galeria no Pelourinho e uma casa no Rio Vermelho, em Salvador, e oferece curso de fotografia para jovens negros.
   source: https://zumvi.org.br/sobre/
 access:
   level: abre-direto
@@ -54,6 +59,7 @@ screen:
   page: https://acervo.zumvi.org.br/
   width: 1280
   height: 875
-checked_at: "2026-11-22"
+checked_at: "2026-11-29"
 created_at: "2026-11-22"
 updated_at: "2026-11-29"
+link_status: no-ar

@@ -5,42 +5,46 @@ import { siteConfig } from '../site.config';
 ---
 <Base
   title="Contribuir"
-  description="Como sugerir um acervo, corrigir uma ficha ou pedir que uma ficha saia do catálogo."
-  current="sobre"
+  description="Como sugerir um acervo, corrigir uma informação ou pedir que um acervo saia do catálogo."
+  current="contribuir"
 >
   <div class="wrap narrow">
     <h1>Contribuir</h1>
     <p class="lede">
-      O catálogo melhora com quem conhece os acervos de perto. Use o formulário ou escreva para
-      <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>.
+      Para sugerir um acervo, corrigir uma informação ou pedir que um acervo saia do catálogo, use o
+      formulário ou escreva para <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>.
     </p>
     <p><ExtLink href={siteConfig.contactUrl} class="btn btn--primary" newTab>Abrir formulário</ExtLink></p>
 
     <section aria-labelledby="sugerir">
       <h2 id="sugerir">Sugerir um acervo</h2>
-      <p>Mande:</p>
-      <ul>
-        <li>o endereço do acervo;</li>
-        <li>quem cuida dele, se você souber;</li>
-        <li>o link de um item que dê para abrir online, como uma foto, um PDF ou uma ficha.</li>
-      </ul>
+      <p>
+        Mande o endereço do acervo, quem cuida dele, se souber, e o link de um item que abra online,
+        como uma foto ou um PDF.
+      </p>
     </section>
 
     <section aria-labelledby="corrigir">
-      <h2 id="corrigir">Corrigir uma ficha</h2>
+      <h2 id="corrigir">Corrigir uma informação</h2>
       <p>
-        Mande o link da ficha, o que está errado e, se tiver, um link que mostre a informação certa.
-        Corrigimos e anotamos a mudança no histórico da ficha.
+        Mande o link da página do acervo neste catálogo, o que está errado e, se tiver, um link com a informação certa.
       </p>
     </section>
 
     <section aria-labelledby="remover">
-      <h2 id="remover">Pedir que uma ficha saia do ar</h2>
+      <h2 id="remover">Tirar um acervo do catálogo</h2>
       <p>
-        Se você mantém o acervo ou faz parte de uma comunidade que aparece nele e não quer a ficha aqui,
-        mande o link da ficha. Não é preciso explicar o motivo. Tiramos a ficha do ar e avisamos quando estiver feito.
+        Quem mantém um acervo, ou faz parte de uma comunidade que aparece nele, pode pedir que ele saia do
+        catálogo. Basta mandar o link da página. Não é preciso explicar o motivo.
       </p>
     </section>
+
+    {siteConfig.repoUrl && (
+      <p class="meta muted">
+        Também dá para editar os dados direto no GitHub, seguindo o
+        <ExtLink href={`${siteConfig.repoUrl}/blob/main/CONTRIBUTING.md`}>guia de contribuição</ExtLink>.
+      </p>
+    )}
   </div>
 </Base>
 <style>
@@ -48,5 +52,4 @@ import { siteConfig } from '../site.config';
   .lede { font-size: var(--step-1); line-height: 1.4; }
   section { border-top: 1px solid var(--rule); padding-top: 1rem; margin: 1.6rem 0; }
   section h2 { font-size: var(--step-1); }
-  li { margin-bottom: 0.3rem; }
 </style>

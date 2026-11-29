@@ -1,0 +1,65 @@
+id: archivos-de-la-represion
+name: Archivos de la Represión
+status: publicado
+axes: [ movimentos ]
+kind: arquivo
+summary:
+  text: El acervo consta de 310, 000 documentos oficiales fotografiados, cuyos originales se encuentran en el Archivo General de la Nación.
+  lang: es
+  url: https://archivosdelarepresion.org/
+description: Os documentos foram produzidos sobretudo pela Dirección Federal de Seguridad, pela Dirección General de Investigaciones Políticas y Sociales e pela Secretaría de la Defensa Nacional entre 1950 e 1980. A coleção de fotos foi doada à ARTÍCULO 19 pela extinta Comisión de la Verdad del Estado de Guerrero (COMVERDAD). Há duas entradas, a biblioteca, com fichas por pessoa, organização, tema e lugar, e o arquivo íntegro, com as fotos ainda sem catalogação. O site também publica relatórios de comissões da verdade em PDF.
+site: https://archivosdelarepresion.org/
+collection: https://biblioteca.archivosdelarepresion.org/s/comverdad/page/presentacion
+sections:
+  - label: Biblioteca
+    url: https://biblioteca.archivosdelarepresion.org/s/comverdad/item
+    note: 37.589 fichas de documentos fotografados, cada uma com resumo do conteúdo e número de folhas, que podem ser filtradas por pessoa, organização, tema e fundo.
+  - label: Archivo Íntegro
+    url: https://archivo.archivosdelarepresion.org/
+    note: Navegador de pastas (Galeria_1, Galeria_2, MIDAS, Versiones públicas) com as fotos que ainda não têm ficha.
+place:
+  countries: [ MX ]
+  region: Guerrero
+languages: [ es ]
+types: [ documentos ]
+themes: [ ditadura ]
+formats: [ imagem, pdf, metadados ]
+period:
+  start: 1950
+  end: 1980
+  note: "Segundo a apresentação do site."
+size: "Cerca de 310 mil documentos fotografados, dos quais 37.589 já têm ficha na biblioteca."
+maintainers:
+  kind: ong
+  name: ARTÍCULO 19
+  note: Organização de defesa da liberdade de expressão que coordena o projeto e cataloga o fundo recebido. O rodapé também traz o logo do Colegio de México.
+  source: https://archivosdelarepresion.org/
+access:
+  level: abre-direto
+  note: A biblioteca se declara em construção.
+care: Os documentos são relatórios de vigilância e repressão e citam nomes de pessoas perseguidas, desaparecidas e de agentes do Estado.
+sample:
+  title: "Informes de la D.I.P.S. sobre la Asociación Cívica Guerrerense, 1966, parte II"
+  url: https://biblioteca.archivosdelarepresion.org/item/306841
+  seen: Oito fotos das folhas datilografadas, com resumo sobre um protesto pela libertação de estudantes presos em Guerrero e datas de 24/11 a 19/12/1966.
+sources:
+  - text: Página inicial do projeto
+    url: https://archivosdelarepresion.org/
+  - text: Apresentação da biblioteca digital
+    url: https://biblioteca.archivosdelarepresion.org/s/comverdad/page/presentacion
+checked_at: "2026-11-29"
+pending:
+  - Ano de início do projeto (a apresentação cita a disputa por acesso em 2014, sem dizer quando o site entrou no ar).
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: archivos-de-la-represion.jpg
+  page: https://biblioteca.archivosdelarepresion.org/s/comverdad/page/presentacion
+  width: 980
+  height: 665
+screen:
+  file: archivos-de-la-represion-detail.jpg
+  page: https://biblioteca.archivosdelarepresion.org/s/comverdad/page/presentacion
+  width: 1280
+  height: 875
+link_status: no-ar
