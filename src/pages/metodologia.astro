@@ -2,111 +2,117 @@
 import Base from '../layouts/Base.astro';
 import ExtLink from '../components/ExtLink.astro';
 import { getCollection } from 'astro:content';
-import { getAll } from '../lib/acervos';
 import { siteConfig } from '../site.config';
+import * as V from '../data/vocabulary';
 
-const all = await getAll();
-const pendentes = all.filter((r) => r.record_status === 'rascunho');
-const fora = (await getCollection('foraDoCatalogo')).map((e) => e.data);
+const fora = (await getCollection('excludedArchives')).map((e) => e.data);
 ---
 <Base
   title="Metodologia"
-  description="Como escolhemos os acervos, conferimos o acesso ao material e registramos as fontes."
+  description="Como conferimos cada acervo antes de publicar a ficha, o que cada campo quer dizer e os limites do catálogo."
   current="metodologia"
 >
   <div class="wrap prose-wrap">
     <header>
       <h1>Metodologia</h1>
-      <p class="lede">O que conferimos antes de publicar uma ficha.</p>
+      <p class="lede">O que fazemos antes de publicar uma ficha e o que ela pode e não pode dizer.</p>
     </header>
 
-    <details id="posicao" class="method-section">
-      <summary id="h-posicao">O que reunimos</summary>
-      <p>O catálogo tem acervos comunitários e coleções de design e pesquisa do Brasil e da América Latina. Hoje, buscamos incluir acervos mantidos por comunidades, coletivos ou organizações comunitárias. O <cite>Guia dos Arquivos que não Existem</cite> foi um ponto de partida para a seleção.</p>
-    </details>
+    <section id="verificacao" aria-labelledby="h-verificacao">
+      <h2 id="h-verificacao">Como conferimos</h2>
+      <ol>
+        <li>Abrimos o site da iniciativa e lemos como ela se apresenta.</li>
+        <li>Procuramos quem mantém a coleção: uma pessoa, um coletivo, uma associação, uma universidade.</li>
+        <li>Abrimos pelo menos um item do acervo, como uma foto, um PDF ou uma ficha.</li>
+        <li>Anotamos o que deu para ver e em que data. Esse registro fica na ficha.</li>
+      </ol>
+      <p>Quando uma informação vem de outra fonte, como o <cite>Guia dos Arquivos que não Existem</cite>, a ficha diz de onde veio.</p>
+    </section>
 
-    <details id="metodo" class="method-section">
-      <summary id="h-metodo">Como verificamos</summary>
-      <p>Procuramos na fonte quem cuida da coleção. Depois, abrimos um item e anotamos o que conseguimos consultar, em que página e em que data. A primeira rodada contou com um agente de IA e ainda passa por revisão humana.</p>
-    </details>
-
-    <details id="estados" class="method-section">
-      <summary id="h-estados">O que dá para acessar</summary>
-      <p>A ficha indica se a fonte mostra o item inteiro ou apenas uma parte, e se pede cadastro. O acesso pode mudar depois da nossa consulta.</p>
-    </details>
-
-    <details id="imagens" class="method-section">
-      <summary id="h-imagens">De onde vêm as imagens</summary>
-      <p>As fichas mostram uma captura do catálogo, índice ou exposição no site de origem. O link abaixo da captura leva à página que aparece na imagem.</p>
-    </details>
-
-    <details id="descricao" class="method-section">
-      <summary id="h-descricao">Dados do catálogo</summary>
-      <p>O repositório reúne as fichas e seu histórico. Ali é possível conferir as fontes, as datas de consulta e o que mudou.</p>
-      {siteConfig.repoUrl && <p><ExtLink href={siteConfig.repoUrl + '/blob/main/docs/CATALOGACAO.md'}>Ver os critérios de catalogação</ExtLink></p>}
-    </details>
-
-    <details id="linguagem" class="method-section">
-      <summary id="h-linguagem">Cuidados na descrição</summary>
-      <p>Um acervo sobre uma comunidade pode ser mantido por outra instituição. A ficha registra quem cuida da coleção quando essa informação está disponível. Também respeitamos os termos que as iniciativas usam para se apresentar.</p>
-    </details>
-
-    <details id="pendentes" class="method-section">
-      <summary id="h-pendentes">Coleções em revisão</summary>
-      <h3>Em revisão</h3>
-      <ul class="plain">
-        {pendentes.map((r) => <li><ExtLink href={r.initiative_url}>{r.name}</ExtLink></li>)}
+    <section id="campos" aria-labelledby="h-campos">
+      <h2 id="h-campos">O que cada campo quer dizer</h2>
+      <h3>Quem mantém</h3>
+      <p>
+        Quem cuida da coleção, segundo a própria fonte: a própria comunidade, um coletivo, uma associação,
+        uma iniciativa independente, uma universidade, o poder público ou uma parceria entre eles. Quando o site não diz, a ficha marca “{V.stewardshipTypes['nao-informado']}”. Não deduzimos quem mantém um acervo
+        a partir de pistas como um e-mail ou um logotipo. Quando registramos uma dessas pistas, dizemos que é só uma pista.
+      </p>
+      <h3>Acesso</h3>
+      <p>Como o material apareceu na nossa consulta:</p>
+      <ul>
+        <li><strong>{V.accessLevels['abre-direto']}</strong>: dá para ver ou ler o item sem cadastro.</li>
+        <li><strong>{V.accessLevels['acesso-parcial']}</strong>: parte do material aparece, por exemplo só em miniatura, ou o resto é pedido por e-mail.</li>
+        <li><strong>{V.accessLevels['exige-cadastro']}</strong>: a consulta depende de criar uma conta no site.</li>
+        <li><strong>{V.accessLevels['so-metadados']}</strong>: há fichas sobre os itens, mas não o item digitalizado.</li>
       </ul>
-      <h3>Fora do catálogo</h3>
-      <ul class="plain">
-        {fora.map((f) => <li><ExtLink href={f.url}>{f.name}</ExtLink></li>)}
+      <p class="meta muted">O acesso pode mudar depois da nossa consulta.</p>
+    </section>
+
+    <section id="imagens" aria-labelledby="h-imagens">
+      <h2 id="h-imagens">Imagens</h2>
+      <p>
+        As imagens das fichas são capturas de tela de páginas do próprio acervo, com um link para a página que aparece
+        na captura. Não reproduzimos itens de acervos com pessoas retratadas, como o Archivo de la Memoria Trans, nem
+        objetos que os museus classificam como rituais.
+      </p>
+    </section>
+
+    <section id="limites" aria-labelledby="h-limites">
+      <h2 id="h-limites">Limites</h2>
+      <ul>
+        <li>Cada ficha mostra o que vimos numa data. Sites mudam, saem do ar e trocam de endereço.</li>
+        <li>A busca procura nas fichas deste catálogo, não dentro dos acervos. Para achar um item específico, use a busca do próprio acervo.</li>
+        <li>O catálogo é pequeno e cresce aos poucos. A falta de um acervo não quer dizer que ele não importa.</li>
       </ul>
-    </details>
+    </section>
 
-    <details id="limitacoes" class="method-section">
-      <summary id="h-limitacoes">Limites do catálogo</summary>
-      <p>A busca procura nas fichas deste site. Para pesquisar os itens de um acervo, use o catálogo da própria iniciativa.</p>
-    </details>
+    <section id="fora" aria-labelledby="h-fora">
+      <h2 id="h-fora">Fora do catálogo</h2>
+      <p>Iniciativas que conferimos e não incluímos, e por quê:</p>
+      <ul class="plain">
+        {fora.map((f) => (
+          <li>
+            <ExtLink href={f.url}>{f.name}</ExtLink>
+            <p class="meta muted">{f.reason}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
 
-    <details id="referencias" class="method-section">
-      <summary id="h-referencias">Referências</summary>
+    <section id="dados" aria-labelledby="h-dados">
+      <h2 id="h-dados">Dados abertos</h2>
+      <p>
+        Cada ficha é um arquivo no repositório do catálogo, com as fontes e o histórico de alterações.
+        {siteConfig.repoUrl && <>Quem quiser sugerir uma ficha diretamente pode seguir o <ExtLink href={siteConfig.repoUrl + '/blob/main/CONTRIBUTING.md'}>guia de contribuição</ExtLink>.</>}
+      </p>
+    </section>
+
+    <section id="referencias" aria-labelledby="h-referencias">
+      <h2 id="h-referencias">Referências</h2>
       <ul class="plain">
         <li><ExtLink href="https://doi.org/10.11606/9788580891874">Guia dos Arquivos que não Existem</ExtLink> (Giselle Beiguelman, org., FAU-USP, 2026)</li>
         <li><ExtLink href="https://www.acervosdigitais.fau.usp.br/">Acervos Digitais e Pesquisa, FAU-USP</ExtLink></li>
       </ul>
-    </details>
+    </section>
   </div>
 </Base>
-
-<script>
-  function openLinkedSection() {
-    const section = document.getElementById(location.hash.slice(1))?.closest('details');
-    if (section) {
-      section.open = true;
-      section.scrollIntoView();
-    }
-  }
-  openLinkedSection();
-  window.addEventListener('hashchange', openLinkedSection);
-</script>
 <style>
-  .prose-wrap {
-    max-width: 78rem;
-  }
-  .method-section { max-width: 52rem; }
+  .prose-wrap > * { max-width: 52rem; }
   .lede {
     font-size: var(--step-1);
     line-height: 1.4;
   }
-  .method-section { border-top: 1px solid var(--rule); }
-  .method-section:last-child { border-bottom: 1px solid var(--rule); }
-  .method-section summary {
-    cursor: pointer;
-    font-family: var(--f-display);
-    font-size: var(--step-1);
-    padding: 0.85rem 0;
+  section {
+    border-top: 1px solid var(--rule);
+    padding-top: 1rem;
+    margin: 1.6rem 0;
   }
-  .method-section[open] { padding-bottom: 1rem; }
+  section h2 { font-size: var(--step-1); }
+  section h3 { font-size: 1rem; margin-top: 1.2rem; }
+  li {
+    margin-bottom: 0.4rem;
+    max-width: var(--measure);
+  }
   ul.plain {
     list-style: none;
     padding: 0;
@@ -115,8 +121,5 @@ const fora = (await getCollection('foraDoCatalogo')).map((e) => e.data);
     padding: 0.6rem 0;
     border-bottom: 1px solid var(--rule);
   }
-  li {
-    margin-bottom: 0.4rem;
-    max-width: var(--measure);
-  }
+  ul.plain li p { margin: 0.25rem 0 0; }
 </style>

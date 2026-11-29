@@ -1,0 +1,64 @@
+id: museu-maguta
+name: Museu Magüta
+status: publicado
+order: 1
+axes:
+  - indigena
+kind: museu
+summary: Fotos, vídeos e áudios do povo Ticuna, num museu dirigido pelo próprio povo.
+description: Criado em 1991 em Benjamin Constant, no Amazonas, o Magüta se apresenta como o primeiro museu indígena do Brasil. Os Ticuna administram o museu, e a direção é indicada pelo Conselho Geral da Tribo Ticuna. O acervo foi feito com a participação direta dos Ticuna em todas as etapas, inclusive na montagem das exposições.
+site: https://museumaguta.com.br/
+collection: https://museumaguta.com.br/acervo/
+sections:
+  - label: Fotografias
+    url: https://museumaguta.com.br/formato_obra/fotografia/
+place:
+  countries:
+    - BR
+  region: Amazonas
+  city: Benjamin Constant
+languages:
+  - pt
+types:
+  - fotografia
+  - audiovisual
+  - som
+  - publicacoes
+themes:
+  - indigena
+  - territorio
+formats:
+  - imagem
+  - video
+  - audio
+  - texto
+maintainers:
+  kind: comunitario
+  note: Administrado por indígenas Ticuna. A direção é indicada pelo Conselho Geral da Tribo Ticuna, criado em 1982, segundo o site.
+  source: https://museumaguta.com.br/acervo/
+access:
+  level: abre-direto
+sample:
+  title: Foto nº 1, povo Ticuna
+  url: https://museumaguta.com.br/obra/obra6-povo-ticuna-fotografia-sala1/
+  seen: A ficha e a fotografia abriram, mas a descrição da foto ainda é um texto provisório.
+sources:
+  - text: Página inicial, sobre a história do museu
+    url: https://museumaguta.com.br/
+  - text: Página do acervo, sobre a administração Ticuna
+    url: https://museumaguta.com.br/acervo/
+cover:
+  file: museu-maguta.jpg
+  page: https://museumaguta.com.br/formato_obra/fotografia/
+  width: 980
+  height: 580
+screen:
+  file: museu-maguta-detail.jpg
+  page: https://museumaguta.com.br/formato_obra/fotografia/
+  width: 1280
+  height: 875
+checked_at: "2026-11-22"
+pending:
+  - Escolher uma amostra com descrição completa.
+created_at: "2026-11-22"
+updated_at: "2026-11-29"

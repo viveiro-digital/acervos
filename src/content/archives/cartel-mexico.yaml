@@ -1,0 +1,64 @@
+id: cartel-mexico
+name: Cartel México
+alternative_names:
+  - Espacio del cartel mexicano
+status: publicado
+order: 13
+axes:
+  - grafica
+kind: arquivo
+summary: Cartazes mexicanos organizados por designer, com uma cronologia do cartaz no país.
+description: No Cartel México, cada designer tem uma página com biografia e cartazes, como os de Sergio Grande sobre justiça e crianças migrantes. Há também coleções temáticas e uma cronologia de coletivos, exposições e concursos.
+own_words:
+  text: Somos un archivo digital de acceso libre y abierto que preserva, organiza y difunde el cartel.
+  lang: es
+  url: https://cartelmexico.org/
+site: https://cartelmexico.org/
+collection: https://cartelmexico.org/disenadores/
+sections:
+  - label: Coleções de cartazes
+    url: https://cartelmexico.org/colecciones-de-cartel/
+  - label: Cronologia do cartaz
+    url: https://cartelmexico.org/cronologia/
+place:
+  countries:
+    - MX
+languages:
+  - es
+types:
+  - cartazes
+themes:
+  - design-grafico
+  - cartaz-politico
+formats:
+  - imagem
+maintainers:
+  kind: coletivo
+  name: Conselho do Cartel México
+  note: A página Nosotros lista um conselho de designers, um conselho honorário e universidades aliadas, como a UNAM e a Universidad Veracruzana, sem explicar o papel de cada uma.
+  source: https://cartelmexico.org/nosotros/
+access:
+  level: abre-direto
+rights:
+  text: Direitos reservados aos designers. As imagens trazem © com o nome de quem fez o cartaz.
+  url: https://cartelmexico.org/disenadores/sergio-grande/
+sample:
+  title: Portfólio de Sergio Grande
+  url: https://cartelmexico.org/disenadores/sergio-grande/
+  seen: A página do designer mostrou biografia e cartazes em imagem, entre eles “Justicia”, “Niños migrantes” e “México 68”. Os cartazes não têm ficha própria nem data.
+sources:
+  - text: Página “Nosotros”, com o conselho e as universidades aliadas
+    url: https://cartelmexico.org/nosotros/
+cover:
+  file: cartel-mexico.jpg
+  page: https://cartelmexico.org/disenadores/
+  width: 1080
+  height: 411
+screen:
+  file: cartel-mexico-detail.jpg
+  page: https://cartelmexico.org/#disenadores
+  width: 1280
+  height: 875
+checked_at: "2026-11-21"
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

@@ -1,0 +1,66 @@
+id: xingu-entangled
+name: Xingu Entangled
+alternative_names:
+  - Emaranhados do Xingu
+status: publicado
+axes:
+  - indigena
+kind: projeto-de-pesquisa
+summary: Um mapa interativo que liga objetos, plantas e práticas de uma aldeia do Alto Xingu.
+description: "Xingu Entangled foi feito pelo Amazonia Future Lab, projeto de pesquisa de 2021 a 2024 que teve entre os parceiros a comunidade indígena de Ipatse, no Alto Xingu, a FH Potsdam e o Museu Nacional da UFRJ. A interface é um grafo: cada ponto leva a um texto, vídeo ou imagem, e as ligações mostram como a armadilha de pesca, o buriti e as esteiras se conectam. O conteúdo está em inglês."
+site: https://uclab-potsdam.github.io/xingu-entangled/
+collection: https://uclab-potsdam.github.io/xingu-entangled/
+place:
+  countries:
+    - BR
+  region: Alto Xingu
+languages:
+  - en
+types:
+  - audiovisual
+  - objetos
+themes:
+  - indigena
+  - territorio
+formats:
+  - visualizacao
+  - video
+  - texto
+period:
+  start: 2021
+  end: 2024
+  note: Período do projeto de pesquisa.
+maintainers:
+  kind: universidade
+  name: Amazonia Future Lab
+  note: Projeto de pesquisa financiado pela Fundação Federal de Cultura da Alemanha. A comunidade indígena de Ipatse aparece entre os parceiros, mas o projeto não explica como foi a participação.
+  source: https://github.com/uclab-potsdam/xingu-entangled/blob/main/about.md
+access:
+  level: acesso-parcial
+  note: Precisa de JavaScript, e os vídeos dependem de um servidor externo.
+care: Trata de saberes e objetos indígenas. Não encontramos protocolos de circulação definidos pela comunidade.
+sample:
+  title: Grafo inicial
+  url: https://uclab-potsdam.github.io/xingu-entangled/#/graph/28c47119-1798-4f58-95ea-b25d4e7045f2
+  seen: A interface carregou um grafo com pontos como “Making of the fish trap” e “Moriche – Scientific Name and Collection History”. O vídeo de introdução não carregou.
+sources:
+  - text: Créditos e parceiros do projeto (GitHub)
+    url: https://github.com/uclab-potsdam/xingu-entangled/blob/main/about.md
+  - text: Guia dos Arquivos que não Existem (FAU-USP, 2026), capítulo “Design de interface”, p. 85–86
+    url: https://doi.org/10.11606/9788580891874
+cover:
+  file: xingu-entangled.jpg
+  page: https://uclab-potsdam.github.io/xingu-entangled/
+  width: 1000
+  height: 335
+screen:
+  file: xingu-entangled-detail.jpg
+  page: https://uclab-potsdam.github.io/xingu-entangled/
+  width: 1280
+  height: 440
+checked_at: "2026-11-21"
+pending:
+  - Confirmar com a equipe como a comunidade de Ipatse participou.
+  - Reabrir e conferir se os vídeos carregam.
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

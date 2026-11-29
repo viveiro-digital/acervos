@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Coleção de Acervos Digitais — Coleções online de arquivos comunitários do Brasil e da América Latina.",
+  "description": "Coleção de Acervos Digitais: catálogo de acervos digitais e arquivos comunitários do Brasil e da América Latina.",
   "packageManager": "pnpm@10.27.0",
   "scripts": {
     "dev": "astro dev",
@@ -16,7 +16,6 @@
     "validate": "pnpm check && pnpm build && pnpm test:e2e",
     "review": "node scripts/review.mjs",
     "export": "node scripts/export.mjs",
-    "register": "node scripts/asset-register.mjs",
     "og": "node scripts/make-og.mjs",
     "astro": "astro"
   },

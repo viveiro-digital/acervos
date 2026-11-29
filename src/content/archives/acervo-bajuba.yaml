@@ -1,0 +1,63 @@
+id: acervo-bajuba
+name: Acervo Bajubá
+status: publicado
+order: 6
+axes:
+  - lgbt
+kind: acervo
+summary: Um memorial da epidemia de aids e publicações sobre memória LGBT+ no Brasil.
+description: "No memorial do Acervo Bajubá, a história da epidemia de aids é contada com fotografias e legendas. O livro Poéticas de vida: escritas de si(da), resultado de uma oficina com o Grupo de Incentivo à Vida e a Casa 1, pode ser lido em PDF."
+own_words:
+  text: O Acervo Bajubá é um projeto comunitário de registro de memórias das comunidades LGBT+ brasileiras.
+  lang: pt
+  url: https://acervobajuba.com.br/
+site: https://acervobajuba.com.br/
+collection: https://acervobajuba.com.br/memorial/
+sections:
+  - label: "Poéticas de vida: escritas de si(da)"
+    url: https://acervobajuba.com.br/poeticas-de-vida-escritas-de-sida/
+place:
+  countries:
+    - BR
+languages:
+  - pt
+types:
+  - documentos
+  - fotografia
+  - objetos
+  - publicacoes
+themes:
+  - memoria-lgbt
+  - aids
+formats:
+  - imagem
+  - texto
+  - pdf
+maintainers:
+  kind: comunitario
+  note: Projeto comunitário mantido por pessoas educadoras e pesquisadoras voluntárias, segundo o site.
+  source: https://acervobajuba.com.br/
+access:
+  level: abre-direto
+sample:
+  title: "Poéticas de vida: escritas de si(da)"
+  url: https://acervobajuba.com.br/poeticas-de-vida-escritas-de-sida/
+  seen: A página do livro abriu com texto e imagens, e o link da edição digital entrega o PDF sem cadastro.
+sources:
+  - text: Página inicial do Acervo Bajubá
+    url: https://acervobajuba.com.br/
+  - text: Guia dos Arquivos que não Existem (FAU-USP, 2026), capítulo “Queer”, p. 57
+    url: https://doi.org/10.11606/9788580891874
+cover:
+  file: acervo-bajuba.jpg
+  page: https://acervobajuba.com.br/memorial/
+  width: 910
+  height: 614
+screen:
+  file: acervo-bajuba-detail.jpg
+  page: https://acervobajuba.com.br/category/projetos/
+  width: 1280
+  height: 1506
+checked_at: "2026-11-22"
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

@@ -1,0 +1,56 @@
+id: potencia-tortillera
+name: Potencia Tortillera
+status: publicado
+order: 4
+axes:
+  - lgbt
+kind: arquivo
+summary: Panfletos, recortes e fotos do ativismo lésbico argentino, num blog colaborativo.
+description: Potencia Tortillera é um arquivo colaborativo de ativistas lésbicas argentinas, publicado como blog. Reúne recortes de imprensa, panfletos, fotografias e registros de encontros e ações de rua, organizados por data e por assunto. O arquivo aceita contribuições.
+site: https://potenciatortillera.blogspot.com/
+collection: https://potenciatortillera.blogspot.com/
+sections:
+  - label: Arquivo de agosto de 1996
+    url: https://potenciatortillera.blogspot.com/1996/08/
+place:
+  countries:
+    - AR
+languages:
+  - es
+types:
+  - jornais
+  - fotografia
+  - documentos
+themes:
+  - memoria-lesbica
+  - feminismos
+  - memoria-lgbt
+formats:
+  - imagem
+  - texto
+maintainers:
+  kind: coletivo
+  note: O arquivo se apresenta como uma construção colaborativa de ativistas lésbicas e convida a enviar materiais.
+  source: https://potenciatortillera.blogspot.com/
+access:
+  level: abre-direto
+sample:
+  title: Amenaza Lésbica (1996)
+  url: https://potenciatortillera.blogspot.com/1996/08/amenaza-lesbica.html
+  seen: A página abriu com a imagem digitalizada do recorte e a referência ao periódico de origem.
+sources:
+  - text: Página inicial do arquivo
+    url: https://potenciatortillera.blogspot.com/
+cover:
+  file: potencia-tortillera.jpg
+  page: https://potenciatortillera.blogspot.com/1996/08/
+  width: 994
+  height: 654
+screen:
+  file: potencia-tortillera-detail.jpg
+  page: https://potenciatortillera.blogspot.com/1996/08/
+  width: 1280
+  height: 875
+checked_at: "2026-11-22"
+created_at: "2026-11-22"
+updated_at: "2026-11-29"

@@ -1,0 +1,75 @@
+id: irohin
+name: Centro de Documentação Ìrohìn
+short_name: Ìrohìn
+alternative_names:
+  - Ìrohìn – Centro de Documentação
+  - Comunicação e Memória Afro-brasileira
+  - Irohin
+status: publicado
+order: 10
+axes:
+  - negra
+kind: centro-de-documentacao
+summary: O jornal Ìrohìn, impressos do movimento negro e fotos da Marcha Zumbi de 1995.
+description: O Ìrohìn nasceu em Brasília da mobilização em torno da Marcha Zumbi dos Palmares, em 1995, e hoje tem sede em Salvador. O acervo tem as edições do jornal Ìrohìn, publicado de 1996 a 2008, bótons, panfletos e cartazes do movimento negro e as fotografias de Carlos Moura. Cada item tem código de referência, mas as fichas trazem pouco sobre autoria e data.
+own_words:
+  text: Acesso aos documentos digitalizados, descritos, acessíveis e preservados para a comunidade.
+  lang: pt
+  url: https://irohin.org.br/acervo/
+site: https://irohin.org.br/
+collection: https://irohin.org.br/acervo/colecoes/
+sections:
+  - label: Acervo gráfico
+    url: https://irohin.org.br/acervo/acervo-grafico/
+  - label: Acervo textual
+    url: https://irohin.org.br/acervo/acervo-textual/
+  - label: Fotografias de Carlos Moura
+    url: https://irohin.org.br/acervo/acervo-carlos-moura/
+place:
+  countries:
+    - BR
+languages:
+  - pt
+types:
+  - jornais
+  - documentos
+  - fotografia
+themes:
+  - movimento-negro
+  - feminismos
+formats:
+  - imagem
+  - pdf
+period:
+  start: 1995
+  end: 2015
+  note: As coleções descritas vão de 1995 a 2015.
+maintainers:
+  kind: ong
+  name: Centro de Documentação, Comunicação e Memória Afro-Brasileira Ìrohìn
+  note: Organização sem fins lucrativos que surgiu da mobilização da Marcha Zumbi dos Palmares, segundo o site.
+  source: https://irohin.org.br/
+access:
+  level: abre-direto
+sample:
+  title: Bóton Carolina de Jesus (IR20190281)
+  url: https://irohin.org.br/acervo/acervo-grafico/ir20190281-pdf/
+  seen: A ficha do acervo iconográfico mostrou a imagem digitalizada do bóton, o código e a descrição.
+sources:
+  - text: Página inicial, sobre a origem do centro
+    url: https://irohin.org.br/
+  - text: Lista de coleções
+    url: https://irohin.org.br/acervo/colecoes/
+cover:
+  file: irohin.jpg
+  page: https://irohin.org.br/acervo/colecoes/
+  width: 1000
+  height: 405
+screen:
+  file: irohin-detail.jpg
+  page: https://irohin.org.br/acervo/colecoes/
+  width: 1280
+  height: 875
+checked_at: "2026-11-21"
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

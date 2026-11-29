@@ -1,0 +1,53 @@
+id: armazem-memoria
+name: Armazém Memória
+status: rascunho
+axes:
+  - indigena
+  - territorio
+kind: plataforma
+summary: Documentos sobre ditadura, luta pela terra e povos indígenas, num leitor digital.
+description: O Armazém Memória organiza o acervo em centros de referência temáticos, como Brasil Nunca Mais, Luta pela Terra, Indígena e Paulo Freire. Os documentos digitalizados abrem num leitor externo, e há também filmes e álbuns de fotos.
+site: https://armazemmemoria.com.br/
+collection: https://armazemmemoria.com.br/centros-indigena/
+place:
+  countries:
+    - BR
+languages:
+  - pt
+types:
+  - documentos
+  - jornais
+  - fotografia
+  - audiovisual
+themes:
+  - ditadura
+  - indigena
+  - territorio
+formats:
+  - pdf
+  - imagem
+  - video
+period:
+  start: 1964
+  end: 1985
+  note: Inclui documentos da ditadura, no centro Brasil Nunca Mais.
+maintainers:
+  kind: nao-informado
+  note: O site não diz quem mantém o acervo.
+access:
+  level: acesso-parcial
+sample:
+  title: Hemeroteca no DocReader (lista de bibliotecas)
+  url: https://www.docvirt.com/docreader.net/docmulti.aspx?bib=hemeroarmmem
+  seen: O leitor abriu e listou duas bibliotecas de recortes com o número de páginas, mas nenhuma página digitalizada carregou.
+sources:
+  - text: Centros de referência indígena
+    url: https://armazemmemoria.com.br/centros-indigena/
+  - text: Guia dos Arquivos que não Existem (FAU-USP, 2026), capítulo “Decoloniais”, p. 45
+    url: https://doi.org/10.11606/9788580891874
+checked_at: "2026-11-21"
+pending:
+  - Abrir um documento no leitor e registrar a amostra.
+  - Descobrir quem mantém o acervo.
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

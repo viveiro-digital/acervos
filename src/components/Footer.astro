@@ -1,7 +1,7 @@
 ---
 import { sitePath } from '../lib/site-path';
 import { siteConfig } from '../site.config';
-import { getAll, lastUpdate, formatDate } from '../lib/acervos';
+import { getAll, lastUpdate, formatDate } from '../lib/archives';
 const updated = lastUpdate(await getAll());
 ---
 <footer class="site-footer">
@@ -13,7 +13,7 @@ const updated = lastUpdate(await getAll());
     <ul class="foot-links">
       <li><a href={sitePath('/sobre/')}>Sobre</a></li>
       <li><a href={sitePath('/metodologia/')}>Metodologia</a></li>
-      <li><a href={sitePath('/contribuir/')}>Contato</a></li>
+      <li><a href={sitePath("/contribuir/")}>Contribuir</a></li>
       {siteConfig.repoUrl && <li><a href={siteConfig.repoUrl} rel="noopener noreferrer external">Código e dados</a></li>}
     </ul>
     <p class="meta muted foot-rights">

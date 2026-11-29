@@ -1,66 +1,69 @@
-# Contribuindo com a Coleção de Acervos Digitais
+# Como contribuir
 
-## Preparar o Mac
+## Sugerir um acervo ou corrigir uma ficha
 
-```sh
-nvm install && nvm use            # lê .nvmrc (Node 26.13.0)
-npm install -g pnpm@10.27.0       # mesma versão do packageManager
-pnpm install
-pnpm exec playwright install chromium
+Use o [formulário](https://viveiro-digital.github.io/acervos-digitais-colecao/contribuir/).
+Para sugerir um acervo, mande o endereço da coleção, diga quem cuida dela e inclua
+o link de um item que dê para abrir online. Para corrigir, mande o link da ficha e
+uma fonte que ajude a conferir.
+
+## Editar uma ficha
+
+Cada acervo é um arquivo em `src/content/archives/<id>.yaml`, e tudo o que a página
+mostra sai dele. O formato está em [`src/content.config.ts`](src/content.config.ts);
+os termos aceitos em `axes`, `kind`, `types`, `themes`, `formats` e nos demais
+campos de lista estão em [`src/data/vocabulary.ts`](src/data/vocabulary.ts).
+
+Uma ficha mínima:
+
+```yaml
+id: exemplo-de-acervo          # igual ao nome do arquivo
+name: Exemplo de Acervo
+status: rascunho               # publicado | rascunho
+axes: [territorio]             # eixos de memória; só nos dados, não aparecem no site
+kind: arquivo
+summary: Uma frase sobre o que há na coleção, com até 110 caracteres.
+description: >-
+  Um parágrafo: quem fez, o que guarda e o que dá para ver online.
+  Atribua à fonte o que não conferimos ("segundo o site").
+site: https://exemplo.org/
+collection: https://exemplo.org/acervo/
+place:
+  countries: [BR]
+languages: [pt]
+types: [fotografia]
+formats: [imagem]
+maintainers:
+  kind: comunitario
+  note: Quem cuida da coleção e qual a relação com a comunidade.
+  source: https://exemplo.org/sobre/
+access:
+  level: abre-direto
+sample:
+  title: Nome do item que abrimos
+  url: https://exemplo.org/acervo/item-1/
+  seen: O que apareceu quando abrimos o item.
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
 ```
 
-O `scripts/setup-mac.sh` faz a auditoria do ambiente e grava o resultado em
-`docs/ambiente-macos.txt`.
+Campos opcionais: `short_name`, `order` (posição na página inicial), `own_words`
+(como a iniciativa se apresenta, citado da fonte), `sections`, `themes`, `period`,
+`size`, `rights`, `care` (cuidados com material sensível), `disclosure` (vínculo
+nosso com a iniciativa), `sources`, `cover` e `screen` (capturas em
+`public/screenshots/`) e `pending` (o que falta conferir; não aparece no site).
 
-## Comandos de qualidade
+Antes de publicar uma ficha, alguém precisa abrir um item da coleção e escrever em
+`sample.seen` o que viu. Sem isso, ela fica como `rascunho`.
+
+## Conferir
 
 ```sh
-pnpm check        # dados, checksums e tipos
-pnpm build
-pnpm test:e2e     # Playwright + axe (sobe o preview sozinho)
-pnpm validate     # os três acima, em sequência
-pnpm audit:lighthouse   # com `pnpm preview` rodando em outra aba
+pnpm check:data   # ids, URLs, datas, capturas
+pnpm build        # valida cada ficha contra o formato
+pnpm review       # lista o que falta conferir nas fichas
+pnpm test:e2e     # testes no navegador
 ```
 
-## Propor ou revisar um registro
-
-1. Confira os critérios em [Metodologia](METODOLOGIA.md) e os campos em [Catalogação](docs/CATALOGACAO.md).
-2. Abra uma amostra específica e descreva só o que viu, com data e fonte.
-3. Para imagens de itens registradas no campo `media`, confira a licença na fonte, guarde em `src/assets/acervos/`,
-   acrescente a linha em `SHA256SUMS` (`shasum -a 256 arquivo`) e preencha
-   todos os campos de `media`.
-4. Revisão: `pnpm review resolve <id> --motivo "..."`.
-
-## Correções, direitos e remoção
-
-Pedidos de correção ou remoção chegam pelo [formulário de contato](https://viveiro-digital.github.io/acervos-digitais-colecao/contribuir/) ou por e-mail. A remoção
-pedida pela iniciativa tem prioridade: `record_status: arquivado` e motivo
-no `change_log`. O nome de quem pediu não vai para o registro público.
-
-## Commits e PRs
-
-Mensagens curtas no imperativo, com prefixos como `feat(dados):`, `fix(site):`
-ou `docs:`. Um PR por assunto. Os dados e o código podem andar juntos quando a
-mudança de schema exigir.
-
-## Propor um ADR
-
-Copie `docs/adr/0000-template.md` quando a decisão tiver consequência
-duradoura (stack, dados, imagens, hospedagem, privacidade). Não é preciso
-ADR para CSS, correções pequenas ou curadoria.
-
-## Definition of Done
-
-- [ ] `pnpm check` e `pnpm build` sem erros.
-- [ ] Cada afirmação nova tem fonte, data e tipo de evidência.
-- [ ] Imagens novas têm licença declarada pela fonte, crédito, alt (e origem do
-      alt), `retrieved_at`, nome na convenção e entrada no `MANIFESTO.csv`
-      (`pnpm register`).
-- [ ] Páginas novas têm `h1` único, título, descrição, canonical e funcionam
-      com teclado e sem JavaScript.
-- [ ] `pnpm test:e2e` passa (incluindo axe).
-- [ ] Se uma decisão arquitetural mudou, há ADR novo ou atualizado.
-- [ ] README, METODOLOGIA ou PENDENTES atualizados quando o comportamento ou
-      a curadoria mudaram.
-- [ ] Decisões que envolvem comunidades, autoria, licenças ou remoção tiveram
-      revisão humana registrada.
+Abra um PR com a mudança. Diga na descrição o que foi conferido e em qual fonte.

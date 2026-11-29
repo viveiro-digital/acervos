@@ -1,0 +1,58 @@
+id: mexico-disena
+name: México Diseña
+status: publicado
+axes:
+  - grafica
+kind: plataforma
+summary: Fichas sobre livros e revistas mexicanos e as pessoas que os desenharam.
+description: O México Diseña é um arquivo digital do design editorial mexicano, parte da iniciativa Leer México. As fichas ligam publicações, designers, editoras e coleções. A da revista Artes de México (1953–1963) mostra o trabalho de Vicente Rojo e lista as fontes consultadas. O arquivo ainda é pequeno, e as imagens são miniaturas de capa.
+own_words:
+  text: Un proyecto de Leer México dedicado a documentar la cultura del diseño vinculada con el libro y la edición en México.
+  lang: es
+  url: https://mexicodisena.com.mx/publicaciones/artes-de-mexico-primera-epoca/
+site: https://mexicodisena.com.mx/
+collection: https://mexicodisena.com.mx/archivo/
+place:
+  countries:
+    - MX
+languages:
+  - es
+types:
+  - revistas
+  - design-editorial
+  - publicacoes
+themes:
+  - design-grafico
+formats:
+  - texto
+  - imagem
+  - metadados
+size: 8 publicações, 4 pessoas e 3 coleções, em nossa contagem.
+maintainers:
+  kind: nao-informado
+  name: Leer México
+  note: O site diz que o projeto faz parte da Leer México, iniciativa que também mantém México Escribe, México Edita, México Ilustra e México Traduce. Não diz quem está por trás dela.
+  source: https://mexicodisena.com.mx/acerca-de/
+access:
+  level: so-metadados
+  note: As fichas são descritivas. As publicações não estão digitalizadas.
+sample:
+  title: Artes de México, primeira época (1953–1963)
+  url: https://mexicodisena.com.mx/publicaciones/artes-de-mexico-primera-epoca/
+  seen: A ficha mostrou tipo, datas, editora, a pessoa envolvida (Vicente Rojo), um texto de contexto e três fontes citadas, com uma miniatura da capa.
+cover:
+  file: mexico-disena.jpg
+  page: https://mexicodisena.com.mx/archivo/
+  width: 950
+  height: 546
+screen:
+  file: mexico-disena-detail.jpg
+  page: https://mexicodisena.com.mx/publicaciones/
+  width: 1280
+  height: 875
+checked_at: "2026-11-21"
+created_at: "2026-11-21"
+updated_at: "2026-11-29"
+sources:
+  - text: Página “Acerca de”
+    url: https://mexicodisena.com.mx/acerca-de/

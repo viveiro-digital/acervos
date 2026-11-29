@@ -1,0 +1,72 @@
+id: acervo-da-laje
+name: Acervo da Laje
+alternative_names:
+  - Associação Cultural Acervo da Laje
+  - Acervo da Laje Digital
+status: publicado
+axes:
+  - territorio
+kind: acervo
+summary: Obras de artistas do Subúrbio Ferroviário de Salvador, guardadas em duas casas do bairro.
+description: José Eduardo Ferreira Santos e Vilma Soares Ferreira Santos fundaram o Acervo da Laje em 2010, no São João do Cabrito, em Salvador. O acervo guarda obras de artistas do Subúrbio Ferroviário, muitas recuperadas do descarte. No site estão as duas casas do acervo, uma galeria virtual criada em 2020 e uma hemeroteca com recortes sobre a região.
+own_words:
+  text: Memória artística, cultural e de pesquisa sobre o Subúrbio Ferroviário de Salvador
+  lang: pt
+  url: https://www.acervodalaje.com.br/o-acervo
+site: https://www.acervodalaje.com.br/
+collection: https://www.acervodalaje.com.br/
+place:
+  countries:
+    - BR
+  region: Bahia
+  city: Salvador
+languages:
+  - pt
+types:
+  - obras-de-arte
+  - objetos
+  - fotografia
+  - jornais
+themes:
+  - periferias
+  - arte-contemporanea
+  - cultura-popular
+  - territorio
+formats:
+  - imagem
+  - texto
+size: 300 obras na primeira etapa da galeria virtual, em 2020, e mais 311 em 2021, segundo o site.
+maintainers:
+  kind: ong
+  name: Associação Cultural Acervo da Laje
+  note: Associação criada pelos fundadores, que vivem no bairro. O Guia dos Arquivos que não Existem descreve oficinas, visitas e o Acervinho, um programa com as crianças do entorno.
+  source: https://doi.org/10.11606/9788580891874
+access:
+  level: acesso-parcial
+  note: Há fotos das obras e das casas, mas as obras não têm ficha individual.
+sample:
+  title: Página “O Acervo”
+  url: https://www.acervodalaje.com.br/o-acervo
+  seen: A página mostrou fotografias das duas casas e das obras, com créditos e a lista de artistas do Subúrbio presentes no acervo.
+sources:
+  - text: Página inicial, sobre a galeria virtual de 2020
+    url: https://www.acervodalaje.com.br/
+  - text: Página “O Acervo”
+    url: https://www.acervodalaje.com.br/o-acervo
+  - text: Guia dos Arquivos que não Existem (FAU-USP, 2026), capítulo “Decoloniais”, p. 46
+    url: https://doi.org/10.11606/9788580891874
+cover:
+  file: acervo-da-laje.jpg
+  page: https://www.acervodalaje.com.br/o-acervo
+  width: 1080
+  height: 650
+screen:
+  file: acervo-da-laje-detail.jpg
+  page: https://www.acervodalaje.com.br/hemeroteca-acervo-da-laje
+  width: 1280
+  height: 875
+checked_at: "2026-11-21"
+pending:
+  - Achar na galeria virtual uma obra com ficha própria para usar como amostra.
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

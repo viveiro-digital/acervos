@@ -1,0 +1,68 @@
+id: tipomap-latam
+name: TipoMap Latam
+short_name: TipoMap
+alternative_names:
+  - tipomap.lat
+status: publicado
+axes:
+  - grafica
+kind: diretorio
+summary: Base de dados de fontes, designers e fundidoras tipográficas da América Latina.
+description: O TipoMap cobre a produção tipográfica latino-americana de 1990 a 2025. Cada fonte tem ficha com créditos, fundidora, ano, número de estilos e licença, e dá para procurar fontes que suportam línguas indígenas. A pesquisa começou em 2024 e segue em andamento.
+own_words:
+  text: Mapeo de la producción tipográfica en Latinoamérica
+  lang: es
+  url: https://tipomap.lat/
+site: https://tipomap.lat/
+collection: https://tipomap.lat/br/db_list
+place:
+  countries:
+    - LATAM
+    - BR
+    - MX
+languages:
+  - es
+  - pt
+  - en
+types:
+  - tipografia
+themes:
+  - design-grafico
+  - linguas
+formats:
+  - metadados
+  - texto
+period:
+  start: 1990
+  end: 2025
+maintainers:
+  kind: universidade
+  name: Red Latinoamericana de Investigación Tipográfica
+  note: Rede de universidades do México, da Colômbia, do Chile e do Brasil, com a Asociación Mexicana de Tipografía. O site fica hospedado na Universidad Autónoma de San Luis Potosí.
+  source: https://tipomap.lat/mx/proyecto
+access:
+  level: so-metadados
+sample:
+  title: Acarau Display
+  url: https://tipomap.lat/br/font/acarau-display
+  seen: A ficha mostrou créditos, fundidora, ano (2022), classificação, número de estilos e licença, mas nenhuma imagem da fonte.
+sources:
+  - text: Página do projeto, com equipe e período
+    url: https://tipomap.lat/mx/proyecto
+  - text: Página inicial do TipoMap
+    url: https://tipomap.lat/
+cover:
+  file: tipomap-latam.jpg
+  page: https://tipomap.lat/br/db_list
+  width: 975
+  height: 575
+screen:
+  file: tipomap-latam-detail.jpg
+  page: https://tipomap.lat/br/db_list
+  width: 1280
+  height: 875
+checked_at: "2026-11-21"
+pending:
+  - Ver se a Galería mostra espécimes das fontes.
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

@@ -14,7 +14,7 @@ try {
 
 const previews = ['diseno-nacional.jpg', 'irohin.jpg', 'museu-kuahi.jpg'];
 const layers = await Promise.all(previews.map(async (file, index) => ({
-  input: await sharp(fileURLToPath(new URL(`../public/colecoes/${file}`, import.meta.url)))
+  input: await sharp(fileURLToPath(new URL(`../public/screenshots/${file}`, import.meta.url)))
     .resize(340, 256, { fit: 'contain', background: '#f5f5f5' })
     .png()
     .toBuffer(),

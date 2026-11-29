@@ -1,0 +1,29 @@
+# Pendências
+
+Atualizado em 29/11/2026. Para ver a lista tirada direto das fichas, rode
+`pnpm review`.
+
+## Rascunhos (fora do site)
+
+| Acervo | O que falta |
+| --- | --- |
+| Armazém Memória | Abrir um documento no leitor e registrar a amostra. Descobrir quem mantém o acervo. |
+| Arquivo Lésbico Brasileiro | Uma pessoa da curadoria se cadastrar e conferir uma amostra, sem reproduzir o material. |
+| MUTHA | Abrir um item de uma coleção e registrar a amostra. |
+| Nova Cartografia Social da Amazônia | Confirmar quem decide sobre a curadoria e a manutenção da coleção digital. |
+
+## Fichas publicadas
+
+- **Biblioteca de Zines**: outra pessoa precisa revisar a ficha, porque quem mantém o catálogo colabora com a biblioteca.
+- **Museu Kuahí**: confirmar quem mantém o museu e se há protocolo comunitário para os objetos rituais publicados.
+- **Xingu Entangled**: confirmar com a equipe como a comunidade de Ipatse participou e conferir se os vídeos carregam.
+- **Gráfica Latina**: descobrir quem mantém o arquivo.
+- **Acervo da Laje**: achar na galeria virtual uma obra com ficha própria para usar como amostra.
+- **Museu Magüta**: escolher uma amostra com descrição completa.
+- **TipoMap**: ver se a Galería mostra espécimes das fontes.
+
+## Site
+
+- Enviar uma resposta de teste pelo formulário e confirmar que ela chega à caixa de respostas.
+- Testar a navegação por teclado e com VoiceOver no Safari. Os testes automáticos rodam só no Chromium.
+- Confirmar no relatório do GA4 que o evento `archive_open` aparece.

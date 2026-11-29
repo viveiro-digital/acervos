@@ -3,37 +3,37 @@ import { sitePath } from '../../lib/site-path';
 import Base from '../../layouts/Base.astro';
 import ExtLink from '../../components/ExtLink.astro';
 import CollectionCover from '../../components/CollectionCover.astro';
-import collectionScreens from '../../data/collection-screens.json';
-import { collectionViews } from '../../data/collection-views';
 import { siteConfig } from '../../site.config';
-import * as V from '../../data/vocabulario';
+import * as V from '../../data/vocabulary';
 import {
-  getPublished, formatDate, recordPath, type Acervo,
-} from '../../lib/acervos';
+  getPublished, formatDate, periodLabel, placeLabel, recordPath, type Archive,
+} from '../../lib/archives';
 
 export async function getStaticPaths() {
   const records = await getPublished();
-  const pages = records.map((r) => ({ params: { id: r.id }, props: { record: r, redirectTo: null } }));
-  // Slugs antigos: página mínima que redireciona para o endereço atual.
-  const redirects = records.flatMap((r) =>
-    r.previous_ids.map((old) => ({ params: { id: old }, props: { record: r, redirectTo: recordPath(r.id) } })),
-  );
-  return [...pages, ...redirects];
+  return records.map((r) => ({ params: { id: r.id }, props: { record: r } }));
 }
 
 interface Props {
-  record: Acervo;
-  redirectTo: string | null;
+  record: Archive;
 }
-const { record: r, redirectTo } = Astro.props;
-const place = [r.city, r.region, ...r.country.map((c) => V.label(V.countries, c))].filter(Boolean).join(', ');
-const description = r.description.pt;
-const sections = (collectionViews[r.id] ?? []).filter(([, url]) => url !== r.digital_collection_url);
-const screens: Partial<Record<string, { file: string; page: string; width: number; height: number }>> = collectionScreens;
-const screen = screens[r.id];
-const screenPath = screen && sitePath(`/colecoes/${screen.file}`);
-const accessNote = r.access_requirements;
+const { record: r } = Astro.props;
+
+const place = placeLabel(r);
+const period = periodLabel(r);
+// A nota do período só aparece quando acrescenta algo ao intervalo.
+const periodNote = r.period?.note && r.period.note !== period ? r.period.note : undefined;
+const sameUrl = (a: string, b: string) => a.replace(/\/$/, '') === b.replace(/\/$/, '');
+const sections = r.sections.filter((s) => !sameUrl(s.url, r.collection));
+const screenPath = r.screen && sitePath(`/screenshots/${r.screen.file}`);
+const sources = [
+  ...r.sources,
+  ...(r.sources.some((s) => sameUrl(s.url, r.site)) ? [] : [{ text: 'Site da iniciativa', url: r.site }]),
+];
+const repoFile = siteConfig.repoUrl && `${siteConfig.repoUrl}/blob/main/src/content/archives/${r.id}.yaml`;
+
 const canonical = new URL(recordPath(r.id), Astro.site).href;
+const home = new URL(sitePath('/'), Astro.site).href;
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -41,121 +41,276 @@ const jsonLd = [
     '@id': canonical,
     url: canonical,
     name: `${r.name} — ${siteConfig.name}`,
-    description: r.description.pt,
+    description: r.summary,
     inLanguage: 'pt-BR',
     dateModified: r.updated_at,
     datePublished: r.created_at,
-    isPartOf: { '@type': 'WebSite', name: siteConfig.name, url: new URL(sitePath('/'), Astro.site).href },
-    // A página descreve uma coleção digital mantida por terceiros.
+    isPartOf: { '@type': 'WebSite', name: siteConfig.name, url: home },
+    // A página descreve uma coleção mantida por outra iniciativa.
     about: {
       '@type': 'Collection',
-      name: r.preferred_name ?? r.name,
-      alternateName: r.alternative_names.length ? r.alternative_names : undefined,
-      url: r.digital_collection_url,
-      sameAs: r.initiative_url,
+      name: r.name,
+      alternateName: [r.short_name, ...r.alternative_names].filter(Boolean),
+      description: r.description,
+      url: r.collection,
+      sameAs: r.site,
       inLanguage: r.languages,
-      spatialCoverage: r.country.filter((c) => c !== 'LATAM').map((c) => ({ '@type': 'Country', name: V.label(V.countries, c) })),
+      spatialCoverage: r.place.countries
+        .filter((c) => c !== 'LATAM')
+        .map((c) => ({ '@type': 'Country', name: V.label(V.countries, c) })),
+      temporalCoverage: r.period?.start ? `${r.period.start}/${r.period.end ?? '..'}` : undefined,
       keywords: r.themes.map((t) => V.label(V.themes, t)).join(', ') || undefined,
+      maintainer: r.maintainers.name ? { '@type': 'Organization', name: r.maintainers.name } : undefined,
     },
   },
   {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Início', item: new URL(sitePath('/'), Astro.site).href },
+      { '@type': 'ListItem', position: 1, name: 'Início', item: home },
       { '@type': 'ListItem', position: 2, name: r.name, item: canonical },
     ],
   },
 ];
 ---
-{redirectTo ? (
-  <html lang="pt-BR">
-    <head>
-      <meta charset="utf-8" />
-      <title>Endereço alterado — Coleção de Acervos Digitais</title>
-      <meta http-equiv="refresh" content={`0; url=${redirectTo}`} />
-      <link rel="canonical" href={new URL(redirectTo, Astro.site).href} />
-      <meta name="robots" content="noindex" />
-    </head>
-    <body>
-      <p>Este registro mudou de endereço: <a href={redirectTo}>{r.name}</a>.</p>
-    </body>
-  </html>
-) : (
-<Base title={r.name} description={description} ogType="article" jsonLd={jsonLd}>
+<Base title={r.name} description={r.summary} ogType="article" jsonLd={jsonLd}>
   <article class="wrap record" data-record={r.id}>
     <a class="record-back" href={sitePath('/')}>Todos os acervos</a>
+
     <header class="record-head">
       <div class="record-heading">
         <p class="meta muted">{place}</p>
         <h1 data-record-title>{r.name}</h1>
       </div>
       <div class="record-hero">
-        <CollectionCover id={r.id} name={r.name} eager priority />
+        {r.screen && screenPath ? (
+          <figure class="record-collection-view" aria-label="Vista da coleção">
+            <a class="record-collection-screen" href={screenPath} aria-label={`Ampliar captura de ${r.name}`}>
+              <img
+                src={screenPath}
+                alt={`Captura de tela do acervo ${r.name}`}
+                width={r.screen.width}
+                height={r.screen.height}
+                loading="eager"
+                decoding="async"
+              />
+            </a>
+            <figcaption class="meta muted">
+              <ExtLink href={r.screen.page} newTab>Ver esta página no acervo</ExtLink>
+            </figcaption>
+          </figure>
+        ) : (
+          <CollectionCover cover={r.cover} name={r.short_name ?? r.name} eager priority />
+        )}
       </div>
       <div class="record-intro">
-        <div>
-          <p class="lede">{r.description.pt}</p>
-          {accessNote && <p class="meta muted">{accessNote}</p>}
-        </div>
-        <ExtLink href={r.digital_collection_url} class="btn btn--primary" newTab archiveId={r.id}>Abrir acervo original ↗</ExtLink>
+        <p class="lede">{r.description}</p>
+        <ExtLink href={r.collection} class="btn btn--primary" newTab archiveId={r.id}>Abrir o acervo</ExtLink>
       </div>
     </header>
 
-    {screen && screenPath && (
-      <figure class="record-collection-view" aria-label="Vista da coleção">
-        <a class="record-collection-screen" href={screenPath} aria-label={`Ampliar captura de ${r.name}`}>
-          <img src={screenPath} alt={`Captura da coleção ${r.name}`} width={screen.width} height={screen.height} loading="lazy" decoding="async" />
-        </a>
+    {r.own_words && (
+      <figure class="record-quote">
+        <blockquote lang={r.own_words.lang}>
+          <p>{r.own_words.text}</p>
+        </blockquote>
         <figcaption class="meta muted">
-          <ExtLink href={screen.page} newTab>Ver esta página no acervo</ExtLink>
+          — <ExtLink href={r.own_words.url}>no site do acervo</ExtLink>
         </figcaption>
       </figure>
     )}
 
-    {(sections.length > 0 || r.sample_content_url !== r.digital_collection_url) && (
-      <section class="record-discovery" aria-labelledby="colecao-partes">
-        <h2 id="colecao-partes">Na coleção</h2>
+    {(r.care || r.disclosure) && (
+      <div class="record-cautions">
+        {r.care && (
+          <p class="record-caution"><strong>Cuidado com o material.</strong> {r.care}</p>
+        )}
+        {r.disclosure && (
+          <p class="record-caution"><strong>Vínculo com este catálogo.</strong> {r.disclosure}</p>
+        )}
+      </div>
+    )}
+
+    <section class="record-facts" aria-labelledby="sobre-acervo">
+      <h2 id="sobre-acervo" class="visually-hidden">Sobre o acervo</h2>
+      <dl>
+        <div>
+          <dt>Quem mantém</dt>
+          <dd>
+            <span class="fact-main">
+              {r.maintainers.name ?? V.label(V.stewardshipTypes, r.maintainers.kind)}
+            </span>
+            {r.maintainers.name && r.maintainers.kind !== 'nao-informado' && (
+              <span class="meta muted"> · {V.label(V.stewardshipTypes, r.maintainers.kind)}</span>
+            )}
+            <span class="fact-note">
+              {r.maintainers.note}
+              {r.maintainers.source && <> <ExtLink href={r.maintainers.source}>Fonte</ExtLink>.</>}
+            </span>
+          </dd>
+        </div>
+        {(period || periodNote) && (
+          <div>
+            <dt>Período</dt>
+            <dd>
+              {period && <span class="fact-main">{period}</span>}
+              {periodNote && <span class="fact-note">{periodNote}</span>}
+            </dd>
+          </div>
+        )}
+        {r.size && (
+          <div>
+            <dt>Tamanho</dt>
+            <dd>{r.size}</dd>
+          </div>
+        )}
+        <div>
+          <dt>Acesso</dt>
+          <dd>
+            <span class="fact-main">{V.label(V.accessLevels, r.access.level)}</span>
+            {r.access.note && <span class="fact-note">{r.access.note}</span>}
+          </dd>
+        </div>
+        {r.rights && (
+          <div>
+            <dt>Direitos de uso</dt>
+            <dd>
+              {r.rights.text}
+              {r.rights.url && <> <ExtLink href={r.rights.url}>Ver na fonte</ExtLink>.</>}
+            </dd>
+          </div>
+        )}
+        <div>
+          <dt>{r.languages.length > 1 ? 'Línguas' : 'Língua'}</dt>
+          <dd>{r.languages.map((l) => V.label(V.languages, l)).join(', ')}</dd>
+        </div>
+      </dl>
+    </section>
+
+    {sections.length > 0 && (
+      <section class="record-discovery" aria-labelledby="na-colecao">
+        <h2 id="na-colecao">Na coleção</h2>
         <ul class="record-links">
-          {sections.map(([label, url]) => (
-            <li><ExtLink href={url}>{label}</ExtLink></li>
+          {sections.map((s) => (
+            <li><ExtLink href={s.url}>{s.label}</ExtLink></li>
           ))}
-          {!sections.some(([, url]) => url === r.sample_content_url) && r.sample_content_url !== r.digital_collection_url && (
-            <li><ExtLink href={r.sample_content_url}>{r.sample.title}</ExtLink></li>
-          )}
         </ul>
       </section>
     )}
 
+    <section class="record-checked" aria-labelledby="o-que-conferimos">
+      <h2 id="o-que-conferimos">O que conferimos</h2>
+      <p class="meta muted">
+        Consulta em <time datetime={r.checked_at}>{formatDate(r.checked_at)}</time>. O acesso pode ter mudado depois disso.
+      </p>
+      <p>
+        <ExtLink href={r.sample.url}>{r.sample.title}</ExtLink>. {r.sample.seen}
+      </p>
+    </section>
+
     <details class="record-notes">
-      <summary>Notas e fontes</summary>
+      <summary>Fontes</summary>
       <div class="record-notes-body">
-        <h2>O que conferimos</h2>
-        <p class="meta muted">Consulta em <time datetime={r.last_verified_at}>{formatDate(r.last_verified_at)}</time>.</p>
-        <p>{r.sample.observed}</p>
-        {r.platform && <p class="meta muted">Plataforma identificada: {r.platform.software}.</p>}
-        {r.community_protocol && <p>{r.community_protocol}</p>}
-        {r.relationship_disclosure && <p>{r.relationship_disclosure}</p>}
-        {['iniciativa-comunitaria', 'governanca-comunitaria', 'participacao'].includes(r.community_evidence.kind) && (
-          <>
-            <h2>Relação com a comunidade</h2>
-            <p>{r.community_evidence.note}</p>
-          </>
-        )}
-        <h2>Fontes consultadas</h2>
-        <ul class="record-links">
-          <li><ExtLink href={r.initiative_url}>Site da iniciativa</ExtLink></li>
-          {r.sample_content_url !== r.initiative_url && (
-            <li><ExtLink href={r.sample_content_url}>{r.sample.title}</ExtLink></li>
-          )}
-          {r.rights_and_reuse.source_url && r.rights_and_reuse.statement !== 'desconhecido' &&
-            r.rights_and_reuse.source_url !== r.sample_content_url && r.rights_and_reuse.source_url !== r.initiative_url && (
-              <li><ExtLink href={r.rights_and_reuse.source_url}>Condições de uso na fonte</ExtLink></li>
-            )}
-          {siteConfig.repoUrl && <li><ExtLink href={`${siteConfig.repoUrl}/blob/main/src/content/acervos/${r.id}.yaml`}>Ficha e referências no repositório</ExtLink></li>}
+        <ul class="record-sources">
+          {sources.map((s) => (
+            <li><ExtLink href={s.url}>{s.text}</ExtLink></li>
+          ))}
         </ul>
+        {repoFile && (
+          <p class="meta muted">
+            Viu algo errado? <a href={sitePath('/contribuir/')}>Mande uma correção</a> ou
+            veja <ExtLink href={repoFile}>esta ficha no repositório</ExtLink>, com o histórico de mudanças.
+          </p>
+        )}
       </div>
     </details>
   </article>
 </Base>
-)}
+
+<style>
+  .record-quote {
+    margin: 0 0 clamp(1.8rem, 4vw, 3rem);
+    max-width: 44rem;
+    border-left: 2px solid var(--ink);
+    padding-left: clamp(0.9rem, 2vw, 1.4rem);
+  }
+  .record-quote blockquote { margin: 0; }
+  .record-quote blockquote p {
+    font-family: var(--f-display);
+    font-size: var(--step-1);
+    line-height: 1.4;
+    margin: 0;
+  }
+  .record-quote figcaption { margin-top: 0.5rem; }
+
+  .record-cautions {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 44rem;
+    margin-bottom: clamp(1.8rem, 4vw, 3rem);
+  }
+  .record-caution {
+    margin: 0;
+    padding: 0.85rem 1rem;
+    background: var(--paper-2);
+    border-left: 2px solid var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .record-facts { margin-bottom: clamp(1.8rem, 4vw, 3.5rem); }
+  .record-facts dl {
+    display: grid;
+    margin: 0;
+    max-width: 52rem;
+  }
+  .record-facts dl > div {
+    display: grid;
+    grid-template-columns: minmax(7rem, 11rem) 1fr;
+    gap: 0.25rem 1.5rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--rule);
+  }
+  .record-facts dl > div:last-child { border-bottom: 1px solid var(--rule); }
+  .record-facts dt {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .record-facts dd { margin: 0; min-width: 0; }
+  .fact-note {
+    display: block;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-top: 0.2rem;
+  }
+
+  .record-discovery { margin-bottom: clamp(1.8rem, 4vw, 3rem); }
+
+  .record-checked { max-width: 44rem; }
+  .record-checked h2 { font-size: var(--step-1); }
+
+  .record-sources {
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+  }
+  .record-sources li {
+    border-top: 1px solid var(--rule);
+    padding: 0.55rem 0;
+  }
+
+  @media (max-width: 34rem) {
+    .record-facts dl > div { grid-template-columns: 1fr; }
+  }
+  .record-hero .record-collection-view { margin: 0; }
+  .record-hero .record-collection-view img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: min(70vh, 40rem);
+    object-fit: cover;
+    object-position: top;
+    border: 1px solid var(--rule);
+  }
+</style>

@@ -1,0 +1,61 @@
+id: museu-da-mare
+name: Museu da Maré
+alternative_names:
+  - Arquivo Dona Orosina Vieira
+status: publicado
+order: 2
+axes:
+  - territorio
+kind: museu
+summary: Fotografias, mapas e documentos sobre a história das comunidades da Maré.
+description: O Arquivo Dona Orosina Vieira, do Museu da Maré, foi inaugurado em 2002 para reunir a história de quem mora na Maré, no Rio de Janeiro. Grande parte do acervo veio de documentos pessoais doados por moradores. O nome homenageia Dona Orosina Vieira, mulher negra que migrou de Ubá, em Minas Gerais. Desde 2023, a pesquisa pode ser feita online.
+site: https://www.museumare.org/
+collection: https://arquivomuseudamare.org/
+sections:
+  - label: Acervo iconográfico
+    url: https://arquivomuseudamare.org/acervo-iconografico/
+place:
+  countries:
+    - BR
+  region: Rio de Janeiro
+  city: Rio de Janeiro
+languages:
+  - pt
+types:
+  - fotografia
+  - documentos
+  - audiovisual
+  - publicacoes
+themes:
+  - periferias
+  - territorio
+formats:
+  - imagem
+  - texto
+maintainers:
+  kind: comunitario
+  name: Museu da Maré e Centro de Estudos e Ações Solidárias da Maré
+  note: O arquivo é do Museu da Maré, que assina o site com o Centro de Estudos e Ações Solidárias da Maré. Formou-se com documentos doados por moradores.
+  source: https://www.museumare.org/arquivo
+access:
+  level: abre-direto
+sample:
+  title: Ilha do Bom Jesus
+  url: https://arquivomuseudamare.org/acervo-iconografico/ilha-do-bom-jesus/
+  seen: A ficha abriu com fotografia, descrição e crédito. A foto é de Augusto Malta e vem de outro acervo, como o museu informa.
+sources:
+  - text: Página do Arquivo Dona Orosina Vieira
+    url: https://www.museumare.org/arquivo
+cover:
+  file: museu-da-mare.jpg
+  page: https://arquivomuseudamare.org/acervo-iconografico/
+  width: 930
+  height: 610
+screen:
+  file: museu-da-mare-detail.jpg
+  page: https://arquivomuseudamare.org/acervo-iconografico/
+  width: 1280
+  height: 875
+checked_at: "2026-11-22"
+created_at: "2026-11-22"
+updated_at: "2026-11-29"
