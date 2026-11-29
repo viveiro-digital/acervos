@@ -1,0 +1,53 @@
+id: acervo-cultne
+name: Acervo Cultne
+status: publicado
+axes: [ negra, movimentos, som ]
+kind: acervo
+summary:
+  text: O Instituto Cultne é uma organização sem fins lucrativos dedicada à Memória e História da População Negra, tendo como base o seu extenso acervo de cultura e produção intelectual negra, criado a partir de 1980.
+  lang: pt
+  url: https://cultne.org.br/
+description: "O acervo junta as gravações de duas produtoras, Enúgbárijo Comunicações e Cor da Pele Produções: mais de duas mil horas de bailes, encontros, entrevistas e atos do movimento negro, sobretudo no Rio de Janeiro. A plataforma organiza os vídeos por tema (conteúdo bruto, documentários, jornalismo, música, religião) e os exibe com player do YouTube. Em 2023 a Câmara Municipal do Rio declarou a Cultne patrimônio cultural da cidade."
+site: https://cultne.org.br/
+collection: https://acervo.cultne.tv/
+place:
+  countries: [ BR ]
+  region: Rio de Janeiro
+  city: Rio de Janeiro
+languages: [ pt ]
+types: [ audiovisual, historia-oral ]
+themes: [ movimento-negro, musica, matriz-africana, cultura-popular ]
+formats: [ video ]
+period:
+  start: 1979
+  note: "Segundo o site do Instituto Cultne."
+size: "Mais de duas mil horas de vídeo, segundo o site."
+maintainers:
+  kind: ong
+  name: Instituto Cultne
+  note: "Fundado por quem estava à frente das duas produtoras: Ras Adauto e Vik Birkbeck, da Enúgbárijo, e Dom Filó e Carlos Medeiros, da Cor da Pele, segundo a página Quem Somos."
+  source: https://cultne.org.br/
+access:
+  level: abre-direto
+  note: Os vídeos tocam sem login (o login estava em manutenção na consulta). Pode haver anúncio antes do vídeo.
+sample:
+  title: Conversa com Abdias Nascimento
+  url: https://acervo.cultne.tv/br/temas/15/conteudo-bruto/video/1060/conversa-com-abdias-nascimento
+  seen: Página com player do YouTube e ficha do vídeo de 1980, com 30 minutos, sobre colonialismo, pan-africanismo e a representação de pessoas negras na mídia.
+sources:
+  - text: Site do Instituto Cultne, com a seção Quem Somos
+    url: https://cultne.org.br/
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: acervo-cultne.jpg
+  page: https://acervo.cultne.tv/
+  width: 980
+  height: 665
+screen:
+  file: acervo-cultne-detail.jpg
+  page: https://acervo.cultne.tv/
+  width: 1280
+  height: 875
+link_status: no-ar

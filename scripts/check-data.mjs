@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Confere o que o schema (src/content.config.ts) não cobre. Não acessa a rede.
-// Uso: pnpm check:data   (o formato completo de cada ficha é validado no build)
+// Uso: pnpm check:data   (o formato completo de cada entrada é validado no build)
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, basename } from 'node:path';
 import { YAML } from './_yaml.mjs';
@@ -13,7 +13,7 @@ const warnings = [];
 const err = (f, m) => errors.push(`${f}: ${m}`);
 const warn = (f, m) => warnings.push(`${f}: ${m}`);
 
-/** Todas as URLs da ficha, com o caminho do campo. */
+/** Todas as URLs da entrada, com o caminho do campo. */
 function urls(obj, path = '') {
   if (typeof obj === 'string') return /^https?:/.test(obj) ? [[path, obj]] : [];
   if (!obj || typeof obj !== 'object') return [];
@@ -65,11 +65,11 @@ for (const f of files) {
   if (r.status === 'publicado') {
     if (r.sample?.url && r.site && r.sample.url.replace(/\/$/, '') === r.site.replace(/\/$/, ''))
       warn(file, 'a amostra é a página inicial do site; prefira um item específico');
-    if (!r.cover) warn(file, 'ficha publicada sem cover: o card mostra só o nome');
+    if (!r.cover) warn(file, 'entrada publicada sem cover: o card mostra só o nome');
   }
 }
 
 for (const w of warnings) console.warn('aviso  ', w);
 for (const e of errors) console.error('ERRO   ', e);
-console.log(`\n${files.length} fichas · ${errors.length} erro(s) · ${warnings.length} aviso(s)`);
+console.log(`\n${files.length} entradas · ${errors.length} erro(s) · ${warnings.length} aviso(s)`);
 process.exit(errors.length ? 1 : 0);

@@ -6,8 +6,11 @@ status: publicado
 axes:
   - indigena
 kind: projeto-de-pesquisa
-summary: Um mapa interativo que liga objetos, plantas e práticas de uma aldeia do Alto Xingu.
-description: "Xingu Entangled foi feito pelo Amazonia Future Lab, projeto de pesquisa de 2021 a 2024 que teve entre os parceiros a comunidade indígena de Ipatse, no Alto Xingu, a FH Potsdam e o Museu Nacional da UFRJ. A interface é um grafo: cada ponto leva a um texto, vídeo ou imagem, e as ligações mostram como a armadilha de pesca, o buriti e as esteiras se conectam. O conteúdo está em inglês."
+summary:
+  text: Xingu Entangled offers a multi-layered experience of Indigenous material practices from the Upper Xingu region, where artifacts, stories, places, plants, animals, rituals, myths and events are uniquely interconnected.
+  lang: en
+  url: https://github.com/uclab-potsdam/xingu-entangled/blob/main/about.md
+description: "Entre os parceiros estão a comunidade indígena de Ipatse, a FH Potsdam, o Museu Nacional da UFRJ e museus de Berlim. Vídeos de cenas do Xingu correm ao lado de um diagrama que acende os elementos de cada cena, como a armadilha de pesca, o buriti e o gimi. Uma visão geral reúne todas as histórias, e a visão de detalhe mostra as ligações de um elemento em todas elas. O conteúdo está em inglês."
 site: https://uclab-potsdam.github.io/xingu-entangled/
 collection: https://uclab-potsdam.github.io/xingu-entangled/
 place:
@@ -33,12 +36,12 @@ period:
 maintainers:
   kind: universidade
   name: Amazonia Future Lab
-  note: Projeto de pesquisa financiado pela Fundação Federal de Cultura da Alemanha. A comunidade indígena de Ipatse aparece entre os parceiros, mas o projeto não explica como foi a participação.
+  note: Projeto de pesquisa de 2021 a 2024 na FH Potsdam, financiado pela Fundação Federal de Cultura da Alemanha e pela Stiftung Humboldt Forum. Os créditos não explicam como foi a participação da comunidade de Ipatse.
   source: https://github.com/uclab-potsdam/xingu-entangled/blob/main/about.md
 access:
   level: acesso-parcial
   note: Precisa de JavaScript, e os vídeos dependem de um servidor externo.
-care: Trata de saberes e objetos indígenas. Não encontramos protocolos de circulação definidos pela comunidade.
+care: Trata de saberes e objetos indígenas. O site não traz protocolos de circulação definidos pela comunidade.
 sample:
   title: Grafo inicial
   url: https://uclab-potsdam.github.io/xingu-entangled/#/graph/28c47119-1798-4f58-95ea-b25d4e7045f2
@@ -58,9 +61,10 @@ screen:
   page: https://uclab-potsdam.github.io/xingu-entangled/
   width: 1280
   height: 440
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 pending:
   - Confirmar com a equipe como a comunidade de Ipatse participou.
   - Reabrir e conferir se os vídeos carregam.
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

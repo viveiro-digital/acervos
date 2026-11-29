@@ -2,12 +2,12 @@
 export const siteConfig = {
   name: 'Coleção de Acervos Digitais',
   subtitle:
-    'Arquivos LGBT+, negros, indígenas, de periferias e de memória gráfica da América Latina, com material para consultar online. Cada ficha diz quem cuida da coleção e o que vimos ao abrir um item.',
+    'Uma iniciativa para colecionar acervos e coleções disponíveis de forma digital, com foco no Brasil e na América Latina.',
   description:
-    'Catálogo curado de acervos latino-americanos de memória LGBT+, negra, indígena, de periferias e gráfica, com quem mantém cada coleção e o que dá para consultar online.',
+    'Uma iniciativa para colecionar acervos e coleções disponíveis de forma digital, com foco no Brasil e na América Latina.',
   shareTitle: 'Coleção de Acervos Digitais',
   shareDescription:
-    'Arquivos LGBT+, negros, indígenas, de periferias e de memória gráfica da América Latina, com quem cuida de cada um.',
+    'Acervos e coleções digitais do Brasil e da América Latina, num lugar só.',
   locale: 'pt-BR',
   analytics: {
     id: 'G-ZWH8XGYVVG',

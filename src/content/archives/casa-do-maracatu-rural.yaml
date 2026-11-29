@@ -1,0 +1,57 @@
+id: casa-do-maracatu-rural
+name: Casa do Maracatu Rural
+status: publicado
+axes: [ som, territorio ]
+kind: plataforma
+summary:
+  text: Um portal dedicado à preservação, documentação e promoção do Maracatu Rural de Nazaré da Mata – PE.
+  lang: pt
+  url: https://casadomaracaturural.com.br/
+description: Entrou no ar em agosto de 2026, com recursos da Política Nacional Aldir Blanc. Cada grupo de maracatu de baque solto tem uma página com trajetória, data de fundação, número de brincantes, galeria de fotos e vídeo; o mais antigo, o Cambinda Brasileira, é de 1918. A lista filtra os grupos por bairro e por público (crianças, mulheres, idosos, LGBTQIAPN+, PCD), e grupos ainda não cadastrados podem pedir inclusão por formulário.
+site: https://casadomaracaturural.com.br/
+collection: https://casadomaracaturural.com.br/grupos/
+sections:
+  - label: Mapa
+    url: https://casadomaracaturural.com.br/mapa/
+    note: Mapa interativo com os 14 grupos cadastrados e o endereço de cada sede em Nazaré da Mata.
+place:
+  countries: [ BR ]
+  region: Pernambuco
+  city: Nazaré da Mata
+languages: [ pt ]
+types: [ fotografia, audiovisual ]
+themes: [ cultura-popular, musica ]
+formats: [ imagem, texto, video, visualizacao ]
+maintainers:
+  kind: independente
+  name: Salatiel Cícero e equipe do projeto
+  note: Jornalista e fotógrafo natural de Nazaré da Mata, Salatiel Cícero idealizou o projeto e assina a coordenação geral e a fotografia; outras pessoas cuidam da produção executiva, do audiovisual, do design e da web. O rodapé cita apoio da Prefeitura de Nazaré da Mata.
+  source: https://casadomaracaturural.com.br/equipe/
+access:
+  level: abre-direto
+sample:
+  title: Maracatu de Baque Solto Estrela da Tarde
+  url: https://casadomaracaturural.com.br/grupo/maracatu-de-baque-solto-estrela-da-tarde/
+  seen: A página traz a trajetória do grupo, fundado em 2001, com cerca de 150 brincantes, uma galeria de sete fotografias e um vídeo do YouTube embutido.
+sources:
+  - text: Página da equipe do projeto
+    url: https://casadomaracaturural.com.br/equipe/
+  - text: Matéria do Diario de Pernambuco sobre o lançamento
+    url: https://www.diariodepernambuco.com.br/viver/2026/08/11720311-site-casa-do-maracatu-e-lancado-para-preservar-e-mapear-mais-de-100-anos-de-historia-do-baque-solto-em-pe.html
+checked_at: "2026-11-29"
+pending:
+  - Nem todos os grupos listados têm foto própria; alguns aparecem com imagem genérica.
+  - O número de grupos e mestres varia entre a matéria de lançamento e os contadores do site.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: casa-do-maracatu-rural.jpg
+  page: https://casadomaracaturural.com.br/grupos/
+  width: 980
+  height: 665
+screen:
+  file: casa-do-maracatu-rural-detail.jpg
+  page: https://casadomaracaturural.com.br/grupos/
+  width: 1280
+  height: 875
+link_status: no-ar

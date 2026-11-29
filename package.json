@@ -15,9 +15,12 @@
     "audit:lighthouse": "node scripts/lighthouse.mjs",
     "validate": "pnpm check && pnpm build && pnpm test:e2e",
     "review": "node scripts/review.mjs",
+    "screenshots": "node scripts/capture-screenshots.mjs",
     "export": "node scripts/export.mjs",
     "og": "node scripts/make-og.mjs",
-    "astro": "astro"
+    "astro": "astro",
+    "links": "node scripts/check-links.mjs",
+    "discover": "node scripts/discover.mjs"
   },
   "dependencies": {
     "astro": "^7.4.13"

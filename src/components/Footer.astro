@@ -11,9 +11,8 @@ const updated = lastUpdate(await getAll());
       Um projeto do <a href={siteConfig.viveiro.url} rel="noopener noreferrer external">{siteConfig.viveiro.name}</a>
     </p>
     <ul class="foot-links">
-      <li><a href={sitePath('/sobre/')}>Sobre</a></li>
-      <li><a href={sitePath('/metodologia/')}>Metodologia</a></li>
-      <li><a href={sitePath("/contribuir/")}>Contribuir</a></li>
+      {siteConfig.repoUrl && <li><a href={`${siteConfig.repoUrl}/blob/main/docs/ABOUT.md`} rel="noopener noreferrer external">Sobre e metodologia</a></li>}
+      <li><a href={sitePath('/contribuir/')}>Contribuir</a></li>
       {siteConfig.repoUrl && <li><a href={siteConfig.repoUrl} rel="noopener noreferrer external">Código e dados</a></li>}
     </ul>
     <p class="meta muted foot-rights">

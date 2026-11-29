@@ -10,21 +10,23 @@ order: 10
 axes:
   - negra
 kind: centro-de-documentacao
-summary: O jornal Ìrohìn, impressos do movimento negro e fotos da Marcha Zumbi de 1995.
-description: O Ìrohìn nasceu em Brasília da mobilização em torno da Marcha Zumbi dos Palmares, em 1995, e hoje tem sede em Salvador. O acervo tem as edições do jornal Ìrohìn, publicado de 1996 a 2008, bótons, panfletos e cartazes do movimento negro e as fotografias de Carlos Moura. Cada item tem código de referência, mas as fichas trazem pouco sobre autoria e data.
-own_words:
-  text: Acesso aos documentos digitalizados, descritos, acessíveis e preservados para a comunidade.
+summary:
+  text: O Ìrohìn – Centro de Documentação, Comunicação e Memória Afro-brasileira é um espaço de preservação, aprendizado e reflexão sobre a trajetória do Movimento Negro no Brasil.
   lang: pt
-  url: https://irohin.org.br/acervo/
+  url: https://irohin.org.br/
+description: "O acervo tem todas as edições do jornal Ìrohìn, que circulou de 1996 a 2008, com interrupções; bótons, panfletos e cartazes do movimento negro; as fotografias de Carlos Moura da Marcha Zumbi de 1995; e uma coleção de selos africanos e brasileiros. As coleções da Marcha Zumbi+10 e da Marcha das Mulheres Negras de 2015 estão em construção. Cada item tem código de referência, mas as fichas trazem pouco sobre autoria e data."
 site: https://irohin.org.br/
 collection: https://irohin.org.br/acervo/colecoes/
 sections:
-  - label: Acervo gráfico
+  - label: Acervo Iconográfico
     url: https://irohin.org.br/acervo/acervo-grafico/
-  - label: Acervo textual
+    note: Cartazes, bótons e panfletos produzidos pelo movimento negro.
+  - label: Acervo Textual
     url: https://irohin.org.br/acervo/acervo-textual/
-  - label: Fotografias de Carlos Moura
+    note: Panfletos, textos e registros de reuniões do movimento negro.
+  - label: Acervo Carlos Moura
     url: https://irohin.org.br/acervo/acervo-carlos-moura/
+    note: Fotos de Carlos Alves Moura na Marcha Zumbi dos Palmares, em Brasília, em 20 de novembro de 1995.
 place:
   countries:
     - BR
@@ -47,7 +49,7 @@ period:
 maintainers:
   kind: ong
   name: Centro de Documentação, Comunicação e Memória Afro-Brasileira Ìrohìn
-  note: Organização sem fins lucrativos que surgiu da mobilização da Marcha Zumbi dos Palmares, segundo o site.
+  note: Organização sem fins lucrativos nascida em Brasília da mobilização em torno da Marcha Zumbi dos Palmares de 1995, hoje com sede em Salvador. Por três anos depois da Marcha, manteve um curso de formação de ativistas do movimento negro.
   source: https://irohin.org.br/
 access:
   level: abre-direto
@@ -70,6 +72,7 @@ screen:
   page: https://irohin.org.br/acervo/colecoes/
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

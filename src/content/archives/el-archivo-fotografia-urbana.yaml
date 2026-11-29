@@ -1,0 +1,47 @@
+id: el-archivo-fotografia-urbana
+name: Archivo Fotografía Urbana
+short_name: El Archivo
+status: publicado
+axes: [ grafica ]
+kind: arquivo
+summary:
+  text: El Archivo Fotografía Urbana es una fundación dedicada a la conservación, la investigación y la difusión de la fotografía histórica y contemporánea venezolana (en soportes análogos y digitales)
+  lang: es
+  url: https://elarchivo.org/quienes-somos/
+description: "O Fondo digital, catálogo online do Archivo, tinha 714 imagens em novembro de 2026, de fotógrafos como Nicola Rocco, Leo Matiz, Soledad López, Luis Felipe Toro, Hellmuth Straka, Tito Caula, Alfredo Cortina e Federico Lessmann. Cada imagem tem página com autor, ano, lugar, suporte original e tema. O site também publica textos, portfólios e livros de autor."
+site: https://elarchivo.org/
+collection: https://elarchivo.org/fondo-digital/
+place:
+  countries: [ VE ]
+  city: Caracas
+languages: [ es ]
+types: [ fotografia ]
+themes: [ cultura-popular ]
+formats: [ imagem, texto ]
+size: "714 imagens no Fondo digital na data da consulta."
+maintainers:
+  kind: ong
+  name: Archivo Fotografía Urbana
+  note: Fundação com junta diretiva e equipe própria, dirigida por Diana López, com áreas de conservação, digitalização e documentação, segundo o site.
+  source: https://elarchivo.org/quienes-somos/
+access:
+  level: acesso-parcial
+  note: As imagens aparecem em resolução de tela. A página de cada foto é também um formulário para pedir licença de uso.
+rights:
+  text: "As obras de Tito Caula, Alfredo Cortina, Soledad López e Hellmuth Straka pertencem ao Archivo, que detém os direitos. Para usar as demais, é preciso contatar a instituição."
+  url: https://elarchivo.org/fondo-digital/
+sample:
+  title: 14 Aniversario de Ziruma (Hellmuth Straka, 1958)
+  url: https://elarchivo.org/producto/14-aniversario-de-ziruma/
+  seen: A página mostra a fotografia com ficha (estado de Zulia, 1958, negativo 6 x 4,5 cm, tema "Fotografía documental / Etnografía / Tradiciones") e o formulário de pedido de licença.
+sources:
+  - text: Página "Quiénes somos"
+    url: https://elarchivo.org/quienes-somos/
+  - text: Fondo digital
+    url: https://elarchivo.org/fondo-digital/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o ano de fundação.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

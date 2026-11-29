@@ -7,17 +7,23 @@ order: 12
 axes:
   - indigena
 kind: museu
-summary: Objetos de quatro povos indígenas do Oiapoque, com o povo de origem em cada ficha.
-description: Inaugurado em 2007 em Oiapoque, no Amapá, o Museu Kuahí trabalha com os povos Palikur-Arukwayene, Galibi Kali’na, Karipuna e Galibi-Marworno. O acervo etnográfico online tem mais de 400 objetos, e cada ficha identifica o povo de origem quando a informação existe. O site também tem acervo arqueológico, acervo audiovisual e um dicionário Kheuól Karipuna.
-own_words:
-  text: dedicado à preservação e valorização da cultura e história dos povos indígenas Palikur-Arukwayene, Galibi Kali’na, Karipuna e Galibi-Marworno
+summary:
+  text: O Museu Kuahi, localizado em Oiapoque, Amapá, é um espaço histórico, dedicado à preservação e valorização da cultura e história dos povos indígenas Palikur-Arukwayene, Galibi Kali’na, Karipuna e Galibi-Marworno.
   lang: pt
   url: https://museukuahi.com.br/
+description: Inaugurado em 2007, depois de um processo de concepção iniciado no fim dos anos 1990. O acervo online fica numa plataforma Tainacan e tem mais de 400 objetos etnográficos, cada um com número de registro, técnica e, quando se sabe, o povo de origem. Há ainda peças arqueológicas, vídeos e um dicionário Kheuól Karipuna.
 site: https://museukuahi.com.br/
 collection: https://museukuahi.com.br/acervo-etnografico/
 sections:
   - label: Acervo arqueológico
-    url: https://museukuahi.com.br/acervoarqueologico/
+    url: https://museukuahi.com.br/acervo-arqueologico/
+    note: 19 peças, 17 delas fragmentos de cerâmica (alguns com figuras de animais), além de um fragmento de pedra e um remo de madeira descrito como provavelmente do século XVII.
+  - label: Acervo audiovisual
+    url: https://museukuahi.com.br/arquivo-audiovisual/
+    note: 62 registros, quase todos de uma oficina de artesanato Palikur-Arukwayene em Urucaua, mais um minidocumentário sobre a canoa palikur e relatórios de oficinas de conservação no museu.
+  - label: Dicionário Kheuól Karipuna
+    url: https://museukuahi.com.br/dicionario-karipuna-2/
+    note: 770 verbetes da língua Kheuól falada pelos Karipuna.
 place:
   countries:
     - BR
@@ -37,15 +43,15 @@ formats:
 size: 429 itens no acervo etnográfico, segundo a listagem do site.
 maintainers:
   kind: nao-informado
-  note: O site não diz quem administra o museu. O único contato é um e-mail da Secretaria de Cultura do Amapá. Não achamos informação sobre a participação dos povos na gestão do acervo digital.
+  note: O site não diz quem administra o museu. O único contato é um e-mail da Secretaria de Cultura do Amapá, e não há informação sobre a participação dos povos na gestão do acervo digital.
   source: https://museukuahi.com.br/
 access:
   level: abre-direto
-care: O museu classifica parte dos objetos como rituais ou de culto. Não reproduzimos imagens desses itens, e a amostra é um objeto de uso doméstico. Não encontramos no site protocolos de circulação definidos pelos povos.
+care: O museu classifica parte dos objetos como rituais ou de culto. As imagens desses itens não são reproduzidas aqui, e a amostra é um objeto de uso doméstico. O site não traz protocolos de circulação definidos pelos povos.
 sample:
   title: Rede de dormir (MK-2006/038)
   url: https://museukuahi.com.br/kuahi-teste/rede-de-dormir/
-  seen: A ficha mostrou a fotografia do objeto, o número de registro, a técnica (fios de algodão contratorcidos) e o povo de origem, Galibi Kali’na.
+  seen: A página mostra a fotografia do objeto, o número de registro, a técnica (fios de algodão contratorcidos) e o povo de origem, Galibi Kali’na.
 sources:
   - text: Página inicial do museu
     url: https://museukuahi.com.br/
@@ -61,8 +67,9 @@ screen:
   page: https://museukuahi.com.br/acervo-etnografico/
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 pending:
   - Confirmar quem mantém o museu e se há protocolo comunitário para os objetos rituais publicados.
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

@@ -16,6 +16,9 @@ export const axes = {
   indigena: 'Povos indígenas',
   territorio: 'Periferias e territórios',
   grafica: 'Memória gráfica',
+  feminista: 'Memória feminista',
+  movimentos: 'Movimentos sociais e políticos',
+  som: 'Música e som',
 } as const;
 
 export const initiativeTypes = {
@@ -27,6 +30,7 @@ export const initiativeTypes = {
   plataforma: 'Plataforma',
   diretorio: 'Base de dados',
   'centro-de-documentacao': 'Centro de documentação',
+  'exposicao-online': 'Exposição online',
 } as const;
 
 /** Quem mantém a coleção. */
@@ -47,15 +51,39 @@ export const countries = {
   AR: 'Argentina',
   CL: 'Chile',
   MX: 'México',
+  BO: 'Bolívia',
+  CO: 'Colômbia',
+  CR: 'Costa Rica',
+  CU: 'Cuba',
+  DO: 'República Dominicana',
+  EC: 'Equador',
+  GT: 'Guatemala',
+  HN: 'Honduras',
+  HT: 'Haiti',
+  NI: 'Nicarágua',
+  PA: 'Panamá',
+  PE: 'Peru',
   PR: 'Porto Rico',
+  PY: 'Paraguai',
+  SV: 'El Salvador',
+  UY: 'Uruguai',
+  VE: 'Venezuela',
   LATAM: 'América Latina',
 } as const;
 
-/** ISO 639-1. */
+/** ISO 639-1, ou 639-2/3 quando a língua não tem código de duas letras. */
 export const languages = {
   pt: 'Português',
   es: 'Espanhol',
   en: 'Inglês',
+  fr: 'Francês',
+  ht: 'Crioulo haitiano',
+  qu: 'Quéchua',
+  ay: 'Aimará',
+  gn: 'Guarani',
+  nah: 'Náuatle',
+  arn: 'Mapudungun',
+  yrl: 'Nheengatu',
 } as const;
 
 export const collectionTypes = {
@@ -75,6 +103,11 @@ export const collectionTypes = {
   documentos: 'Documentos',
   mapas: 'Mapas',
   dicionarios: 'Dicionários',
+  'historia-oral': 'História oral',
+  discos: 'Discos e gravações',
+  filmes: 'Filmes',
+  texteis: 'Têxteis e bordados',
+  postais: 'Cartões-postais',
 } as const;
 
 export const themes = {
@@ -95,6 +128,20 @@ export const themes = {
   linguas: 'Línguas',
   territorio: 'Território',
   'arte-contemporanea': 'Arte contemporânea',
+  musica: 'Música',
+  'hip-hop': 'Hip-hop',
+  punk: 'Punk',
+  'matriz-africana': 'Religiões de matriz africana',
+  migracao: 'Migração',
+  trabalho: 'Trabalho e movimento operário',
+  'meio-ambiente': 'Meio ambiente',
+  deficiencia: 'Pessoas com deficiência',
+  'imprensa-alternativa': 'Imprensa alternativa',
+  cinema: 'Cinema',
+  radio: 'Rádio',
+  'luta-pela-terra': 'Luta pela terra',
+  quadrinhos: 'Quadrinhos',
+  cotidiano: 'Vida cotidiana',
 } as const;
 
 export const formats = {

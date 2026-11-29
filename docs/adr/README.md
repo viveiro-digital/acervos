@@ -11,4 +11,4 @@ Decisões técnicas que ainda valem, em ordem. Para propor uma nova, copie
 | [0009](0009-node-and-pnpm-environment.md) | Node via nvm e pnpm 10 | accepted |
 
 As decisões 0002 a 0005, 0008, 0010 e 0011 foram retiradas em novembro de
-2026, quando o formato das fichas foi simplificado. Estão no histórico do Git.
+2026, quando o formato das entradas foi simplificado. Estão no histórico do Git.

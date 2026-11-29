@@ -7,14 +7,17 @@ status: publicado
 axes:
   - territorio
 kind: acervo
-summary: Obras de artistas do Subúrbio Ferroviário de Salvador, guardadas em duas casas do bairro.
-description: José Eduardo Ferreira Santos e Vilma Soares Ferreira Santos fundaram o Acervo da Laje em 2010, no São João do Cabrito, em Salvador. O acervo guarda obras de artistas do Subúrbio Ferroviário, muitas recuperadas do descarte. No site estão as duas casas do acervo, uma galeria virtual criada em 2020 e uma hemeroteca com recortes sobre a região.
-own_words:
-  text: Memória artística, cultural e de pesquisa sobre o Subúrbio Ferroviário de Salvador
+summary:
+  text: O Acervo da Laje é um espaço de memória artística, cultural e de pesquisa sobre o Subúrbio Ferroviário de Salvador
   lang: pt
-  url: https://www.acervodalaje.com.br/o-acervo
+  url: https://www.acervodalaje.com.br/
+description: José Eduardo Ferreira Santos e Vilma Soares Ferreira Santos fundaram o Acervo da Laje em 2010, no bairro de São João do Cabrito. As duas casas do acervo guardam bibliotecas, discos, azulejos, fotografias e obras de artistas do Subúrbio, muitas recuperadas do descarte. No site há fotos das casas e uma galeria virtual, de 2020, com parte das obras.
 site: https://www.acervodalaje.com.br/
 collection: https://www.acervodalaje.com.br/
+sections:
+  - label: Hemeroteca Coleta de Omolu
+    url: https://www.acervodalaje.com.br/hemeroteca-coleta-de-omolu
+    note: Recortes de jornal, a maioria sobre o Subúrbio Ferroviário, reunidos a partir de 2021 com a Faculdade de Arquitetura da UFBA.
 place:
   countries:
     - BR
@@ -65,8 +68,9 @@ screen:
   page: https://www.acervodalaje.com.br/hemeroteca-acervo-da-laje
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 pending:
   - Achar na galeria virtual uma obra com ficha própria para usar como amostra.
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

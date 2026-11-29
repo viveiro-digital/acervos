@@ -1,0 +1,70 @@
+id: archivo-sociedades-en-movimiento
+name: Archivo Sociedades en Movimiento
+short_name: ASM
+status: publicado
+axes: [ movimentos, feminista, lgbt, negra ]
+kind: arquivo
+summary:
+  text: El Archivo Sociedades en Movimiento contiene fondos documentales, imágenes fijas y en movimiento, y un archivo oral de los movimientos sociales desde los años ochenta hasta el presente.
+  lang: es
+  url: https://asm.udelar.edu.uy/
+description: "Começou em junho de 2019, num convênio entre o Departamento de Ciencia Política da Facultad de Ciencias Sociales da Udelar e o Ministerio de Desarrollo Social. Os fundos são de pessoas e organizações dos movimentos feminista, pela diversidade sexual, afrodescendente, comunitário e estudantil, e mantêm a ordem em que foram doados. O Fondo Fernando Frontán, por exemplo, reúne panfletos, boletins, recortes e fotos do ativismo LGBT entre 1984 e 2009. O site é feito em Omeka e traz inventários também do que não foi digitalizado."
+site: https://asm.udelar.edu.uy/
+collection: https://asm.udelar.edu.uy/collections/show/2
+sections:
+  - label: Movimiento Feminista
+    url: https://asm.udelar.edu.uy/collections/show/15
+    note: 3.601 itens em 11 fundos, como os de Elvira Lutz, Margarita Percovich e do PLEMUU, dos anos 1980 em diante.
+  - label: Movimiento por la Diversidad Sexual
+    url: https://asm.udelar.edu.uy/collections/show/19
+    note: 367 itens nos fundos Fernando Frontán, Aldo Garay e Gloria Álvez, com fotos e vídeos de marchas do orgulho.
+  - label: Movimiento Afrodescendientes
+    url: https://asm.udelar.edu.uy/collections/show/21
+    note: 236 itens de Mundo Afro, da Asociación Cultural y Social Uruguay Negro e de Edgardo Ortuño, entre eles as contramarchas do Día de la Raza de 1997 a 2000.
+  - label: Archivo Oral
+    url: https://asm.udelar.edu.uy/collections/show/34
+    note: 120 entrevistas com militantes, como Mabel Lolo, Carmen Beramendi e Margaret Randall.
+place:
+  countries: [ UY ]
+languages: [ es ]
+types: [ documentos, publicacoes, fotografia, audiovisual, historia-oral ]
+themes: [ feminismos, memoria-lgbt, movimento-negro, aids ]
+formats: [ imagem, video, audio, metadados ]
+maintainers:
+  kind: universidade
+  name: Universidad de la República (Udelar)
+  note: "O arquivo fica no Servicio Central de Extensión y Actividades en el Medio da Udelar; o Centro de Estudios Interdisciplinarios Uruguayos (CEIU) também participa, segundo a página do projeto."
+  source: https://asm.udelar.edu.uy/acercade
+access:
+  level: acesso-parcial
+  note: Muitos documentos em papel abrem página por página. Parte dos vídeos tem o arquivo original restrito e precisa ser solicitada pelo site.
+rights:
+  text: Itens do Fondo Fernando Frontán sob licença CC BY-NC-SA; o site remete às suas "Normas de Uso".
+  url: https://asm.udelar.edu.uy/collections/show/20
+sample:
+  title: Entre Mujeres (boletim, novembro de 1992)
+  url: https://asm.udelar.edu.uy/items/show/3009
+  seen: O boletim da Red Entre Mujeres, do fundo PLEMUU, abriu com 32 páginas digitalizadas, cada uma com link para baixar o original.
+sources:
+  - text: Página "Acerca del Proyecto"
+    url: https://asm.udelar.edu.uy/acercade
+  - text: Descrição do Fondo Fernando Frontán
+    url: https://asm.udelar.edu.uy/collections/show/20
+  - text: Descrição do Fondo PLEMUU
+    url: https://asm.udelar.edu.uy/collections/show/52
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o número total de itens.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: archivo-sociedades-en-movimiento.jpg
+  page: https://asm.udelar.edu.uy/collections/show/2
+  width: 980
+  height: 665
+screen:
+  file: archivo-sociedades-en-movimiento-detail.jpg
+  page: https://asm.udelar.edu.uy/collections/show/2
+  width: 1280
+  height: 875
+link_status: no-ar

@@ -1,0 +1,46 @@
+id: archivo-digital-etnografico-atitlan
+name: Archivo Digital Etnográfico Atitlán
+status: publicado
+axes: [ indigena ]
+kind: arquivo
+summary:
+  text: El Archivo Digital Etnográfico Atitlán es un archivo digital comunitario, un proyecto educativo para hacer posible el acceso digital a materiales históricos sobre el área del Lago Atitlán en sus comunidades de origen
+  lang: es
+  url: https://archivoatitlan.org/
+description: Reúne fotografias de 1870 aos anos 1990, material audiovisual, manuscritos e transcrições, mapas e artigos, cujos originais estão em arquivos, bibliotecas e museus de vários países ou em coleções particulares. O projeto mantém quiosques públicos em escolas de Santiago Atitlán, San Pedro la Laguna e San Juan La Laguna. Cada ficha indica o repositório de origem, como a Fototeca Guatemala do CIRMA.
+site: https://archivoatitlan.org/
+collection: https://archivoatitlan.org/SQL_searchform.php
+place:
+  countries: [ GT ]
+  region: Sololá
+  city: Santiago Atitlán
+languages: [ es, en ]
+types: [ fotografia, documentos, mapas, audiovisual ]
+themes: [ indigena, territorio ]
+formats: [ imagem, texto ]
+period:
+  start: 1870
+  end: 1999
+  note: "As fotos vão de 1870 aos anos 1990, segundo a página inicial."
+maintainers:
+  kind: nao-informado
+  note: O site se define como arquivo digital comunitário, mas não nomeia a organização ou as pessoas responsáveis; traz só um e-mail de contato e uma página de doações.
+  source: https://archivoatitlan.org/
+access:
+  level: abre-direto
+  note: O site exibe avisos de erro de programação no topo das páginas, mas as fichas e imagens carregam.
+care: Parte do material foi autorizada para acesso local nas comunidades; há fotos de festas religiosas e de pessoas identificáveis.
+sample:
+  title: Fiesta Patronal de Santiago Apostol (John D. Early, 1969)
+  url: https://archivoatitlan.org/SQL_detail_Photo.php?recid=2058
+  seen: Foto da festa do padroeiro em Santiago Atitlán, com indicação do repositório de origem (Fototeca Guatemala, CIRMA) e miniaturas de outras fotos da mesma série.
+sources:
+  - text: Página inicial, com a apresentação do projeto
+    url: https://archivoatitlan.org/
+checked_at: "2026-11-29"
+pending:
+  - Quem mantém o arquivo e desde quando. Uma página do Center for Regional Law and History da UC Davis fala do projeto, mas não abriu (erro 403).
+  - Número de itens.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

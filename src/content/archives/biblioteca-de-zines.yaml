@@ -7,23 +7,17 @@ order: 8
 axes:
   - grafica
 kind: biblioteca
-summary: Zines brasileiras enviadas por quem as fez, para ler online.
-description: A Biblioteca de Zines cataloga zines independentes brasileiras, de graça e com código aberto. Quem faz zine envia o próprio trabalho por formulário, e o Clube de Zines propõe um tema por mês. Cada zine tem uma página com créditos, categorias e o PDF para ler.
-own_words:
+summary:
   text: Uma biblioteca virtual e código aberto para catalogar e arquivar iniciativas independentes em formato de zine
   lang: pt
   url: https://www.biblioteca-de-zines.com.br/
+description: As zines são brasileiras e chegam pelo formulário "Sugerir Zine", em geral mandadas por quem as fez. Cada uma tem uma página com créditos, ano, categorias e o PDF para ler ali mesmo. A lista se busca por título ou autor e se filtra por ano e por categorias como colagem, quadrinhos e poesia.
 site: https://www.biblioteca-de-zines.com.br/
 collection: https://www.biblioteca-de-zines.com.br/zines
 sections:
   - label: Clube de Zines
     url: https://www.biblioteca-de-zines.com.br/zines-club
-  - label: Visagens no meio do mundo
-    url: https://www.biblioteca-de-zines.com.br/zines/coletivo-ventos-do-norte-visagens-no-meio-do-mundo
-  - label: Qualquer coincidência, é mera semelhança
-    url: https://www.biblioteca-de-zines.com.br/zines/robin-m-f-qualquer-coincidencia-e-mera-semelhanca
-  - label: Eu sou um museu de tudo que eu já amei
-    url: https://www.biblioteca-de-zines.com.br/zines/lana-aura-eu-sou-um-museu-de-tudo-que-eu-ja-amei
+    note: Os temas propostos entre 2025 e 2026, como Cacarecos, Colagem e Arquivo, e as 45 zines enviadas para eles.
 place:
   countries:
     - BR
@@ -39,15 +33,15 @@ formats:
   - imagem
 period:
   end: 2026
-size: 364 páginas de zine no mapa do site, em nossa contagem.
+size: 364 zines no mapa do site.
 maintainers:
   kind: independente
-  note: Projeto gratuito e de código aberto, com o código em repositório público, segundo a página Sobre. O acervo cresce com os envios de quem faz zines.
+  note: Projeto independente e gratuito, com o código num repositório público, segundo a página Sobre. O acervo cresce com os envios de quem faz zines.
   source: https://www.biblioteca-de-zines.com.br/about
 access:
   level: abre-direto
   note: Os PDFs abrem num visualizador do Google Drive dentro da página.
-disclosure: Quem mantém este catálogo também colabora com a Biblioteca de Zines. Esta ficha usa só o que está publicado no site da biblioteca.
+disclosure: Quem mantém este catálogo também colabora com a Biblioteca de Zines. Os dados aqui vêm só do que está publicado no site da biblioteca.
 sample:
   title: Visagens no meio do mundo, do Coletivo Ventos do Norte (2026)
   url: https://www.biblioteca-de-zines.com.br/zines/coletivo-ventos-do-norte-visagens-no-meio-do-mundo
@@ -67,8 +61,9 @@ screen:
   page: https://www.biblioteca-de-zines.com.br/zines
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 pending:
   - Pedir que outra pessoa revise esta ficha, por causa do vínculo declarado.
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

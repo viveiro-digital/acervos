@@ -1,0 +1,65 @@
+id: nphdigital
+name: NPHDigit@l
+status: publicado
+axes: [ movimentos, lgbt ]
+kind: projeto-de-pesquisa
+summary:
+  text: O NPHDigit@l busca democratizar o acesso a esse patrimônio documental, provendo, progressivamente, acesso aberto e gratuito ao acervo.
+  lang: pt
+  url: https://www.ufrgs.br/nphdigital/
+description: "Hemeroteca digital em Tainacan do Núcleo de Pesquisa em História da UFRGS, com 1.149 itens. A maior parte é imprensa operária, socialista e anarquista de vários estados, como A Plebe (São Paulo), Echo Operário (Rio Grande) e O Gráfico Livre, do fim do século XIX aos anos 1950. Inclui também o Jornal do Nuances, publicado desde 1998 pela ONG Nuances, de Porto Alegre. Cada edição tem página com descrição e link para o PDF."
+site: https://www.ufrgs.br/nphdigital/
+collection: https://www.ufrgs.br/nphdigital/hemeroteca-digital/
+sections:
+  - label: A Plebe (SP)
+    url: https://www.ufrgs.br/nphdigital/subcolecao/a-plebe/
+    note: 133 edições do jornal anarquista e anticlerical fundado por Fábio Luz e Edgard Leuenroth, de junho de 1917 a outubro de 1949.
+  - label: Jornal do Nuances (RS)
+    url: https://www.ufrgs.br/nphdigital/subcolecao/nuances-poa/
+    note: 31 edições do jornal do grupo Nuances, com reportagens sobre movimento LGBT, prostituição e HIV/aids, e uma edição de A Nuanceira.
+place:
+  countries: [ BR ]
+  region: Rio Grande do Sul
+  city: Porto Alegre
+languages: [ pt ]
+types: [ jornais ]
+themes: [ trabalho, imprensa-alternativa, memoria-lgbt ]
+formats: [ pdf, imagem, metadados ]
+maintainers:
+  kind: universidade
+  name: Núcleo de Pesquisa em História (NPH), UFRGS
+  note: "Projeto de extensão coordenado por Marisângela Martins. O Jornal do Nuances foi digitalizado a partir dos originais de Célio Golin, em parceria com o grupo e com o CLOSE, da UFRGS."
+  source: https://www.ufrgs.br/nphdigital/creditos/
+access:
+  level: acesso-parcial
+  note: Os PDFs ficam no Google Drive. Os de A Plebe e Echo Operário abrem; os das edições 22, 35 e 48 do Jornal do Nuances davam "página não encontrada" em novembro de 2026.
+sample:
+  title: A Plebe (SP), número extraordinário de 22/11/1919
+  url: https://www.ufrgs.br/nphdigital/hemeroteca/a-plebe-31/
+  seen: A ficha mostra a capa digitalizada e o link do documento abre o PDF da edição no Google Drive.
+sources:
+  - text: Página de créditos do NPHDigit@l
+    url: https://www.ufrgs.br/nphdigital/creditos/
+  - text: Subcoleção A Plebe, com número de edições e datas
+    url: https://www.ufrgs.br/nphdigital/subcolecao/a-plebe/
+  - text: Subcoleção Jornal do Nuances, com a descrição da coleção
+    url: https://www.ufrgs.br/nphdigital/subcolecao/nuances-poa/
+  - text: Anúncio da digitalização do Jornal do Nuances (CLOSE, UFRGS)
+    url: https://www.ufrgs.br/close/2024/02/03/postum/
+checked_at: "2026-11-29"
+pending:
+  - Os links de PDF das edições do Jornal do Nuances testadas (n. 35, 22 e 48) estavam quebrados no Google Drive.
+  - Não conferimos o número total de títulos da hemeroteca.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: nphdigital.jpg
+  page: https://www.ufrgs.br/nphdigital/hemeroteca-digital/
+  width: 980
+  height: 665
+screen:
+  file: nphdigital-detail.jpg
+  page: https://www.ufrgs.br/nphdigital/hemeroteca-digital/
+  width: 1280
+  height: 875
+link_status: no-ar

@@ -1,6 +1,6 @@
 import { prepareSearch, queryTerms, rankSearch } from './search';
 
-const FACETS = ['pais', 'tema', 'tipo', 'formato', 'lingua', 'periodo', 'acesso', 'mantem'];
+const FACETS = ['pais', 'tema', 'tipo', 'formato', 'lingua', 'periodo', 'mantem'];
 const PARAMS = ['q', ...FACETS, 'ordem'];
 
 const form = document.getElementById('filtros') as HTMLFormElement;

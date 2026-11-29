@@ -7,14 +7,23 @@ status: publicado
 axes:
   - grafica
 kind: diretorio
-summary: Base de dados de fontes, designers e fundidoras tipográficas da América Latina.
-description: O TipoMap cobre a produção tipográfica latino-americana de 1990 a 2025. Cada fonte tem ficha com créditos, fundidora, ano, número de estilos e licença, e dá para procurar fontes que suportam línguas indígenas. A pesquisa começou em 2024 e segue em andamento.
-own_words:
-  text: Mapeo de la producción tipográfica en Latinoamérica
+summary:
+  text: Se trata de una iniciativa impulsada por diversas universidades que aborda, desde el ámbito de la tipografía latinoamericana, un análisis riguroso de su producción a lo largo de un periodo de 35 años.
   lang: es
   url: https://tipomap.lat/
+description: "A base tem um nó por país, com fontes, designers, fundidoras, distribuidoras, prêmios e escolas. Cada fonte tem ficha com créditos, fundidora, ano, número de estilos e licença, e a busca filtra as que suportam línguas indígenas. Só o nó brasileiro tem 924 fontes e 654 fundidoras. A pesquisa começou em 2024 e segue em andamento."
 site: https://tipomap.lat/
 collection: https://tipomap.lat/br/db_list
+sections:
+  - label: Galería de Especímenes
+    url: https://tipomap.lat/br/galeria
+    note: Imagens de amostra das fontes do nó brasileiro, das mais recentes para as mais antigas, como Drummond (2025) e Grenze (2017).
+  - label: Directorio de Diseñadores
+    url: https://tipomap.lat/br/db_designers
+    note: 84 autores do nó brasileiro, com o número de fontes de cada um e filtro por gênero.
+  - label: Reconocimientos y Premios
+    url: https://tipomap.lat/br/db_awards
+    note: 196 fontes do nó brasileiro premiadas ou selecionadas, como na Bienal de Tipografía Latinoamericana.
 place:
   countries:
     - LATAM
@@ -38,7 +47,7 @@ period:
 maintainers:
   kind: universidade
   name: Red Latinoamericana de Investigación Tipográfica
-  note: Rede de universidades do México, da Colômbia, do Chile e do Brasil, com a Asociación Mexicana de Tipografía. O site fica hospedado na Universidad Autónoma de San Luis Potosí.
+  note: Reúne universidades do México, da Colômbia, do Chile e do Brasil e a Asociación Mexicana de Tipografía. O site fica hospedado na Universidad Autónoma de San Luis Potosí.
   source: https://tipomap.lat/mx/proyecto
 access:
   level: so-metadados
@@ -61,8 +70,7 @@ screen:
   page: https://tipomap.lat/br/db_list
   width: 1280
   height: 875
-checked_at: "2026-11-21"
-pending:
-  - Ver se a Galería mostra espécimes das fontes.
+checked_at: "2026-11-29"
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar

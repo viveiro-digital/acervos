@@ -5,13 +5,20 @@ axes:
   - territorio
   - indigena
 kind: projeto-de-pesquisa
-summary: Mapas e fascículos feitos em oficinas com povos indígenas e comunidades quilombolas.
-description: O projeto publica fascículos com mapas e relatos produzidos em oficinas com povos indígenas, comunidades quilombolas e outros grupos tradicionais. Os fascículos podem ser baixados em PDF e estão organizados por tipo de comunidade.
+summary:
+  text: O Projeto Nova Cartografia Social da Amazônia (PNCSA) tem como objetivo dar ensejo à auto-cartografia dos povos e comunidades tradicionais na Amazônia.
+  lang: pt
+  url: https://novacartografiasocial.com.br/apresentacao/
+description: Cada fascículo sai de uma oficina de mapas com cerca de 30 pessoas da comunidade, que desenham croquis, marcam pontos com GPS e dão depoimentos. Desde 2005 foram mais de 160 fascículos, de indígenas, quilombolas, pescadores, faxinalenses e moradores de periferias urbanas da Amazônia e de outras regiões. No site, os PDFs estão divididos em 22 séries temáticas. Há também boletins, cadernos, livros, mapas e um acervo fotográfico.
 site: https://novacartografiasocial.com.br/
 collection: https://novacartografiasocial.com.br/fasciculos/
 sections:
-  - label: Comunidades tradicionais quilombolas
-    url: https://novacartografiasocial.com.br/fasciculos/comunidades-tradicionais-quilombolas/
+  - label: Povos Indígenas do Nordeste
+    url: https://novacartografiasocial.com.br/fasciculos/povos-indigenas-nordeste/
+    note: Oito fascículos, um para cada povo, entre eles Tuxá de Rodelas, Pankararu, Truká, Pipipã e Kariri Xocó.
+  - label: Quilombolas do Sul
+    url: https://novacartografiasocial.com.br/fasciculos/quilombolas-do-sul/
+    note: Três fascículos de comunidades quilombolas do Paraná, como Invernada Paiol de Telha e João Surá.
 place:
   countries:
     - BR
@@ -28,14 +35,14 @@ formats:
   - pdf
 maintainers:
   kind: parceria
-  note: Segundo o site, os fascículos são feitos por membros das comunidades com equipes de pesquisa. Não está claro quem decide sobre a coleção digital.
+  note: É a comunidade que procura o projeto para fazer o mapeamento, e ela revisa o protótipo do fascículo antes da impressão. A maior parte das mil cópias de cada número fica com o movimento social. Não está claro quem decide sobre a coleção digital.
   source: https://novacartografiasocial.com.br/fasciculos/
 access:
   level: abre-direto
 sample:
   title: Comunidade Quilombo Casinhas, Jeremoabo, Bahia
   url: https://novacartografiasocial.com.br/download/01-comunidade-quilombo-casinhas-jeremoabo-ba/?wpdmdl=10208
-  seen: O fascículo sobre o Quilombo Casinhas, em Jeremoabo (BA), abriu em PDF.
+  seen: O fascículo sobre o Quilombo Casinhas, em Jeremoabo (BA), abre em PDF.
 sources:
   - text: Página dos fascículos
     url: https://novacartografiasocial.com.br/fasciculos/
@@ -44,8 +51,9 @@ cover:
   page: https://novacartografiasocial.com.br/fasciculos/comunidades-tradicionais-quilombolas/
   width: 954
   height: 560
-checked_at: "2026-11-22"
+checked_at: "2026-11-29"
 pending:
   - Confirmar quem decide sobre a curadoria e a manutenção da coleção digital.
 created_at: "2026-11-22"
 updated_at: "2026-11-29"
+link_status: no-ar

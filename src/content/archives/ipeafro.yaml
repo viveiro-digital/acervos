@@ -1,0 +1,68 @@
+id: ipeafro
+name: Acervo Abdias Nascimento / Ipeafro
+short_name: Ipeafro
+status: publicado
+axes: [ negra, movimentos ]
+kind: acervo
+summary:
+  text: "Nosso acervo é único: contém imagens, documentos e obras de arte produzidos ou recebidos por Abdias Nascimento e pelas instituições que ele criou ao longo de sua vida, datados de 1926 até o presente."
+  lang: pt
+  url: https://ipeafro.org.br/
+description: "O Ipeafro foi criado por Abdias Nascimento em 1981, no Rio de Janeiro. O acervo digital tem documentos do Teatro Experimental do Negro, fundado por ele em 1944, papéis da atuação política no Senado, imagens das obras do Museu de Arte Negra e de exposições, vídeos e publicações, entre elas os números do jornal Quilombo (o primeiro é de dezembro de 1948). O que está online é só parte do acervo; o restante aguarda tratamento e pode ser consultado com visita agendada."
+site: https://ipeafro.org.br/
+collection: https://ipeafro.org.br/acervo-digital/
+sections:
+  - label: Teatro Experimental do Negro
+    url: https://ipeafro.org.br/acervo-digital/documentos/teatro-experimental-do-negro/
+    note: Documentos do TEN em séries (antecedentes, atores e colaboradores, atuação teatral, trajetória), incluindo o Teatro do Sentenciado, criado por Abdias quando esteve preso no Carandiru, em 1942-43.
+  - label: Museu de Arte Negra
+    url: https://ipeafro.org.br/acervo-digital/imagens/museu-de-arte-negra/
+    note: Imagens das obras do museu e das pinturas de Abdias, que ele começou a fazer em 1968, com textos sobre o exílio em Nova York.
+  - label: Jornal Quilombo
+    url: https://ipeafro.org.br/acervo-digital/leituras/ten-publicacoes/
+    note: Os números 1 a 10 do jornal do TEN, a partir de dezembro de 1948, num leitor Issuu.
+  - label: Vídeos
+    url: https://ipeafro.org.br/acervo-digital/documentos/videos/
+    note: Mais de 40 vídeos, de Abdias na Wesleyan University em 1970 a entrevistas, homenagens e audiências públicas dos anos 2000 e 2010.
+place:
+  countries: [ BR ]
+  region: Rio de Janeiro
+  city: Rio de Janeiro
+languages: [ pt ]
+types: [ documentos, jornais, obras-de-arte, cartazes, audiovisual ]
+themes: [ movimento-negro, imprensa-alternativa, arte-contemporanea ]
+formats: [ imagem, texto, video ]
+maintainers:
+  kind: ong
+  name: Instituto de Pesquisas e Estudos Afro-Brasileiros (Ipeafro)
+  note: O instituto faz o tratamento, a conservação e a digitalização, com apoio de parceiros como Petrobras, Biblioteca Nacional, Arquivo Nacional, PUC-Rio e Fundação Ford, segundo a página do acervo.
+  source: https://ipeafro.org.br/acervo-digital/
+access:
+  level: acesso-parcial
+  note: Só parte do acervo está online. Os números do Quilombo abrem num leitor Issuu embutido.
+rights:
+  text: Para reproduzir ou distribuir conteúdo do site é preciso pedir autorização ao Ipeafro.
+  url: https://ipeafro.org.br/acervo-digital/
+sample:
+  title: Jornal Quilombo nº 01 (9 de dezembro de 1948)
+  url: https://ipeafro.org.br/acervo-digital/leituras/ten-publicacoes/jornal-quilombo-no-01/
+  seen: A página traz a ficha do número (Rio de Janeiro, ano I, 8 páginas) e o jornal digitalizado num leitor Issuu, com links para os números 2 a 10.
+sources:
+  - text: Página do acervo digital, com o histórico da digitalização
+    url: https://ipeafro.org.br/acervo-digital/
+  - text: Página inicial do Ipeafro, com a criação do instituto em 1981
+    url: https://ipeafro.org.br/
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: ipeafro.jpg
+  page: https://ipeafro.org.br/acervo-digital/
+  width: 980
+  height: 665
+screen:
+  file: ipeafro-detail.jpg
+  page: https://ipeafro.org.br/acervo-digital/
+  width: 1280
+  height: 875
+link_status: no-ar

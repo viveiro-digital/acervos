@@ -1,0 +1,46 @@
+id: forro-em-vinil
+name: Forró em Vinil
+status: rascunho
+axes: [ som ]
+kind: acervo
+summary:
+  text: Acervo gratuito de música nordestina em vinil, no ar desde 2007.
+  lang: pt
+  url: https://www.forroemvinil.com/quem-somos/
+description: "Cerca de 4.200 discos de forró tradicional e música nordestina, com filtros por formato (LP, CD, compacto, 78 rpm) e por década. Cada disco tem fotos da capa, contracapa e selos, faixas com compositores, gravadora e o nome de quem digitalizou. Há páginas por artista, música e gravadora, e uma seção de memória com fotos, textos e entrevistas sobre artistas e festas."
+site: https://www.forroemvinil.com/
+collection: https://www.forroemvinil.com/
+place:
+  countries: [ BR ]
+  region: Nordeste
+languages: [ pt ]
+types: [ discos, som ]
+themes: [ musica, cultura-popular ]
+formats: [ imagem, audio, texto ]
+size: "Cerca de 4.200 discos e 34 mil músicas, segundo a página inicial."
+maintainers:
+  kind: coletivo
+  note: Mantido por colaboradores e coordenado por DJ Ivan. Ele e Paulinho conferem os discos enviados antes de publicar, segundo a página "Quem somos".
+  source: https://www.forroemvinil.com/quem-somos/
+access:
+  level: abre-direto
+  note: As fichas abrem sem cadastro. O áudio não toca no site; cada disco é oferecido como arquivo compactado num serviço externo de download.
+rights:
+  text: O site não traz declaração de direitos sobre as gravações. Há uma página de pedido de retirada e termos de uso.
+  url: https://www.forroemvinil.com/quem-somos/
+care: Os discos são gravações comerciais, em muitos casos fora de catálogo. Os direitos das faixas continuam com artistas e gravadoras.
+sample:
+  title: Pula a fogueira vol. 2 (Itamy e sua bandinha, 1983)
+  url: https://www.forroemvinil.com/lps/itamy-e-sua-bandinha-pula-a-fogueira-vol-2/
+  seen: "A página mostra capa, contracapa e selos do LP da gravadora Itamaraty, as 12 faixas com compositores, uma nota sobre os ritmos do disco e o crédito de quem digitalizou: Lourenço Molla, de João Pessoa."
+sources:
+  - text: Página "Quem somos"
+    url: https://www.forroemvinil.com/quem-somos/
+  - text: Página inicial, com os números do acervo
+    url: https://www.forroemvinil.com/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa nome completo dos responsáveis nem cidade.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

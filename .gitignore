@@ -9,3 +9,5 @@ export/
 !.env.example
 reports/
 test-results/
+.playwright-mcp/
+.discovery/

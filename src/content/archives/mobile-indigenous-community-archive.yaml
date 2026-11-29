@@ -1,0 +1,51 @@
+id: mobile-indigenous-community-archive
+name: Mobile Indigenous Community Archive
+status: rascunho
+axes: [ indigena, movimentos, feminista ]
+kind: arquivo
+summary:
+  text: The Mobile Indigenous Community Archives (MICA) is a collaborative, community-based digital archive of Indigenous social movement organizations.
+  lang: en
+  url: https://mukurtu.ss.ucla.edu/sobre
+description: "Foi criado pelas pesquisadoras Maylei Blackwell e Floridalma Boj Lopez, em plataforma Mukurtu hospedada pela UCLA, com foco no papel das mulheres indígenas nas lutas por direitos e na diáspora oaxaquenha e maia de Los Angeles. Hoje reúne duas comunidades, o Frente Indígena de Organizaciones Binacionales (FIOB) e a Coordinadora Nacional de Mujeres Indígenas (CONAMI), sobretudo com fotos de encontros e publicações. Há páginas digitalizadas de El Tequio, jornal do Frente Mixteco-Zapoteco Binacional, com fichas que resumem cada artigo."
+site: https://mukurtu.ss.ucla.edu/
+collection: https://mukurtu.ss.ucla.edu/communities
+sections:
+  - label: FIOB Collection
+    url: https://mukurtu.ss.ucla.edu/collection/fiob-collection
+    note: 163 itens, com fotos das assembleias estaduais do FIOB em Fresno (2013 e 2018), a coleção El Tequio e fotografias de David Bacon.
+  - label: CONAMI Collection
+    url: https://mukurtu.ss.ucla.edu/collection/conami-collection
+    note: 161 itens, entre registros dos encontros nacionais de 1997 e 2000, declarações políticas, o boletim CONAMI-ECMIA e as coleções pessoais de Fabiola Jurado e Margarita Gutiérrez.
+place:
+  countries: [ MX ]
+  region: Oaxaca
+languages: [ es, en ]
+types: [ publicacoes, documentos ]
+themes: [ indigena, migracao, feminismos ]
+formats: [ imagem, pdf, texto ]
+maintainers:
+  kind: parceria
+  name: Maylei Blackwell e Floridalma Boj Lopez, com FIOB e CONAMI
+  note: Segundo a página "Sobre", estudantes e jovens organizadores trabalham com a geração fundadora das organizações e outros guardiões de saberes para reunir e organizar os materiais.
+  source: https://mukurtu.ss.ucla.edu/sobre
+access:
+  level: abre-direto
+  note: Os itens indicam um protocolo de comunidade (por exemplo, "FIOB Community Only"), mas a imagem e o PDF abrem sem login.
+care: Os itens trazem protocolos culturais definidos pelas comunidades; vale respeitá-los antes de reproduzir.
+sample:
+  title: PAGE 4 3.TEQUIO(VOL1)_NO-4DIC1992.PDF
+  url: https://mukurtu.ss.ucla.edu/digital-heritage/page-4-3tequiovol1no-4dic1992pdf
+  seen: Imagem da página 4 de El Tequio (1992), com o artigo do FM-ZB sobre as demandas das comunidades mixtecas e zapotecas, e link para o PDF.
+sources:
+  - text: Página "Sobre", com quem criou o arquivo
+    url: https://mukurtu.ss.ucla.edu/sobre
+  - text: Lista de comunidades
+    url: https://mukurtu.ss.ucla.edu/communities
+checked_at: "2026-11-29"
+pending:
+  - Ano de criação e número de itens não aparecem no site.
+  - A diáspora maia (Guatemala) é citada na página "Sobre", mas não vi itens dela; por isso o país GT ficou de fora.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

@@ -1,0 +1,57 @@
+id: terreiro-do-gantois
+name: Terreiro do Gantois
+alternative_names:
+  - Ilé Iyá Omi Àse Iyamasé
+  - Memorial Mãe Menininha do Gantois
+status: rascunho
+axes: [ negra ]
+kind: museu
+summary:
+  text: O “Memorial Mãe Menininha do Gantois” foi criado em 1992, e reúne mais de 500 peças referentes à história, objetos rituais, e pessoais, de uma das maiores lideranças da religiosidade de matriz africana na Bahia.
+  lang: pt
+  url: http://terreirodogantois.com.br/index.php/memorial/
+description: "O Ilé Iyá Omi Àse Iyamasé foi fundado em Salvador em 1849 pela africana liberta Maria Júlia da Conceição Nazareth e segue uma sucessão feminina e hereditária; Mãe Menininha foi a quarta iyalorixá, de 1922 a 1986. No site há a seção Imagens, com uma galeria de Mãe Menininha e outra do terreiro, e páginas sobre a história, a religião e o projeto de formação musical Rum Alagbê. As peças do memorial não estão catalogadas online."
+site: http://terreirodogantois.com.br/
+collection: http://terreirodogantois.com.br/index.php/imagens/
+sections:
+  - label: Memorial
+    url: http://terreirodogantois.com.br/index.php/memorial/
+    note: Os três núcleos do memorial, os tipos de peça (joias de axé, abebés, vestimentas, louças, documentos), o horário de visita e uma biografia de Mãe Menininha.
+  - label: O Terreiro
+    url: http://terreirodogantois.com.br/index.php/o-terreiro/
+    note: Histórico desde 1849, a linhagem das iyalorixás com as datas de cada uma e o tombamento pelo IPHAN em 2002.
+place:
+  countries: [ BR ]
+  region: Bahia
+  city: Salvador
+languages: [ pt ]
+types: [ fotografia ]
+themes: [ matriz-africana ]
+formats: [ imagem, texto ]
+size: "A galeria online tem algumas dezenas de fotos; o acervo físico do memorial não está online."
+maintainers:
+  kind: comunitario
+  name: Terreiro do Gantois (Ilé Iyá Omi Àse Iyamasé)
+  note: A própria casa mantém o site. O memorial fica dentro do espaço sagrado, e o Rum Alagbê funciona pela Associação de São Jorge Ebé Oxossi, criada por Maria Júlia junto com o terreiro.
+  source: http://terreirodogantois.com.br/index.php/memorial/
+access:
+  level: acesso-parcial
+  note: Online há só as galerias de imagens; as peças do memorial se conhecem pela visita ou pelo livro "Memorial Mãe Menininha do Gantois – Seleta do Acervo", de 2010.
+care: Material de uma comunidade religiosa em atividade. O memorial guarda objetos rituais; vale respeitar o que o terreiro escolheu mostrar.
+sample:
+  title: "Imagens: Mãe Menininha e Terreiro do Gantois"
+  url: http://terreirodogantois.com.br/index.php/imagens/
+  seen: A página abre com duas galerias de miniaturas ampliáveis, com retratos de Mãe Menininha e fotos do terreiro.
+sources:
+  - text: Página do Memorial
+    url: http://terreirodogantois.com.br/index.php/memorial/
+  - text: Página "O Terreiro", com o histórico
+    url: http://terreirodogantois.com.br/index.php/o-terreiro/
+checked_at: "2026-11-29"
+pending:
+  - O site só responde em http; em https dá erro ou certificado vencido.
+  - Uma matéria cita visita virtual ao memorial; não a encontrei no site.
+  - A página de audiovisual do projeto Rum Alagbê retornou erro 403.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

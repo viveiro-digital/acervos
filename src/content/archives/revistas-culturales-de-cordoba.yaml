@@ -1,0 +1,65 @@
+id: revistas-culturales-de-cordoba
+name: Revistas Culturales de Córdoba
+short_name: REC
+status: publicado
+axes: [ grafica ]
+kind: arquivo
+summary:
+  text: El Archivo de Revistas Culturales de Córdoba tiene como objetivo central la recuperación, clasificación, domiciliación digital y estudio crítico de las publicaciones periódicas de la provincia
+  lang: es
+  url: https://archivorec.ar/
+description: "A página inicial lista 66 revistas de literatura, arte e política, de Facundo (1935-1939) e Pasado y Presente (1963-1973) a La Hoja del Rock (2006-2008) e LaCentral (1998-2022), feitas em Córdoba Capital, Río Cuarto, Villa María e cidades menores. Cada revista tem um texto de apresentação baseado em entrevistas com quem a editava. Cada número tem ficha com sumário e colaboradores, imagens das capas e link para o PDF, guardado no repositório do CEA."
+site: https://archivorec.ar/
+collection: https://archivorec.ar/
+sections:
+  - label: Igitur (1966-1968)
+    url: https://archivorec.ar/?page_id=86&set_item_id=285
+    note: Os sete números da revista de poesia dirigida por Carlos Culleré, com um texto sobre o grupo feito a partir de entrevista com ele.
+  - label: Estudios críticos
+    url: https://archivorec.ar/?page_id=374
+    note: 29 artigos e textos sobre revistas de Córdoba, como Pasado y Presente, La Intemperie e El Apuntador, com link para cada um.
+place:
+  countries: [ AR ]
+  region: Córdoba
+languages: [ es ]
+types: [ revistas, design-editorial ]
+themes: [ publicacao-independente, imprensa-alternativa ]
+formats: [ pdf, imagem, texto ]
+period:
+  start: 1935
+  end: 2022
+  note: Pelas datas das revistas listadas na página inicial.
+maintainers:
+  kind: universidade
+  name: Centro de Estudios Avanzados (FCS-UNC) e CIECS (CONICET-UNC)
+  note: A equipe reúne pesquisadores da UNC, das universidades de Villa María, Río Cuarto e Montreal, entre outras. Bibliotecas e arquivos de Córdoba e Villa María cederam material para digitalizar.
+  source: https://archivorec.ar/?page_id=18
+access:
+  level: abre-direto
+  note: O PDF de cada número abre no repositório do Centro de Estudios Avanzados, com marca d'água.
+rights:
+  text: Licença CC BY-NC-SA 4.0, segundo as páginas dos números.
+  url: https://archivorec.ar/?page_id=107&item_id=911
+sample:
+  title: Igitur nº 1 (agosto-setembro de 1966)
+  url: https://archivorec.ar/?page_id=107&item_id=911
+  seen: A ficha traz a data, o diretor Carlos A. Culleré, o sumário com poemas e ensaios sobre Vallejo e Baudelaire, e o link "Descargar PDF" para o número inteiro.
+sources:
+  - text: Página inicial do REC, com a lista de revistas
+    url: https://archivorec.ar/
+checked_at: "2026-11-29"
+pending:
+  - "Nomes da direção (Diego Vigna, Roxana Patiño) e o número de 53 coleções vêm de reportagem do La Nación de julho de 2025, não do site: https://www.lanacion.com.ar/cultura/antenas-de-lo-nuevo-ya-esta-disponible-en-la-red-el-archivo-de-revistas-culturales-de-cordoba-nid14072025/"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: revistas-culturales-de-cordoba.jpg
+  page: https://archivorec.ar/
+  width: 980
+  height: 665
+screen:
+  file: revistas-culturales-de-cordoba-detail.jpg
+  page: https://archivorec.ar/
+  width: 1280
+  height: 875
+link_status: no-ar

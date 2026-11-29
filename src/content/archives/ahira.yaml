@@ -1,0 +1,60 @@
+id: ahira
+name: Archivo Histórico de Revistas Argentinas
+short_name: Ahira
+status: publicado
+axes: [ grafica ]
+kind: arquivo
+summary:
+  text: Ahira pone a disposición libre y gratuita colecciones digitalizadas completas de revistas y publicaciones periódicas, con sus índices y el acceso a los artículos críticos que las tienen como referencia.
+  lang: es
+  url: https://ahira.com.ar/sobre-el-proyecto/
+description: Entre os títulos estão Martín Fierro, Proa, Crisis, Punto de Vista, Satiricón, Humi, Fierro e Skorpio, revistas culturais e periódicos argentinos do século XX que, segundo o site, só se conservavam em papel ou microfilme em algumas hemerotecas. Cada número tem página própria com capa, sumário e link para baixar o PDF. O projeto completou 10 anos em 2025.
+site: https://ahira.com.ar/
+collection: https://ahira.com.ar/revistas/
+sections:
+  - label: Martín Fierro (1924-1927)
+    url: https://ahira.com.ar/revistas/martin-fierro/
+    note: Os 45 números (em 37 entregas) do periódico de vanguarda, de fevereiro de 1924 a dezembro de 1927, com apresentação e índice geral de Martín Greco e 16 estudos críticos.
+place:
+  countries: [ AR ]
+  city: Buenos Aires
+languages: [ es ]
+types: [ revistas, design-editorial ]
+themes: [ publicacao-independente, imprensa-alternativa, design-grafico ]
+formats: [ pdf, imagem, texto ]
+maintainers:
+  kind: universidade
+  name: Instituto de Historia Argentina y Americana "Dr. Emilio Ravignani" (UBA)
+  note: Projeto de docentes e pesquisadores da Universidade de Buenos Aires, dirigido por Sylvia Saítta, com conselho de direção e colaboradores de outras universidades. Financiado por subsídios da UBA, da Agencia Nacional de Promoción Científica y Tecnológica e do Mecenazgo cultural, segundo o site.
+  source: https://ahira.com.ar/integrantes/
+access:
+  level: abre-direto
+  note: Os PDFs baixam sem cadastro.
+rights:
+  text: "O site declara \"Derechos Reservados\" e diz que os pedidos de permissão para publicar o material ficam por conta de quem os faz."
+  url: https://ahira.com.ar/sobre-el-proyecto/
+sample:
+  title: Martín Fierro nº 1 (fevereiro de 1924)
+  url: https://ahira.com.ar/ejemplares/1-12/
+  seen: A página do número mostra a capa, o sumário das páginas 1 a 8 e o link "Descargar el ejemplar", que entrega o PDF completo.
+sources:
+  - text: Página "Sobre el proyecto"
+    url: https://ahira.com.ar/sobre-el-proyecto/
+  - text: Página "Integrantes"
+    url: https://ahira.com.ar/integrantes/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa quantas revistas e números estão digitalizados.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: ahira.jpg
+  page: https://ahira.com.ar/revistas/
+  width: 980
+  height: 665
+screen:
+  file: ahira-detail.jpg
+  page: https://ahira.com.ar/revistas/
+  width: 1280
+  height: 875
+link_status: no-ar

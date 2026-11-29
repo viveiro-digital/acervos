@@ -1,0 +1,57 @@
+id: museu-das-remocoes
+name: Museu das Remoções
+status: publicado
+axes: [ territorio, movimentos ]
+kind: museu
+summary:
+  text: O Museu das Remoções é um museu de território, que nasceu e se desenvolve na Vila Autódromo, uma comunidade localizada na Zona Oeste do Rio de Janeiro
+  lang: pt
+  url: https://museudasremocoes.com/sobre/
+description: "O museu surgiu durante a resistência às remoções que antecederam os Jogos de 2016, quando só vinte famílias conseguiram ficar na Vila Autódromo. A comunidade começou nos anos 1960 como colônia de pescadores na Lagoa de Jacarepaguá. O site guarda fotografias da luta, documentos em PDF de 1996 a 2016, filmes listados por ano, trabalhos acadêmicos e registros de imprensa, com páginas também em inglês e francês."
+site: https://museudasremocoes.com/
+collection: https://museudasremocoes.com/fotografias/
+sections:
+  - label: Fotografias
+    url: https://museudasremocoes.com/fotografias/
+    note: Doze fotos da coleção de Luiz Claudio da Silva, morador da Vila Autódromo, sobre a trajetória de luta da comunidade.
+  - label: Documentos
+    url: https://museudasremocoes.com/documentos/
+    note: Nove PDFs, entre eles um termo de concessão de uso de 1996, a lei que fez da Vila Autódromo Área de Especial Interesse Social (2005) e os Planos Populares de 2011 e 2016.
+  - label: Filmes e documentários
+    url: https://museudasremocoes.com/filmes-e-documentarios/
+    note: Filmes de 2012 a 2022 rodados na Vila Autódromo ou sobre os megaeventos e as remoções, listados por ano.
+  - label: Trabalhos acadêmicos
+    url: https://museudasremocoes.com/trabalhos-academicos/
+    note: Cerca de 30 referências de teses, dissertações e artigos sobre o museu e a Vila Autódromo, com link para um drive público.
+place:
+  countries: [ BR ]
+  region: Rio de Janeiro
+  city: Rio de Janeiro
+languages: [ pt ]
+types: [ fotografia, documentos, audiovisual ]
+themes: [ periferias, territorio ]
+formats: [ imagem, pdf, video ]
+maintainers:
+  kind: comunitario
+  note: Nasceu de ações coletivas de moradores e apoiadores e hoje é tocado por uma equipe de representantes e voluntários. Luiz Claudio da Silva, morador da Vila Autódromo, é cofundador e cogestor.
+  source: https://museudasremocoes.com/sobre/
+access:
+  level: abre-direto
+  note: As fotografias aparecem nas páginas sem legenda individual; os documentos abrem em PDF.
+care: A página de documentos informa que a identidade de algumas pessoas citadas foi preservada. Há fotos de moradores durante as remoções.
+sample:
+  title: Plano Popular da Vila Autódromo (2016)
+  url: https://museudasremocoes.com/wp-content/uploads/2018/04/plano-popular-2016.pdf
+  seen: O link da página Documentos entrega o PDF do plano sem cadastro. A página Fotografias mostra 12 imagens da luta da comunidade.
+sources:
+  - text: Página "Sobre", com a história da Vila Autódromo e do museu
+    url: https://museudasremocoes.com/sobre/
+  - text: Página "Fotografias", que credita o acervo iconográfico a Luiz Claudio da Silva
+    url: https://museudasremocoes.com/fotografias/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa a data de fundação do museu.
+  - As fotos não têm legenda nem data; as datas aparecem só nos nomes dos arquivos.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+link_status: no-ar

@@ -5,13 +5,20 @@ order: 1
 axes:
   - indigena
 kind: museu
-summary: Fotos, vídeos e áudios do povo Ticuna, num museu dirigido pelo próprio povo.
-description: Criado em 1991 em Benjamin Constant, no Amazonas, o Magüta se apresenta como o primeiro museu indígena do Brasil. Os Ticuna administram o museu, e a direção é indicada pelo Conselho Geral da Tribo Ticuna. O acervo foi feito com a participação direta dos Ticuna em todas as etapas, inclusive na montagem das exposições.
+summary:
+  text: O Museu Magüta é o primeiro museu indígena do Brasil, criado em 1991.
+  lang: pt
+  url: https://museumaguta.com.br/
+description: Fica em Benjamin Constant, no Amazonas, e nasceu do Centro de Documentação e Pesquisa do Alto Solimões, criado em 1985 para apoiar a cultura Ticuna e a luta do povo por direitos. O acervo, feito com os Ticuna em todas as etapas, tem objetos, fotografias, desenhos, músicas e publicações. No site, as fotos estão ligadas às salas da exposição, e as músicas vêm de gravações feitas em aldeias em 2002 e 2004.
 site: https://museumaguta.com.br/
 collection: https://museumaguta.com.br/acervo/
 sections:
-  - label: Fotografias
+  - label: Fotografia
     url: https://museumaguta.com.br/formato_obra/fotografia/
+    note: Cerca de 40 fotos de máscaras, cestos, flautas e outros objetos, organizadas pela sala da exposição em que estão; várias ainda têm texto provisório.
+  - label: Áudio e Músicas
+    url: https://museumaguta.com.br/formato_obra/audio/
+    note: Faixas do disco Magüta arü wiyaegü – Cantos Tikuna, gravadas em 2002 e 2004 em Nova Jerusalém e Filadélfia, com cantos da Festa da Moça Nova, acalantos e improvisos.
 place:
   countries:
     - BR
@@ -34,14 +41,14 @@ formats:
   - texto
 maintainers:
   kind: comunitario
-  note: Administrado por indígenas Ticuna. A direção é indicada pelo Conselho Geral da Tribo Ticuna, criado em 1982, segundo o site.
+  note: Os Ticuna administram o museu, e a direção é indicada pelo Conselho Geral da Tribo Ticuna, criado em 1982. Nino Fernandes, escolhido numa reunião de capitães, dirigiu o museu de 1998 até morrer, em 2017.
   source: https://museumaguta.com.br/acervo/
 access:
   level: abre-direto
 sample:
   title: Foto nº 1, povo Ticuna
   url: https://museumaguta.com.br/obra/obra6-povo-ticuna-fotografia-sala1/
-  seen: A ficha e a fotografia abriram, mas a descrição da foto ainda é um texto provisório.
+  seen: A página e a fotografia abriram, mas a descrição da foto ainda é um texto provisório.
 sources:
   - text: Página inicial, sobre a história do museu
     url: https://museumaguta.com.br/
@@ -57,8 +64,9 @@ screen:
   page: https://museumaguta.com.br/formato_obra/fotografia/
   width: 1280
   height: 875
-checked_at: "2026-11-22"
+checked_at: "2026-11-29"
 pending:
   - Escolher uma amostra com descrição completa.
 created_at: "2026-11-22"
 updated_at: "2026-11-29"
+link_status: no-ar

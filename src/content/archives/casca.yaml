@@ -8,19 +8,17 @@ order: 9
 axes:
   - grafica
 kind: arquivo
-summary: Cordéis, cartazes e capas de discos e livros do Nordeste, com ficha por item.
-description: "O CASCA guarda a produção gráfica nordestina desde os anos 1950: literatura de cordel, xilogravuras, cartazes, capas de livros e discos, embalagens. São mais de 8 mil itens, cada um com ficha própria. Só a coleção Cordel passa de 6 mil."
-own_words:
-  text: O Arquivo CASCA é um acervo digital de design gráfico e cultura visual do Nordeste brasileiro
+summary:
+  text: O Arquivo CASCA é um acervo digital de design gráfico e cultura visual do Nordeste brasileiro, com foco dos anos 1950 até hoje.
   lang: pt
   url: https://casca-archive.org/pt-br
+description: "Guarda literatura de cordel, xilogravuras, cartazes, capas de livros e discos, embalagens e arte. Cada item tem ficha própria com imagem, descrição e citação sugerida, e a busca funciona por título, autoria ou assunto. Algumas fichas estão incompletas, sem autoria ou data, como o próprio site avisa."
 site: https://casca-archive.org/pt-br
 collection: https://casca-archive.org/items/browse?collection=32
 sections:
-  - label: Capas de livros
-    url: https://casca-archive.org/items/browse?collection=33
-  - label: Cartazes
+  - label: Posters
     url: https://casca-archive.org/items/browse?collection=39
+    note: 66 itens, quase todos sem data, muitos deles gravuras de J. Borges, Gilvan Samico e Carybé.
 place:
   countries:
     - BR
@@ -43,13 +41,13 @@ size: 8.185 itens, segundo o site, dos quais 6.365 na coleção Cordel.
 maintainers:
   kind: independente
   name: Victor Yves
-  note: Criado por Victor Yves, segundo o site, que não cita outra organização responsável.
+  note: Criou o arquivo, segundo o site, que não cita outra organização responsável.
   source: https://casca-archive.org/pt-br
 access:
   level: abre-direto
   note: Dá para exportar os metadados em vários formatos.
 rights:
-  text: CC0 na ficha do item que conferimos. Os termos gerais estão numa página própria do site.
+  text: O item de amostra está sob CC0. Os termos gerais estão numa página própria do site.
   url: https://casca-archive.org/pt-br/terms-of-use
 sample:
   title: Cartaz da III Feira do Artesanato Baiano (1977)
@@ -70,6 +68,7 @@ screen:
   page: https://casca-archive.org/items/browse?collection=32
   width: 1280
   height: 875
-checked_at: "2026-11-21"
+checked_at: "2026-11-29"
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
+link_status: no-ar
