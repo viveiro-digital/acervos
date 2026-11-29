@@ -9,7 +9,7 @@ import { siteConfig, isIndexable } from '../site.config';
 interface Props {
   title?: string;
   description?: string;
-  /** Força noindex (ex.: revisão, 404). */
+  /** Força noindex (ex.: 404). */
   noindex?: boolean;
   ogType?: 'website' | 'article';
   /** Caminho ou URL absoluta da imagem de compartilhamento. */
@@ -19,7 +19,7 @@ interface Props {
   ogImageHeight?: number;
   /** Dados estruturados schema.org (JSON-LD), fiéis ao conteúdo da página. */
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
-  current?: 'inicio' | 'comparar' | 'sobre' | 'metodologia';
+  current?: 'inicio' | 'sobre' | 'metodologia';
 }
 
 const {
@@ -43,8 +43,8 @@ const imageUrl = new URL(ogImage.startsWith('/') ? sitePath(ogImage) : ogImage, 
 const robots = noindex || !isIndexable ? 'noindex, nofollow' : 'index, follow';
 
 const nav = [
-  { key: 'comparar', href: '/comparar/', label: 'Comparar' },
   { key: 'sobre', href: '/sobre/', label: 'Sobre' },
+  { key: 'metodologia', href: '/metodologia/', label: 'Metodologia' },
 ] as const;
 ---
 <!doctype html>

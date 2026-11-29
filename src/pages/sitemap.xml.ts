@@ -1,8 +1,8 @@
 import { sitePath } from '../lib/site-path';
 import type { APIRoute } from 'astro';
-import { getPublished, recordPath } from '../lib/acervos';
+import { getPublished, recordPath } from '../lib/archives';
 
-/** Só páginas públicas canônicas. Revisão, comparação e 404 ficam de fora. */
+/** Páginas públicas: início, páginas institucionais e fichas publicadas. */
 export const GET: APIRoute = async ({ site }) => {
   const records = await getPublished();
   const pages: { path: string; lastmod?: string }[] = [

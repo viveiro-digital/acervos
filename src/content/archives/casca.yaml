@@ -1,0 +1,75 @@
+id: casca
+name: Arquivo CASCA
+alternative_names:
+  - CASCA Archive
+  - CASCA
+status: publicado
+order: 9
+axes:
+  - grafica
+kind: arquivo
+summary: Cordéis, cartazes e capas de discos e livros do Nordeste, com ficha por item.
+description: "O CASCA guarda a produção gráfica nordestina desde os anos 1950: literatura de cordel, xilogravuras, cartazes, capas de livros e discos, embalagens. São mais de 8 mil itens, cada um com ficha própria. Só a coleção Cordel passa de 6 mil."
+own_words:
+  text: O Arquivo CASCA é um acervo digital de design gráfico e cultura visual do Nordeste brasileiro
+  lang: pt
+  url: https://casca-archive.org/pt-br
+site: https://casca-archive.org/pt-br
+collection: https://casca-archive.org/items/browse?collection=32
+sections:
+  - label: Capas de livros
+    url: https://casca-archive.org/items/browse?collection=33
+  - label: Cartazes
+    url: https://casca-archive.org/items/browse?collection=39
+place:
+  countries:
+    - BR
+  region: Nordeste
+languages:
+  - pt
+  - en
+types:
+  - cordel
+  - cartazes
+themes:
+  - design-grafico
+  - cultura-popular
+formats:
+  - imagem
+period:
+  start: 1950
+  note: Dos anos 1950 até hoje, segundo o site.
+size: 8.185 itens, segundo o site, dos quais 6.365 na coleção Cordel.
+maintainers:
+  kind: independente
+  name: Victor Yves
+  note: Criado por Victor Yves, segundo o site, que não cita outra organização responsável.
+  source: https://casca-archive.org/pt-br
+access:
+  level: abre-direto
+  note: Dá para exportar os metadados em vários formatos.
+rights:
+  text: CC0 na ficha do item que conferimos. Os termos gerais estão numa página própria do site.
+  url: https://casca-archive.org/pt-br/terms-of-use
+sample:
+  title: Cartaz da III Feira do Artesanato Baiano (1977)
+  url: https://casca-archive.org/items/show/7647
+  seen: A ficha do item mostrou a imagem do cartaz, a data, uma citação sugerida e a licença CC0. A autoria do cartaz não está informada.
+sources:
+  - text: Página inicial do CASCA
+    url: https://casca-archive.org/pt-br
+  - text: Termos de uso
+    url: https://casca-archive.org/pt-br/terms-of-use
+cover:
+  file: casca.jpg
+  page: https://casca-archive.org/items/browse?collection=32
+  width: 1020
+  height: 544
+screen:
+  file: casca-detail.jpg
+  page: https://casca-archive.org/items/browse?collection=32
+  width: 1280
+  height: 875
+checked_at: "2026-11-21"
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

@@ -1,0 +1,73 @@
+id: diseno-nacional
+name: Diseño Nacional — Archivo Gráfico de Chile
+short_name: Diseño Nacional
+alternative_names:
+  - Diseño Nacional 1840–2000
+  - Archivo Gráfico de Chile
+status: publicado
+order: 7
+axes:
+  - grafica
+kind: arquivo
+summary: Cartazes, anúncios e impressos da história do design chileno, de 1840 a 2000.
+description: "Diseño Nacional reúne cerca de 5 mil imagens de impressos e produtos chilenos feitos entre 1840 e 2000, em seis áreas: cartazes, editorial, publicidade, marcas, símbolos e ilustração. Cada peça tem ficha com autoria, ano e arquivo de origem. Entre os cartazes políticos está o de Jorge Castillo Rojas para o ano dos direitos humanos de 1978, em plena ditadura."
+own_words:
+  text: Diseño Nacional - Archivo Gráfico de Chile, es una iniciativa de difusión de la historia del diseño y la cultura material en nuestro país
+  lang: es
+  url: https://www.disenonacional.cl/
+site: https://www.disenonacional.cl/
+collection: https://www.disenonacional.cl/carteles/carteles-politicos/
+sections:
+  - label: Cartazes culturais
+    url: https://www.disenonacional.cl/carteles/carteles-culturales/
+  - label: Design da informação
+    url: https://www.disenonacional.cl/editorial/diseno-de-informacion/
+place:
+  countries:
+    - CL
+languages:
+  - es
+types:
+  - cartazes
+  - design-editorial
+  - objetos
+themes:
+  - design-grafico
+  - cartaz-politico
+  - ditadura
+formats:
+  - imagem
+period:
+  start: 1840
+  end: 2000
+size: Cerca de 5 mil imagens, segundo o site.
+maintainers:
+  kind: universidade
+  name: Pedro Álvarez Caselli, Escuela de Diseño UC
+  note: O projeto é dirigido pelo pesquisador Pedro Álvarez Caselli, da Pontificia Universidad Católica de Chile. O site foi lançado na Escola de Design da universidade em 2014.
+  source: https://www.disenonacional.cl/
+access:
+  level: abre-direto
+rights:
+  text: Uso não comercial com atribuição (CC BY-NC), segundo a ficha que conferimos.
+  url: https://www.disenonacional.cl/todo-hombre-tiene-derecho-a-ser-persona-2/
+sample:
+  title: Todo hombre tiene derecho a ser persona (1978)
+  url: https://www.disenonacional.cl/todo-hombre-tiene-derecho-a-ser-persona-2/
+  seen: A ficha mostrou a imagem do cartaz, o ano, a autoria (Jorge Castillo Rojas), a cidade (Santiago), o arquivo de origem (Carlos Montes de Oca) e a licença.
+sources:
+  - text: Página inicial, com o número de imagens e a direção do projeto
+    url: https://www.disenonacional.cl/
+cover:
+  file: diseno-nacional.jpg
+  page: https://www.disenonacional.cl/carteles/carteles-culturales/
+  width: 840
+  height: 550
+screen:
+  file: diseno-nacional-detail.jpg
+  page: https://www.disenonacional.cl/carteles/carteles-culturales/
+  width: 1280
+  height: 875
+checked_at: "2026-11-21"
+created_at: "2026-11-21"
+updated_at: "2026-11-29"

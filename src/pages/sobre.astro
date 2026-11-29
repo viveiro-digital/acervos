@@ -3,62 +3,77 @@ import { sitePath } from '../lib/site-path';
 import Base from '../layouts/Base.astro';
 import ExtLink from '../components/ExtLink.astro';
 import { siteConfig } from '../site.config';
+import { getPublished } from '../lib/archives';
+
+const published = await getPublished();
 ---
 <Base
   title="Sobre"
-  description="Um catálogo para encontrar acervos do Brasil e da América Latina e consultar o material na fonte."
+  description="Por que este catálogo existe, o que tem em cada ficha e o que entra nele."
   current="sobre"
 >
   <div class="wrap about">
     <header class="about-intro">
       <h1>Sobre</h1>
       <p class="lede">
-        Este catálogo ajuda a encontrar acervos do Brasil e da América Latina.
-        Cada ficha conta o que a coleção guarda, quem cuida dela e onde consultar o material.
+        Muita memória latino-americana está guardada por quem a viveu: ativistas lésbicas e trans,
+        fotógrafos negros, povos indígenas, moradores de favela, gente que faz cartaz e zine.
+        Esses acervos estão online, mas espalhados e difíceis de achar. Este catálogo junta
+        {published.length} deles num lugar só.
       </p>
     </header>
 
-    <section aria-labelledby="comunitarios">
-      <h2 id="comunitarios">Arquivos comunitários</h2>
+    <section aria-labelledby="ficha">
+      <h2 id="ficha">O que tem em cada ficha</h2>
       <p>
-        O foco são os acervos em que as próprias comunidades decidem o que guardar e como
-        contar sua história. Aqui também há coleções de design e pesquisa, mantidas por
-        outros tipos de iniciativa.
+        Cada ficha diz o que a coleção guarda, quem cuida dela e como chegar ao material. Antes de
+        publicar, abrimos pelo menos um item do acervo e anotamos o que deu para ver, ler ou ouvir.
+        Quando o acervo é sobre uma comunidade, a ficha diz se a própria comunidade gere a coleção
+        ou se a fonte não informa isso.
       </p>
     </section>
 
+
     <section aria-labelledby="selecao">
-      <h2 id="selecao">O que entra no catálogo</h2>
+      <h2 id="selecao">O que entra</h2>
+      <ul>
+        <li>Acervos do Brasil e da América Latina com material que qualquer pessoa consegue consultar online, mesmo que só em parte ou com cadastro.</li>
+        <li>Sabemos dizer quem mantém a coleção. Quando o site não informa, a ficha diz isso com todas as letras.</li>
+        <li>Damos preferência a coleções mantidas pelas próprias comunidades, coletivos e organizações de base.</li>
+      </ul>
       <p>
-        Para novas inclusões, buscamos coleções mantidas por comunidades, coletivos ou
-        organizações comunitárias.
+        O ponto de partida foi o <ExtLink href="https://doi.org/10.11606/9788580891874"><cite>Guia dos Arquivos que não Existem</cite></ExtLink>,
+        organizado por Giselle Beiguelman (FAU-USP, 2026). Algumas iniciativas que conferimos ficaram de fora, e
+        <a href={sitePath('/metodologia/#fora')}>explicamos por quê</a>.
       </p>
+    </section>
+
+    <section aria-labelledby="vinculo">
+      <h2 id="vinculo">Vínculo declarado</h2>
       <p>
-        Antes de publicar uma ficha, abrimos uma amostra do acervo para conferir o que dá
-        para ver, ler ou ouvir online.
-        <a href={sitePath('/metodologia/')}>Veja como fazemos a seleção</a>.
+        Quem mantém este catálogo também colabora com a Biblioteca de Zines, que está entre as fichas.
+        A ficha dela usa só o que está publicado no site da biblioteca.
       </p>
     </section>
 
     <section aria-labelledby="corrigir">
-      <h2 id="corrigir">Contribua com o catálogo</h2>
+      <h2 id="corrigir">Sugestões e correções</h2>
       <p>
-        Conhece uma coleção que deveria estar aqui? Você pode
-        <a href={sitePath('/contribuir/')}>sugerir um acervo, corrigir uma descrição ou pedir a remoção de uma ficha</a>.
+        Se você conhece um acervo que deveria estar aqui, encontrou um erro ou faz parte de uma
+        comunidade retratada e quer tirar uma ficha do ar, <a href={sitePath('/contribuir/')}>escreva pra gente</a>.
       </p>
     </section>
 
     <section aria-labelledby="metricas">
-      <h2 id="metricas">Métricas do site</h2>
+      <h2 id="metricas">Métricas</h2>
       <p>
-        Usamos o Google Analytics para contar visitas, cliques que abrem os acervos
-        e cliques em links para baixar arquivos daqui. Os termos pesquisados e as
-        respostas do formulário ficam fora dessa medição.
+        Usamos o Google Analytics para contar visitas e cliques que levam aos acervos. O que você
+        digita na busca e as respostas do formulário não são registrados.
       </p>
     </section>
 
     <p class="meta muted">Um projeto do <ExtLink href={siteConfig.viveiro.url}>{siteConfig.viveiro.name}</ExtLink>.
-      Conheça também os <ExtLink href="https://viveiro-digital.github.io/recursos/">recursos para acervos comunitários</ExtLink>.</p>
+      Veja também os <ExtLink href="https://viveiro-digital.github.io/recursos/">recursos para acervos comunitários</ExtLink>.</p>
   </div>
 </Base>
 <style>
@@ -66,4 +81,5 @@ import { siteConfig } from '../site.config';
   .lede { font-size: var(--step-1); line-height: 1.4; }
   section { border-top: 1px solid var(--rule); padding-top: 1rem; margin: 1.6rem 0; }
   section h2 { font-size: var(--step-1); }
+  li { margin-bottom: 0.4rem; }
 </style>

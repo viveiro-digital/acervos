@@ -1,22 +1,14 @@
-# Architecture Decision Records
+# Registros de decisão
 
-Decisões arquiteturais de consequência duradoura, em ordem cronológica. Para
-propor uma nova, copie `0000-template.md`, use o próximo número e abra um PR.
-Um ADR superado não é apagado: muda para `superseded` e aponta o sucessor.
+Decisões técnicas que ainda valem, em ordem. Para propor uma nova, copie
+`0000-template.md`, use o próximo número e abra um PR.
 
 | Nº | Decisão | Status |
 | --- | --- | --- |
-| [0001](0001-site-estatico-astro.md) | Site estático em Astro, sem backend | accepted |
-| [0002](0002-navegacao-painel-contextual.md) | Painel `<dialog>` aprimorado progressivamente | accepted |
-| [0003](0003-dados-yaml-e-interoperabilidade.md) | YAML por registro e exportações interoperáveis | accepted |
-| [0004](0004-imagens-e-licenciamento.md) | Imagens só com licença declarada, guardadas localmente | accepted |
-| [0005](0005-preservacao-do-catalogo.md) | Preservação do catálogo, não dos acervos externos | accepted |
-| [0006](0006-busca-e-filtros-no-cliente.md) | Busca e filtros no cliente | accepted |
-| [0007](0007-hospedagem-gratuita.md) | Hospedagem estática gratuita | proposed |
-| [0008](0008-observabilidade-com-privacidade.md) | Observabilidade sem rastrear pessoas | accepted |
-| [0009](0009-ambiente-node-pnpm.md) | Node 26 LTS via nvm e pnpm 10 | accepted |
-| [0010](0010-padroes-de-preservacao-e-descricao.md) | Padrões de preservação e descrição (NDSA, DPC RAM, ISAD(G), DCMI) | accepted |
-| [0011](0011-catalogacao-isdiah.md) | Catalogação pela ISDIAH (extensão, plataforma, acesso por máquina, controle) | accepted |
+| [0001](0001-static-site-with-astro.md) | Site estático em Astro, sem backend | accepted |
+| [0006](0006-client-side-search-and-filters.md) | Busca e filtros no navegador | accepted |
+| [0007](0007-free-hosting.md) | Hospedagem estática gratuita no GitHub Pages | accepted |
+| [0009](0009-node-and-pnpm-environment.md) | Node via nvm e pnpm 10 | accepted |
 
-Não exigem ADR: CSS pontual, componentes de rotina, correções pequenas,
-revisão de texto e atualização curatorial.
+As decisões 0002 a 0005, 0008, 0010 e 0011 foram retiradas em novembro de
+2026, quando o formato das fichas foi simplificado. Estão no histórico do Git.

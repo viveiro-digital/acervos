@@ -1,0 +1,59 @@
+id: zumvi
+name: Zumvi Arquivo Fotográfico
+status: publicado
+order: 3
+axes:
+  - negra
+kind: arquivo
+summary: Festas, protestos e cotidiano negro na Bahia, em 35 anos de fotografia.
+description: "O Zumvi foi idealizado em 1990 pelos fotógrafos Lázaro Roberto, Aldemar Marques e Raimundo Monteiro. Hoje reúne o trabalho de sete fotógrafos negros: cerca de 50 mil imagens feitas ao longo de 35 anos. O site tem um catálogo virtual com filtros por fotógrafo, coleção e série e um livro digital com uma seleção das fotos."
+site: https://zumvi.org.br/
+collection: https://acervo.zumvi.org.br/
+sections:
+  - label: Catálogo virtual
+    url: https://zumvi.org.br/portfolio_page/catalogo-virtual/
+  - label: Memórias de Resistências Negras
+    url: https://zumvi.org.br/portfolio_page/exposicao-memorias-resistencias-negras/
+place:
+  countries:
+    - BR
+  region: Bahia
+  city: Salvador
+languages:
+  - pt
+types:
+  - fotografia
+  - publicacoes
+themes:
+  - movimento-negro
+  - cultura-popular
+formats:
+  - imagem
+  - pdf
+size: Cerca de 50 mil fotografias de sete fotógrafos, segundo o site.
+maintainers:
+  kind: ong
+  note: Dirigido por Lázaro Roberto, um dos idealizadores. O Zumvi se descreve como “um quilombo visual”.
+  source: https://zumvi.org.br/sobre/
+access:
+  level: abre-direto
+sample:
+  title: Catálogo Zumvi (livro digital)
+  url: https://zumvi.org.br/wp-content/uploads/2026/01/catalogo-zumvi-versao-final.pdf
+  seen: O catálogo virtual abriu com filtros por fotógrafo, coleção e série, e o livro digital com a seleção de fotos abriu em PDF, sem cadastro.
+sources:
+  - text: Página “Sobre”, com fundadores e direção
+    url: https://zumvi.org.br/sobre/
+cover:
+  file: zumvi.jpg
+  page: https://acervo.zumvi.org.br/
+  width: 980
+  height: 665
+screen:
+  file: zumvi-detail.jpg
+  page: https://acervo.zumvi.org.br/
+  width: 1280
+  height: 875
+checked_at: "2026-11-22"
+created_at: "2026-11-22"
+updated_at: "2026-11-29"

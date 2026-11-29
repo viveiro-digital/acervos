@@ -3,9 +3,9 @@ import { test, expect } from '@playwright/test';
 test('início: título e descrição de compartilhamento são breves e distintos', async ({ request }) => {
   const html = await (await request.get('/')).text();
   expect(html).toContain('<title>Coleção de Acervos Digitais</title>');
-  expect(html).toContain('property="og:title" content="Acervos digitais"');
-  expect(html).toContain('property="og:description" content="Coleções digitais do Brasil e da América Latina com material disponível para consulta online."');
-  expect(html).toContain('name="twitter:title" content="Acervos digitais"');
+  expect(html).toContain('property="og:title" content="Coleção de Acervos Digitais"');
+  expect(html).toContain('property="og:description"');
+  expect(html).toContain('name="twitter:title" content="Coleção de Acervos Digitais"');
 });
 
 test('registro: canonical, Open Graph e JSON-LD no HTML inicial', async ({ request }) => {

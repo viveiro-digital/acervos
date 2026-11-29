@@ -1,22 +1,24 @@
 # Coleção de Acervos Digitais
 
-[![Três coleções abertas: Biblioteca de Zines, CASCA e Museu da Maré](docs/colecoes.jpg)](https://viveiro-digital.github.io/acervos-digitais-colecao/)
+[![Três coleções abertas: Biblioteca de Zines, CASCA e Museu da Maré](docs/collections.jpg)](https://viveiro-digital.github.io/acervos-digitais-colecao/)
 
-Um catálogo de acervos do Brasil e da América Latina, com foco na memória comunitária. Em cada ficha, você encontra o que a coleção guarda, quem cuida dela e onde consultar o material.
+Um catálogo de acervos digitais do Brasil e da América Latina que dá para consultar
+online. Cada ficha diz o que a coleção guarda, quem cuida dela e o que conferimos
+ao abrir um item.
 
-[**Passeie pelas coleções**](https://viveiro-digital.github.io/acervos-digitais-colecao/)
-
-Conhece um acervo que devia estar aqui? [Conta pra gente.](https://viveiro-digital.github.io/acervos-digitais-colecao/contribuir/)
+[**Ver o catálogo**](https://viveiro-digital.github.io/acervos-digitais-colecao/)
 
 ## Rodar localmente
 
-Use o Node indicado em [`.nvmrc`](.nvmrc).
+Use a versão do Node que está em [`.nvmrc`](.nvmrc).
 
 ```sh
+nvm use
 pnpm install
 pnpm dev
 ```
 
-[Metodologia](METODOLOGIA.md) · [Catalogação](docs/CATALOGACAO.md) · [Como contribuir](CONTRIBUTING.md)
+Para sugerir um acervo ou editar uma ficha, veja [Como contribuir](CONTRIBUTING.md).
+O que ainda falta conferir está em [Pendências](TODO.md).
 
 Um projeto do [Viveiro Digital](https://viveiro-digital.github.io/recursos/).

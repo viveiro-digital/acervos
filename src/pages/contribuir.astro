@@ -5,22 +5,48 @@ import { siteConfig } from '../site.config';
 ---
 <Base
   title="Contribuir"
-  description="Como sugerir uma iniciativa, corrigir uma descrição ou pedir a remoção de um registro na Coleção de Acervos Digitais."
+  description="Como sugerir um acervo, corrigir uma ficha ou pedir que uma ficha saia do catálogo."
   current="sobre"
 >
   <div class="wrap narrow">
     <h1>Contribuir</h1>
-    <p>Use o formulário para sugerir um acervo, corrigir uma ficha ou pedir a remoção de uma entrada.</p>
+    <p class="lede">
+      O catálogo melhora com quem conhece os acervos de perto. Use o formulário ou escreva para
+      <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>.
+    </p>
     <p><ExtLink href={siteConfig.contactUrl} class="btn btn--primary" newTab>Abrir formulário</ExtLink></p>
-    <p>Se preferir, escreva para <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>.</p>
 
-    <h2>Sugerir um acervo</h2>
-    <p>Mande o endereço da coleção, diga quem cuida dela e inclua um link para um item que a gente possa consultar online.</p>
+    <section aria-labelledby="sugerir">
+      <h2 id="sugerir">Sugerir um acervo</h2>
+      <p>Mande:</p>
+      <ul>
+        <li>o endereço do acervo;</li>
+        <li>quem cuida dele, se você souber;</li>
+        <li>o link de um item que dê para abrir online, como uma foto, um PDF ou uma ficha.</li>
+      </ul>
+    </section>
 
-    <h2>Corrigir ou pedir remoção</h2>
-    <p>Mande o link da ficha e diga o que precisa ser corrigido ou retirado. Se tiver uma fonte que ajude a conferir a informação, inclua o link.</p>
+    <section aria-labelledby="corrigir">
+      <h2 id="corrigir">Corrigir uma ficha</h2>
+      <p>
+        Mande o link da ficha, o que está errado e, se tiver, um link que mostre a informação certa.
+        Corrigimos e anotamos a mudança no histórico da ficha.
+      </p>
+    </section>
+
+    <section aria-labelledby="remover">
+      <h2 id="remover">Pedir que uma ficha saia do ar</h2>
+      <p>
+        Se você mantém o acervo ou faz parte de uma comunidade que aparece nele e não quer a ficha aqui,
+        mande o link da ficha. Não é preciso explicar o motivo. Tiramos a ficha do ar e avisamos quando estiver feito.
+      </p>
+    </section>
   </div>
 </Base>
 <style>
-  .narrow { max-width: 78rem; }
+  .narrow > * { max-width: 48rem; }
+  .lede { font-size: var(--step-1); line-height: 1.4; }
+  section { border-top: 1px solid var(--rule); padding-top: 1rem; margin: 1.6rem 0; }
+  section h2 { font-size: var(--step-1); }
+  li { margin-bottom: 0.3rem; }
 </style>

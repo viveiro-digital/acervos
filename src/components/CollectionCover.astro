@@ -1,25 +1,22 @@
 ---
 import { sitePath } from '../lib/site-path';
-import collectionPreviews from '../data/collection-previews.json';
+import type { Archive } from '../lib/archives';
 
 interface Props {
-  id: string;
+  cover: Archive['cover'];
   name: string;
   eager?: boolean;
   priority?: boolean;
 }
 
-const { id, name, eager = false, priority = false } = Astro.props;
-const previews: Partial<Record<string, { file: string; page: string; width: number; height: number }>> =
-  collectionPreviews;
-const preview = previews[id];
+const { cover, name, eager = false, priority = false } = Astro.props;
 ---
 <div class="collection-cover">
-  {preview ? (
+  {cover ? (
     <img
-      src={sitePath(`/colecoes/${preview.file}`)}
-      width={preview.width}
-      height={preview.height}
+      src={sitePath(`/screenshots/${cover.file}`)}
+      width={cover.width}
+      height={cover.height}
       alt=""
       loading={eager ? 'eager' : 'lazy'}
       fetchpriority={priority ? 'high' : 'auto'}
