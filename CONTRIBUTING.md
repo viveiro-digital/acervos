@@ -90,10 +90,13 @@ pnpm screenshots --missing     # todas as entradas ainda sem captura
 ```
 
 Confira as imagens em `public/screenshots/` antes de publicar. Entradas com
-`care` são puladas: se a página de entrada mostrar pessoas identificáveis,
-vítimas de violência ou objetos rituais, deixe o card sem imagem. Se a fonte
-bloquear navegadores automáticos, o script não salva nada e o card fica só
-com o nome; não tente contornar o bloqueio.
+`care` são puladas. Para elas, procure uma página que não exponha o material
+sensível (a página inicial, o "Sobre") e capture com
+`pnpm screenshots <id> --force --url URL`. Se toda página mostrar pessoas
+identificáveis, vítimas de violência, dados pessoais ou objetos rituais, deixe
+a entrada em `rascunho`. Entrada publicada precisa de imagem: o
+`pnpm check:data` acusa erro se faltar. Se a fonte bloquear navegadores
+automáticos, o script não salva nada; não tente contornar o bloqueio.
 
 ## Conferir
 

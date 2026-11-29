@@ -45,3 +45,13 @@ checked_at: "2026-11-29"
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: archivo-lgbtqia-vih-venezuela.jpg
+  page: https://archivo.redhistoriave.org/coleccion/archivo-de-las-comunidades-lgbtqia-y-vih-en-venezuela-1980-2010
+  width: 980
+  height: 665
+screen:
+  file: archivo-lgbtqia-vih-venezuela-detail.jpg
+  page: https://archivo.redhistoriave.org/coleccion/archivo-de-las-comunidades-lgbtqia-y-vih-en-venezuela-1980-2010
+  width: 1280
+  height: 875

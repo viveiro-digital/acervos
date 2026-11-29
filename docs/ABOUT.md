@@ -34,7 +34,7 @@ Alguns campos servem para curadoria e exportação e não aparecem no site:
 
 ## Imagens
 
-As imagens são capturas de tela de páginas do próprio acervo, com link para a página capturada. Acervos com pessoas retratadas em situação vulnerável ou com objetos que os museus classificam como rituais ficam sem imagem: o card mostra só o nome.
+As imagens são capturas de tela de páginas do próprio acervo, com link para a página capturada. Quando a página do acervo mostra pessoas em situação vulnerável ou objetos rituais, a captura é feita de outra página, como a inicial ou o "Sobre". Acervo sem imagem fica em rascunho, fora do site. Acervos que expõem dados pessoais, como nome, endereço e telefone, ficam de fora do catálogo.
 
 ## Limites
 
@@ -48,6 +48,7 @@ Iniciativas conferidas e deixadas de fora, com o motivo, estão em [`src/content
 
 - [Centro de Documentação de Línguas e Culturas Indígenas](https://linguaseculturasindigenas.org.br/repositorio/): o repositório ainda não tem coleções para consultar.
 - [Queer Zine Archive Project (QZAP)](https://www.qzap.org/): arquivo de zines queer dos Estados Unidos, fora do recorte latino-americano.
+- [Mapeamento dos Terreiros de Salvador](https://terreiros.ceao.ufba.br/): a listagem mostra nome, endereço e telefone de lideranças religiosas.
 
 ## Vínculo declarado
 

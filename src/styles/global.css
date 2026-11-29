@@ -530,11 +530,18 @@ legend {
   height: 100%;
   object-fit: contain;
 }
+/* Acervo sem captura (o site bloqueia robôs ou a página expõe pessoas): capa só com o nome. */
+.collection-cover:not(:has(img)) {
+  background: var(--ink);
+  place-items: end start;
+}
 .cover-title {
-  padding: 1rem;
-  color: var(--muted);
+  padding: clamp(1rem, 3vw, 1.6rem);
+  color: var(--paper);
   font-family: var(--f-title);
-  text-align: center;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  line-height: 1.1;
+  text-wrap: balance;
 }
 
 .record-back {

@@ -57,3 +57,13 @@ pending:
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: archivo-comunitario-el-alto.jpg
+  page: https://archivoelalto.org/
+  width: 980
+  height: 665
+screen:
+  file: archivo-comunitario-el-alto-detail.jpg
+  page: https://archivoelalto.org/
+  width: 1280
+  height: 875

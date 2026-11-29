@@ -54,3 +54,13 @@ pending:
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: museu-afro-digital-maranhao.jpg
+  page: https://museuafro.ufma.br/
+  width: 980
+  height: 665
+screen:
+  file: museu-afro-digital-maranhao-detail.jpg
+  page: https://museuafro.ufma.br/
+  width: 1280
+  height: 875
