@@ -2,7 +2,7 @@
 
 ## Sugerir um acervo ou corrigir uma entrada
 
-Use o [formulário](https://viveiro-digital.github.io/colecao-de-acervos-digitais/contribuir/).
+Use o [formulário](https://viveiro-digital.github.io/acervos/contribuir/).
 Para sugerir um acervo, mande o endereço da coleção, diga quem cuida dela e inclua
 o link de um item que dê para abrir online. Para corrigir, mande o link da entrada e
 uma fonte que ajude a conferir.
