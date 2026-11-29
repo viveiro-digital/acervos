@@ -2,8 +2,10 @@
 
 [![Três coleções abertas: Biblioteca de Zines, CASCA e Museu da Maré](docs/collections.jpg)](https://viveiro-digital.github.io/colecao-de-acervos-digitais/)
 
-Uma iniciativa para colecionar acervos e coleções disponíveis de forma digital, com
-foco no Brasil e na América Latina. Como o catálogo é feito: [Sobre e metodologia](docs/ABOUT.md).
+Um catálogo de acervos digitais do Brasil e da América Latina, com foco em iniciativas
+independentes e em contato com suas comunidades. O objetivo é reunir e organizar alguns
+deles num único lugar, para facilitar a descoberta e o acesso.
+Como o catálogo é feito: [Sobre e metodologia](docs/ABOUT.md).
 
 [**Ver o catálogo**](https://viveiro-digital.github.io/colecao-de-acervos-digitais/)
 
