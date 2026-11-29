@@ -11,7 +11,7 @@ export const siteConfig = {
   locale: 'pt-BR',
   analytics: {
     id: 'G-ZWH8XGYVVG',
-    site: 'https://viveiro-digital.github.io/acervos-digitais-colecao/',
+    site: 'https://viveiro-digital.github.io/colecao-de-acervos-digitais/',
   },
   contactUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScd36uSvVGrMqDMPIS7kQ7NP8kD6Y-TvEVmO4k2Hz90jSF8bQ/viewform',
   contactEmail: 'bibliotecadezines@gmail.com',
