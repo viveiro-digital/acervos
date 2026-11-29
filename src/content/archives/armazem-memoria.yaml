@@ -35,23 +35,27 @@ period:
   end: 1985
   note: Inclui documentos da ditadura, no centro Brasil Nunca Mais.
 maintainers:
-  kind: nao-informado
-  note: O site não diz quem mantém o acervo nem quem participa da construção coletiva.
+  kind: independente
+  note: O texto “Quem somos” descreve um trabalho em rede, com acervos sob guarda de parceiros, e é assinado por Marcelo Zelic como coordenador. Zelic morreu em 2023, segundo a Agência Brasil, e o site não diz quem coordena desde então.
+  source: https://armazemmemoria.com.br/
 access:
   level: acesso-parcial
 sample:
-  title: Hemeroteca no DocReader (lista de bibliotecas)
-  url: https://www.docvirt.com/docreader.net/docmulti.aspx?bib=hemeroarmmem
-  seen: O leitor abriu e listou duas bibliotecas de recortes com o número de páginas, mas nenhuma página digitalizada carregou.
+  title: "A humanização da reforma agrária (Confederação Evangélica do Brasil, 1963)"
+  url: https://app.docvirt.com/DocLT/pageid/733
+  seen: Na biblioteca Documentos Luta pela Terra, a pasta 19631203 abriu a primeira de 8 páginas, um texto datilografado assinado por Waldo A. Cesar, com carimbo do Centro de Pastoral Vergueiro, busca no texto e opção de download.
 sources:
+  - text: Página inicial do Armazém Memória, seção “Quem somos”
+    url: https://armazemmemoria.com.br/
   - text: Centros de referência indígena
     url: https://armazemmemoria.com.br/centros-indigena/
+  - text: "Researcher Marcelo Zelic, defender of indigenous peoples, dies at 59 (Agência Brasil, 2023)"
+    url: https://agenciabrasil.ebc.com.br/en/geral/noticia/2023-05/researcher-marcelo-zelic-defender-indigenous-peoples-dies-59
   - text: Guia dos Arquivos que não Existem (FAU-USP, 2026), capítulo “Decoloniais”, p. 45
     url: https://doi.org/10.11606/9788580891874
 checked_at: "2026-11-29"
 pending:
-  - Abrir um documento no leitor e registrar a amostra.
-  - Descobrir quem mantém o acervo.
+  - Confirmar quem coordena o acervo desde a morte de Marcelo Zelic, em 2023.
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
 link_status: no-ar

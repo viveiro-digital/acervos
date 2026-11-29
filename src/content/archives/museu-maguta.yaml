@@ -46,9 +46,9 @@ maintainers:
 access:
   level: abre-direto
 sample:
-  title: Foto nº 1, povo Ticuna
-  url: https://museumaguta.com.br/obra/obra6-povo-ticuna-fotografia-sala1/
-  seen: A página e a fotografia abriram, mas a descrição da foto ainda é um texto provisório.
+  title: 17 Acalanto (coruja murucututu), Otawari, T.I. Évare II, 26/06/2004
+  url: https://museumaguta.com.br/obra/maguta-aru-wiyaegu-cantos-tikuna-cd1-faixa-17/
+  seen: A página tocou a faixa do disco Magüta arü wiyaegü – Cantos Tikuna em vídeo do YouTube, com um texto sobre as cantigas de ninar tikuna e um link para o encarte do disco em PDF.
 sources:
   - text: Página inicial, sobre a história do museu
     url: https://museumaguta.com.br/
@@ -65,8 +65,6 @@ screen:
   width: 1280
   height: 875
 checked_at: "2026-11-29"
-pending:
-  - Escolher uma amostra com descrição completa.
 created_at: "2026-11-22"
 updated_at: "2026-11-29"
 link_status: no-ar

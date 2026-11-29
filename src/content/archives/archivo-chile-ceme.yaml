@@ -1,6 +1,6 @@
 id: archivo-chile-ceme
 name: Archivo Chile
-status: rascunho
+status: publicado
 axes: [ movimentos ]
 kind: centro-de-documentacao
 summary:
@@ -38,9 +38,9 @@ rights:
   text: Os documentos são oferecidos "únicamente con fines de información y preferentemente educativo culturales".
   url: https://www.archivochile.com/Ceme/html/ceme1.html
 sample:
-  title: "Memorias de la Dictadura en La Legua. Organizaciones sociales de La Legua y ECO"
-  url: https://www.archivochile.com/Mov_sociales/mov_pobla/MSmovpobla0001.pdf
-  seen: O link da lista de documentos do movimento de pobladores abriu um PDF de 71 páginas.
+  title: "La revolución de los pobladores, treinta años después"
+  url: https://www.archivochile.com/Mov_sociales/mov_pobla/MSmovpobla0002.pdf
+  seen: Abriu um PDF de 14 páginas com texto legível, de Mario Garcés D., apresentado no XXIV Congresso da LASA (Dallas, março de 2003) num painel sobre os trinta anos do Chile de Allende.
 sources:
   - text: Página de apresentação do CEME
     url: https://www.archivochile.com/Ceme/html/ceme1.html
@@ -49,7 +49,16 @@ sources:
 checked_at: "2026-11-29"
 pending:
   - O site não informa o ano de criação nem quem integra o CEME.
-  - Não consegui ler o texto do PDF da amostra (arquivo protegido); título conforme a lista do site.
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: archivo-chile-ceme.jpg
+  page: https://www.archivochile.com/Mov_sociales/html/mov_sociales.html
+  width: 980
+  height: 665
+screen:
+  file: archivo-chile-ceme-detail.jpg
+  page: https://www.archivochile.com/Mov_sociales/html/mov_sociales.html
+  width: 1280
+  height: 875

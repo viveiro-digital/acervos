@@ -1,6 +1,6 @@
 id: archivo-rialta
 name: Archivo Rialta
-status: rascunho
+status: publicado
 axes: [ grafica, movimentos ]
 kind: arquivo
 summary:
@@ -29,18 +29,25 @@ maintainers:
 access:
   level: abre-direto
 sample:
-  title: "Expediente: polémica \"La totalidad del teatro cubano\" (1992)"
-  url: https://rialta.org/expediente-polemica-la-totalidad-del-teatro-cubano-1992/
-  seen: O dossiê, publicado em novembro de 2025, transcreve cinco textos sobre a antologia Teatro cubano contemporáneo, quatro deles saídos em La Gaceta de Cuba, e anuncia as cópias digitais das versões originais.
+  title: "Mariel (segunda época), vol. 3, 1986"
+  url: https://rialta.org/wp-content/viewer/mariel_2/N03/index.html
+  seen: "O visualizador abriu o número digitalizado inteiro, 24 páginas em fac-símile, com miniaturas para navegar; nas páginas 22-23, cartas de leitores, a seção \"Pluma y machete\" e anúncios de Miami. As fichas de Orígenes (42 números) e Ciclón (15) também levam ao mesmo visualizador. No expediente sobre \"La totalidad del teatro cubano\" (1992), o texto de Rine Leal traz um link \"Documento original\" que abre o PDF digitalizado das páginas de La Gaceta de Cuba."
 sources:
   - text: Página "Sobre Rialta"
     url: https://rialta.org/sobre-rialta/
   - text: Página do Archivo
     url: https://rialta.org/archivo/
 checked_at: "2026-11-29"
-pending:
-  - O site usa proteção contra robôs e várias seções (revistas, En voz del autor) não abriram na verificação automática. Confirmar no navegador que as revistas digitalizadas (Orígenes, Ciclón, Mariel, citadas pelo Diario de Cuba em 2020) seguem disponíveis.
-  - Confirmar se as cópias digitais dos originais abrem no expediente de exemplo.
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: archivo-rialta.jpg
+  page: https://rialta.org/archivo/
+  width: 980
+  height: 665
+screen:
+  file: archivo-rialta-detail.jpg
+  page: https://rialta.org/archivo/
+  width: 1280
+  height: 875
