@@ -48,9 +48,9 @@ access:
   level: acesso-parcial
   note: Há fotos das obras e das casas, mas as obras não têm ficha individual.
 sample:
-  title: Página “O Acervo”
-  url: https://www.acervodalaje.com.br/o-acervo
-  seen: A página mostrou fotografias das duas casas e das obras, com créditos e a lista de artistas do Subúrbio presentes no acervo.
+  title: Coleção Zilda Paim
+  url: https://www.acervodalaje.com.br/colecao-zilda-paim
+  seen: A página da galeria virtual trouxe um texto sobre as pinturas em madeira de Zilda Paim, adquiridas em 2011, e seis imagens com zoom identificadas só pelo código de catálogo (MAL_ZP_205 a MAL_ZP_210). Nenhuma obra da galeria tem página própria; consultamos a cópia de julho de 2026 no Internet Archive, porque o site bloqueou o acesso automatizado.
 sources:
   - text: Página inicial, sobre a galeria virtual de 2020
     url: https://www.acervodalaje.com.br/
@@ -69,8 +69,6 @@ screen:
   width: 1280
   height: 875
 checked_at: "2026-11-29"
-pending:
-  - Achar na galeria virtual uma obra com ficha própria para usar como amostra.
 created_at: "2026-11-21"
 updated_at: "2026-11-29"
 link_status: no-ar

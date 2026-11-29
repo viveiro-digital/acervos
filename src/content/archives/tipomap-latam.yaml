@@ -39,7 +39,7 @@ themes:
   - design-grafico
   - linguas
 formats:
-  - metadados
+  - imagem
   - texto
 period:
   start: 1990
@@ -50,7 +50,7 @@ maintainers:
   note: Reúne universidades do México, da Colômbia, do Chile e do Brasil e a Asociación Mexicana de Tipografía. O site fica hospedado na Universidad Autónoma de San Luis Potosí.
   source: https://tipomap.lat/mx/proyecto
 access:
-  level: so-metadados
+  level: acesso-parcial
 sample:
   title: Acarau Display
   url: https://tipomap.lat/br/font/acarau-display
