@@ -1,0 +1,59 @@
+id: obras-raras-fcp-para
+name: Obras Raras - Acervo Digital (Biblioteca Pública Arthur Vianna)
+short_name: Obras Raras Pará
+status: publicado
+axes: [ grafica, territorio ]
+kind: biblioteca
+summary:
+  text: Ambiente digital dedicado à preservação, organização e difusão do patrimônio bibliográfico raro e histórico
+  lang: pt
+  url: https://obrasraras.fcp.pa.gov.br/
+description: Livros raros, jornais, periódicos, álbuns, catálogos, manuscritos, legislação e relatórios sobre a memória do Pará. A Hemeroteca Digital lista 20 títulos de jornais e revistas, como Folha do Norte (Suplemento, Arte, Literatura), O Pimpão e Revista Familiar, cada um com seletor de anos e leitor online. A navegação é por categoria, autor ou busca.
+site: https://obrasraras.fcp.pa.gov.br/
+collection: https://obrasraras.fcp.pa.gov.br/periodicos.php?tipo=jornal
+sections:
+  - label: Hemeroteca Digital, jornais
+    url: https://obrasraras.fcp.pa.gov.br/periodicos.php?tipo=jornal
+    note: Grade com 20 títulos de jornais e revistas paraenses, cada um com capa e acesso às edições digitalizadas.
+  - label: Álbuns
+    url: https://obrasraras.fcp.pa.gov.br/pesquisa.php?modo=colecao&categoria=albuns
+    note: Álbuns ilustrados sobre o Pará, entre eles o Álbum de Belém de 1902.
+place:
+  countries: [ BR ]
+  region: Pará
+  city: Belém
+languages: [ pt ]
+types: [ jornais, publicacoes, documentos ]
+themes: [ territorio, cotidiano ]
+formats: [ imagem, texto ]
+maintainers:
+  kind: governo
+  name: Fundação Cultural do Estado do Pará (Biblioteca Pública Arthur Vianna)
+  note: O site é da Biblioteca Pública Arthur Vianna e leva o rodapé da Fundação Cultural do Estado do Pará e do Governo do Pará.
+  source: https://obrasraras.fcp.pa.gov.br/
+access:
+  level: abre-direto
+sample:
+  title: Folha do Norte - Suplemento, Arte, Literatura
+  url: https://obrasraras.fcp.pa.gov.br/periodico.php?id=8
+  seen: A página mostra a capa, a categoria Hemeroteca/Jornal, o seletor de anos de 1946 a 1951 e uma edição digital de 1951 com o botão "Ver edição", que abre o leitor da publicação.
+sources:
+  - text: Página inicial do acervo
+    url: https://obrasraras.fcp.pa.gov.br/
+  - text: Hemeroteca Digital, jornais
+    url: https://obrasraras.fcp.pa.gov.br/periodicos.php?tipo=jornal
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o número total de obras.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: obras-raras-fcp-para.jpg
+  page: https://obrasraras.fcp.pa.gov.br/periodicos.php?tipo=jornal
+  width: 980
+  height: 665
+screen:
+  file: obras-raras-fcp-para-detail.jpg
+  page: https://obrasraras.fcp.pa.gov.br/periodicos.php?tipo=jornal
+  width: 1280
+  height: 875

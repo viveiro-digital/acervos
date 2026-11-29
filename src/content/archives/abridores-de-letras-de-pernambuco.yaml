@@ -1,0 +1,62 @@
+id: abridores-de-letras-de-pernambuco
+name: Abridores de Letras de Pernambuco
+status: publicado
+axes: [ grafica ]
+kind: projeto-de-pesquisa
+summary:
+  text: O Projeto Abridores de Letras de Pernambuco tem como objetivo principal o mapeamento e análise da produção de letreiramentos populares e da profissão do pintor letrista no estado de Pernambuco
+  lang: pt
+  url: https://www.designvernacular.com.br/abridoresdeletras/o-projeto/
+description: "Fotografias de placas, fachadas, murais, letreiros de borracharia e pinturas de lameiras de caminhão em Recife, Gravatá, Caruaru, Arcoverde, Salgueiro e Petrolina, feitas entre 2008 e 2015. As fotos ficam separadas por cidade, com legenda de lugar e ano, e incluem retratos dos pintores e de suas ferramentas. Uma seção apresenta os pintores letristas entrevistados, com nome, bairro e trajetória no ofício."
+site: https://www.designvernacular.com.br/abridoresdeletras/
+collection: https://www.designvernacular.com.br/abridoresdeletras/acervo/
+sections:
+  - label: Pintores
+    url: https://www.designvernacular.com.br/abridoresdeletras/pintores/
+    note: Perfis dos pintores de letras entrevistados, por cidade, como Carioca e Ely Natividade, do Recife.
+  - label: Fotos de Caruaru
+    url: https://www.designvernacular.com.br/abridoresdeletras/acervodefotos/caruaru/
+    note: 22 fotos de 2013 com placas comerciais, lameiras e a banca do pintor Marcos, no bairro Guararapes.
+place:
+  countries: [ BR ]
+  region: Pernambuco
+languages: [ pt, en ]
+types: [ fotografia, tipografia ]
+themes: [ design-grafico, cultura-popular, trabalho ]
+formats: [ imagem, texto ]
+period:
+  start: 2008
+  end: 2015
+  note: Período do mapeamento nas seis cidades, segundo a página do projeto.
+maintainers:
+  kind: universidade
+  name: Fátima Finizola e Damião Santana, Núcleo de Design e Comunicação da UFPE (Campus do Agreste)
+  note: "O projeto nasceu no mestrado e doutorado de Fátima Finizola no PPG Design da UFPE, com orientação de Solange Coutinho e fotos de Damião Santana, e continua como pesquisa e extensão no Campus do Agreste, segundo a seção de equipe da página do projeto."
+  source: https://www.designvernacular.com.br/abridoresdeletras/o-projeto/
+access:
+  level: abre-direto
+rights:
+  text: Conteúdo e imagens podem ser usados em projetos sem fins lucrativos, sob licença CC BY-NC 4.0; outros usos pedem contato com a equipe.
+  url: https://www.designvernacular.com.br/abridoresdeletras/o-projeto/
+sample:
+  title: Placa comercial, Nossa Senhora das Dores, Caruaru-PE [2013]
+  url: https://www.designvernacular.com.br/abridoresdeletras/acervodefotos/caruaru/
+  seen: "A galeria de Caruaru abre com essa placa e segue com fachadas do Salgado, as lameiras pintadas por Marcos e fotos do pintor Freq, com a legenda \"In memoriam\"."
+sources:
+  - text: Página "O projeto", com objetivos, equipe, livro e exposições
+    url: https://www.designvernacular.com.br/abridoresdeletras/o-projeto/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o total de fotos publicadas.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: abridores-de-letras-de-pernambuco.jpg
+  page: https://www.designvernacular.com.br/abridoresdeletras/acervo/
+  width: 980
+  height: 665
+screen:
+  file: abridores-de-letras-de-pernambuco-detail.jpg
+  page: https://www.designvernacular.com.br/abridoresdeletras/acervo/
+  width: 1280
+  height: 875

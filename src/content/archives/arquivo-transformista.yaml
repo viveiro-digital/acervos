@@ -1,0 +1,78 @@
+id: arquivo-transformista
+name: Arquivo Transformista
+status: publicado
+axes:
+  - lgbt
+kind: arquivo
+summary:
+  text: Boates, teatros, bares, clubes, salões, pensões e outros lugares que fizeram parte da vida e das trajetórias de artistas e travestis tornam-se, aqui, também documentos de uma história que muitas vezes não foi registrada.
+  lang: pt
+  url: https://arquivotransformista.com.br/sobre/
+description: "Fotografias e depoimentos dos acervos pessoais de cinco artistas transformistas da noite paulistana: Divina Aloma, Kelly Cunha, Gretta Starr, Marcinha do Corintho e Victoria Principal. Cada foto traz a legenda na voz da artista, a década, a boate e os nomes de quem aparece na imagem. Além das coleções por artista, o site tem duas coleções transversais: Pessoas, com quem foi identificado nas fotos, e Locais de Memória, com as boates e teatros onde as cenas aconteceram."
+site: https://arquivotransformista.com.br/
+collection: https://arquivotransformista.com.br/acervo/
+sections:
+  - label: Divina Aloma
+    url: https://arquivotransformista.com.br/divina-aloma/
+    note: Fotos de shows na boate Medieval, com legendas em que a própria Divina Aloma conta a cena.
+  - label: Pessoas
+    url: https://arquivotransformista.com.br/colecao-pessoas/
+    note: Artistas, dançarinos e travestis reconhecidos nas fotos, cada um com as imagens em que aparece.
+place:
+  countries:
+    - BR
+  region: São Paulo
+  city: São Paulo
+languages:
+  - pt
+types:
+  - fotografia
+  - historia-oral
+themes:
+  - memoria-lgbt
+  - memoria-trans
+formats:
+  - imagem
+  - texto
+period:
+  start: 1970
+  end: 1989
+  note: "Anos 1970 e 1980, segundo o texto de lançamento publicado pelo grupo Acervos Digitais e Pesquisa da FAU-USP."
+size: "Mais de 250 fotografias e depoimentos, segundo o texto de lançamento; em novembro de 2026 só a coleção de Divina Aloma tinha itens publicados (12)."
+maintainers:
+  kind: comunitario
+  name: Acervo Bajubá
+  note: Projeto do Acervo Bajubá, arquivo comunitário de memória LGBT+, feito em parceria com o Memorial da Resistência de São Paulo, segundo a Revista Fórum. O site não traz créditos da equipe; o rodapé credita só o desenvolvimento a Philipe Felix.
+  source: https://revistaforum.com.br/lgbtqiap/acervo-bajuba-lanca-arquivo-transformista-que-celebra-a-memoria-da-arte-transformista-em-sp/
+access:
+  level: acesso-parcial
+  note: As coleções de Kelly Cunha, Gretta Starr, Marcinha do Corintho e Victoria Principal aparecem na página do acervo, mas ainda sem itens publicados.
+rights:
+  text: O acesso ao conteúdo do site não implica autorização para sua reprodução, publicação ou utilização. Qualquer uso pede autorização prévia da coordenação do projeto.
+  url: https://arquivotransformista.com.br/direito-e-uso-de-imagens-do-arquivo-transformista/
+care: As fotos vêm dos acervos pessoais das artistas e mostram outras pessoas da cena, algumas mortas na epidemia de aids, segundo o site. O projeto pede autorização para qualquer reprodução.
+sample:
+  title: CDA_000012
+  url: https://arquivotransformista.com.br/divina-aloma/cda_000012/
+  seen: Foto de um número inspirado em Josephine Baker na boate Medieval, década de 1970, com legenda de Divina Aloma e os nomes de Calé, Raymundo de Souza e Zeca.
+sources:
+  - text: Texto de lançamento no site Acervos Digitais e Pesquisa (FAU-USP), 4 de novembro de 2025
+    url: https://www.acervosdigitais.fau.usp.br/arquivo-transformista/
+  - text: Revista Fórum, 20 de outubro de 2025
+    url: https://revistaforum.com.br/lgbtqiap/acervo-bajuba-lanca-arquivo-transformista-que-celebra-a-memoria-da-arte-transformista-em-sp/
+checked_at: "2026-11-29"
+pending:
+  - O site não diz quem coordena o projeto nem quem o financia.
+  - O texto de lançamento fala em mais de 250 fotos; o site publicava 12 itens de acervo em novembro de 2026.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: arquivo-transformista.jpg
+  page: https://arquivotransformista.com.br/acervo/
+  width: 980
+  height: 665
+screen:
+  file: arquivo-transformista-detail.jpg
+  page: https://arquivotransformista.com.br/acervo/
+  width: 1280
+  height: 875

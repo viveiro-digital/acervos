@@ -1,0 +1,71 @@
+id: jongo-da-serrinha
+name: Centro de Memória do Jongo da Serrinha
+short_name: Jongo da Serrinha
+alternative_names:
+  - Acervo Jongo da Serrinha
+  - Acervo Tia Maria do Jongo
+status: publicado
+axes: [ negra, territorio ]
+kind: centro-de-documentacao
+summary:
+  text: O Centro de Memória do Jongo da Serrinha, localizado no coração do Morro da Serrinha, em Madureira (Rio de Janeiro), é um território vivo de resistência, afeto e "escrevivência".
+  lang: pt
+  url: https://jongodaserrinha.org/acervojds/
+description: "O acervo online parte do arquivo pessoal de Tia Maria do Jongo (Maria de Lourdes Mendes), fundadora do Império Serrano e do Jongo da Serrinha, morta em 2019 aos 98 anos, que deixou cerca de 25 cadernos, fotografias, figurinos e documentos guardados em caixas. As fotos foram identificadas em Rodas de Identificação com moradores e mestres, pela metodologia do Inventário Participativo. O site, feito em Tainacan, tem a Coleção Tia Maria do Jongo e a Coleção Terreiro Tia Eva Emely | Quilombinho; cada item traz descrição, nota histórica, data, autoria atribuída, texto alternativo e, em vários casos, audiodescrição em áudio."
+site: https://jongodaserrinha.org/
+collection: https://jongodaserrinha.org/acervojds/
+sections:
+  - label: Coleção Tia Maria do Jongo
+    url: https://jongodaserrinha.org/colecao-tia-maria-do-jongo/
+    note: Fotos de Tia Maria em casa, no quintal, com fantasias de baiana do Império Serrano e com a família, além de capas de disco; 84 itens publicados.
+  - label: Coleção Terreiro Tia Eva Emely | Quilombinho
+    url: https://jongodaserrinha.org/colecoes/colecao-terreiro-tia-eva-emely-quilombinho/
+    note: Registros da casa de Dona Conceição, irmã de Tia Maria, reformada em 2021 para guardar a memória da família; 16 itens publicados.
+  - label: Blog do Acervo
+    url: https://jongodaserrinha.org/category/acervo-jds/
+    note: Relatos das etapas do projeto, das visitas de escolas e da apresentação dos resultados na UFF.
+place:
+  countries: [ BR ]
+  region: Rio de Janeiro
+  city: Rio de Janeiro
+languages: [ pt ]
+types: [ fotografia, documentos ]
+themes: [ cultura-popular, musica, periferias ]
+formats: [ imagem, texto, audio ]
+period:
+  start: 1979
+  note: "A data mais antiga conferida num item é 1979; o arquivo de Tia Maria cobre mais de 60 anos de jongo na Serrinha, segundo o site."
+size: "84 itens na Coleção Tia Maria do Jongo e 16 na Coleção Quilombinho, segundo a plataforma. O projeto prevê catalogar 350 itens e digitalizar 100."
+maintainers:
+  kind: comunitario
+  name: Associação Grupo Cultural Jongo da Serrinha
+  note: O centro de memória fica no Morro da Serrinha e o trabalho de catalogação envolve mestres, griôs e moradores. O inventário em andamento tem apoio de termo de fomento federal (nº 977761/2025), com reconhecimento do Ibram citado pelo site.
+  source: https://jongodaserrinha.org/acervojds/
+access:
+  level: abre-direto
+  note: Itens com imagem ampliável e metadados; parte tem arquivo de áudio com a descrição da foto.
+care: As fotos mostram famílias da Serrinha, muitas com crianças e pessoas identificadas pelo nome. A identificação foi feita pela própria comunidade.
+sample:
+  title: Coleção baianas (Tia Maria sorrindo com fantasia de baiana)
+  url: https://jongodaserrinha.org/rio-de-janeiro/tia-maria-com-fantasia-de-baiana/
+  seen: Página do item com a foto, identificador 0000013, data de 1979, autoria atribuída a Ivanzinho, nota sobre a prova das fantasias no quintal antes do carnaval e arquivo de áudio com a descrição.
+sources:
+  - text: Página "Centro de Memória", com o projeto de Inventário Participativo
+    url: https://jongodaserrinha.org/acervojds/
+  - text: Página "Acervo Tia Maria do Jongo"
+    url: https://jongodaserrinha.org/acervo/
+checked_at: "2026-11-29"
+pending:
+  - O site não diz quantos dos 100 documentos previstos já estão digitalizados.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: jongo-da-serrinha.jpg
+  page: https://jongodaserrinha.org/acervojds/
+  width: 980
+  height: 665
+screen:
+  file: jongo-da-serrinha-detail.jpg
+  page: https://jongodaserrinha.org/acervojds/
+  width: 1280
+  height: 875

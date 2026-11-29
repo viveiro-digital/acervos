@@ -1,0 +1,62 @@
+id: museu-virtual-ampf-mairinque
+name: Museu Virtual A.M.P.F. - Mairinque
+short_name: Museu Virtual AMPF
+status: publicado
+axes: [ territorio ]
+kind: museu
+summary:
+  text: Resgatar a história de Mairinque e sua origem ferroviária através da preservação material e imaterial do patrimônio histórico, cultural e arquitetônico de nossa região
+  lang: pt
+  url: https://ampfmairinque.org/sobre/
+description: O site reúne um acervo de peças ferroviárias catalogado no Tainacan, com objetos de trabalho como relógios de ponto e máquinas de escrever, cada um com número de patrimônio, materiais, dimensões e estado de conservação. Uma galeria de fotos históricas mostra a estação de Mairinque, projeto de Victor Dubugras inaugurado em 1906, a vila ferroviária, o ramal Mayrink-Santos construído entre 1927 e 1937 e outros pontos da cidade. Há ainda textos sobre a Estrada de Ferro Sorocabana, um canal de vídeos (TV AMPF) e uma página de músicas da cidade.
+site: https://ampfmairinque.org/
+collection: https://ampfmairinque.org/acervo-ferroviario/
+sections:
+  - label: Acervo fotográfico histórico
+    url: https://ampfmairinque.org/acervo-fotografico-historico/
+    note: Galeria com cerca de 46 fotos de Mairinque, da estação de 1906 à construção da prefeitura nos anos 1970, com legendas.
+  - label: A vida da Sorocabana
+    url: https://ampfmairinque.org/a-vida-da-sorocabana/
+    note: Texto de Carlinhos Perez sobre as gestões da Estrada de Ferro Sorocabana desde 1875, parte da reedição de matérias do jornalista Luiz Laerte Fontes sobre as origens de Mairinque.
+place:
+  countries: [ BR ]
+  region: São Paulo
+  city: Mairinque
+languages: [ pt ]
+types: [ objetos, fotografia ]
+themes: [ trabalho, territorio ]
+formats: [ imagem, texto ]
+size: "142 peças no acervo ferroviário, segundo a contagem da plataforma Tainacan do site em novembro de 2026."
+maintainers:
+  kind: ong
+  name: Associação Mairinquense de Preservação Ferroviária (A.M.P.F.)
+  note: Entidade civil sem fins lucrativos constituída em 11 de julho de 2006, que tem como missão valorizar o ferroviário e seu trabalho e resgatar a origem ferroviária de Mairinque. A catalogação das peças é creditada ao museólogo Rubens Ramos.
+  source: https://ampfmairinque.org/sobre/
+access:
+  level: abre-direto
+sample:
+  title: Relógio de ponto
+  url: https://ampfmairinque.org/acervo-ferroviario/relogio-de-ponto-2/
+  seen: Foto de um relógio de ponto verde, de metal, número de patrimônio AMPF_0140, datado da segunda metade do século XX, com dimensões e estado de conservação regular.
+sources:
+  - text: Página "Sobre", com a história e a diretoria da associação
+    url: https://ampfmairinque.org/sobre/
+  - text: Página inicial, com a apresentação do projeto do museu virtual
+    url: https://ampfmairinque.org/
+checked_at: "2026-11-29"
+pending:
+  - As peças do acervo ferroviário não informam origem, doador nem a ferrovia de onde vieram.
+  - Só uma foto da galeria histórica tem crédito (acervo particular de Oswaldo Martins); o site não declara licença de uso.
+  - Os depoimentos de ferroviários anunciados na página inicial não foram localizados.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: museu-virtual-ampf-mairinque.jpg
+  page: https://ampfmairinque.org/acervo-ferroviario/
+  width: 980
+  height: 665
+screen:
+  file: museu-virtual-ampf-mairinque-detail.jpg
+  page: https://ampfmairinque.org/acervo-ferroviario/
+  width: 1280
+  height: 875

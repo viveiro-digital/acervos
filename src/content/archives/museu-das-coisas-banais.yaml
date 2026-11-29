@@ -1,0 +1,64 @@
+id: museu-das-coisas-banais
+name: Museu das Coisas Banais
+short_name: MCB
+status: publicado
+axes: [ territorio ]
+kind: museu
+summary:
+  text: O Museu das Coisas Banais é dedicado às memórias afetivas aqui manifestas por meio de objetos.
+  lang: pt
+  url: https://museudascoisasbanais.com.br/
+description: Museu virtual criado em 2014 com objetos do dia a dia enviados por qualquer pessoa, cada um com foto e um relato de quem o guardou, como uma toalhinha em ponto de cruz da avó ou a máquina de costura de uma bisavó. O acervo, montado no Tainacan, se divide em cinco coleções (Eventos, Lugares, Pessoas, Sentimentos e Trecos, troços e coisas), e os itens trazem o nome de quem doou e a cidade. Há também exposições virtuais, entre elas uma sobre memória do refúgio e da migração em objetos.
+site: https://museudascoisasbanais.com.br/
+collection: https://museudascoisasbanais.com.br/acervo
+sections:
+  - label: Compartilhe seu objeto
+    url: https://museudascoisasbanais.com.br/compartilhe
+    note: Formulário para enviar foto e relato de um objeto pessoal ao museu.
+  - label: Memória do refúgio e da migração
+    url: https://museudascoisasbanais.com.br/exposicao/memoria-do-refugio-e-da-migracao-em-objetos
+    note: Exposição virtual com objetos ligados a experiências de refúgio e migração.
+place:
+  countries: [ BR ]
+  region: Rio Grande do Sul
+  city: Pelotas
+languages: [ pt ]
+types: [ objetos, fotografia ]
+themes: [ cotidiano, migracao ]
+formats: [ imagem, texto ]
+period:
+  start: 2014
+  note: "Ano de criação do museu virtual, segundo a página do projeto."
+size: "852 itens publicados, segundo a contagem da plataforma Tainacan do site em novembro de 2026."
+maintainers:
+  kind: universidade
+  name: Departamento de Museologia, Conservação e Restauro (ICH/UFPel)
+  note: Projeto de extensão do Departamento de Museologia, Conservação e Restauro do Instituto de Ciências Humanas da Universidade Federal de Pelotas, coordenado por Juliane Serres. A equipe reúne docentes, estudantes e colaboradores sem vínculo com a universidade; os objetos vêm de pessoas que os enviam pelo site.
+  source: https://museudascoisasbanais.com.br/equipe
+access:
+  level: abre-direto
+care: Os relatos falam de familiares, lutos e doenças, e trazem o nome de quem doou e a cidade.
+sample:
+  title: Costurando com as memórias da bisa
+  url: https://museudascoisasbanais.com.br/acervo/pessoas/costurando-com-as-memorias-da-bisa/
+  seen: Foto de uma máquina de costura Müller Dresden com etiqueta "COSTURA BISA FRANCISCA" e relato de que ela fazia paletós e calças para fazendeiros de Cambuí e Camanducaia, no sul de Minas; doação registrada em Bragança Paulista (SP).
+sources:
+  - text: Página "O Museu", com projeto e missão
+    url: https://museudascoisasbanais.com.br/museu
+  - text: Página "Equipe"
+    url: https://museudascoisasbanais.com.br/equipe
+checked_at: "2026-11-29"
+pending:
+  - O site não declara licença de uso das fotos e relatos.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: museu-das-coisas-banais.jpg
+  page: https://museudascoisasbanais.com.br/acervo
+  width: 980
+  height: 665
+screen:
+  file: museu-das-coisas-banais-detail.jpg
+  page: https://museudascoisasbanais.com.br/acervo
+  width: 1280
+  height: 875

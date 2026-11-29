@@ -1,0 +1,55 @@
+id: brega-pop
+name: Brega Pop - Música Paraense
+short_name: Brega Pop
+status: publicado
+axes: [ som ]
+kind: acervo
+summary:
+  text: Este site é uma produção independente com o objetivo de divulgar a música paraense.
+  lang: pt
+  url: https://bregapop.com/
+description: Site sobre a música do Pará, com áudios, vídeos, artistas, letras e cifras de brega, melody, tecnobrega, carimbó, guitarrada, lambada e outros ritmos. A seção História reúne cerca de 40 textos de pesquisadores e jornalistas sobre o brega, o calypso e as aparelhagens. O rodapé indica direitos de 1999 a 2026.
+site: https://bregapop.com/
+collection: https://bregapop.com/historia
+sections:
+  - label: História
+    url: https://bregapop.com/historia
+    note: Cerca de 40 textos organizados por autor, entre eles Hermano Vianna, Expedito Leandro Silva e Carlos Alberto de Aguiar, sobre brega, calypso, tecnobrega e aparelhagens.
+place:
+  countries: [ BR ]
+  region: Pará
+languages: [ pt ]
+types: [ som, audiovisual, publicacoes ]
+themes: [ musica, cultura-popular ]
+formats: [ audio, video, texto ]
+maintainers:
+  kind: independente
+  note: O site se declara produção independente e não identifica quem o mantém.
+  source: https://bregapop.com/
+access:
+  level: abre-direto
+sample:
+  title: Isso é Calypso - ou A Lua Não Me Traiu, de Hermano Vianna
+  url: https://bregapop.com/servicos/historia/321-hermano-vianna/6239-isso-e-calypso-ou-a-lua-nao-me-traiu-hermano-vianna
+  seen: Texto que começa com "Eu estava em Manaus, lá por volta de 1997, quando ouvi Chimbinha pela primeira vez." A página não traz data e indica o Overmundo como fonte.
+sources:
+  - text: Página inicial
+    url: https://bregapop.com/
+  - text: Seção História
+    url: https://bregapop.com/historia
+checked_at: "2026-11-29"
+pending:
+  - O site não diz quem o criou nem a data de início; o ano de 1999 vem apenas do aviso de direitos no rodapé.
+  - Os áudios e vídeos não foram abertos um a um.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: brega-pop.jpg
+  page: https://bregapop.com/historia
+  width: 980
+  height: 665
+screen:
+  file: brega-pop-detail.jpg
+  page: https://bregapop.com/historia
+  width: 1280
+  height: 875

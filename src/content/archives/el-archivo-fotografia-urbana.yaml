@@ -1,7 +1,7 @@
 id: el-archivo-fotografia-urbana
 name: Archivo Fotografía Urbana
 short_name: El Archivo
-status: rascunho
+status: publicado
 axes: [ grafica ]
 kind: arquivo
 summary:
@@ -45,3 +45,13 @@ pending:
 created_at: "2026-11-29"
 updated_at: "2026-11-29"
 link_status: no-ar
+cover:
+  file: el-archivo-fotografia-urbana.jpg
+  page: https://web.archive.org/web/20260907032251if_/https://elarchivo.org/fondo-digital/
+  width: 980
+  height: 665
+screen:
+  file: el-archivo-fotografia-urbana-detail.jpg
+  page: https://web.archive.org/web/20260907032251if_/https://elarchivo.org/fondo-digital/
+  width: 1280
+  height: 875

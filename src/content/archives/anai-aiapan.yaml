@@ -1,0 +1,68 @@
+id: anai-aiapan
+name: Aiapan – Acervo Indigenista Ângelo Pankararé
+short_name: Acervo da Anaí
+status: publicado
+axes: [ indigena, movimentos ]
+kind: acervo
+summary:
+  text: "O Aiapan – Acervo Indigenista Ângelo Pankararé é o acervo de documentos da Anaí. Possui mais de três mil documentos textuais e mais de mil documentos audiovisuais arquivados"
+  lang: pt
+  url: https://anaind.org.br/sobre-o-acervo/
+description: "Documentos produzidos ou reunidos pela Anaí sobretudo nos anos 1980 e 1990, sobre os povos indígenas da Bahia e do Nordeste e o movimento indigenista no fim da ditadura. A parte textual foi digitalizada em 2022 com o Armazém Memória e é lida no leitor DocReader, com busca no texto. As fotografias, a maior parte de Marco Aurélio Martins em viagens a aldeias da Bahia e do Nordeste, estão em álbuns compartilhados do Google Fotos e vêm sendo legendadas aos poucos. O nome homenageia Ângelo Pereira Xavier Pankararé, assassinado em dezembro de 1979, dias depois da fundação da Anaí."
+site: https://anaind.org.br/
+collection: https://anaind.org.br/sobre-o-acervo/
+sections:
+  - label: Documentos
+    url: https://anaind.org.br/documentos/
+    note: Leva ao leitor do Armazém Memória, onde o fundo da Anaí tem cerca de 42 mil páginas digitalizadas, pesquisáveis por palavra.
+  - label: Fotos
+    url: https://anaind.org.br/fotos/
+    note: Álbuns de Marco Aurélio Martins dos anos 1980 e 1990 e álbuns recentes, como a I e a II Marcha das Mulheres Indígenas e o I Festival de Samba Indígena e Cultura Pataxó.
+place:
+  countries: [ BR ]
+  region: Bahia e Nordeste
+  city: Salvador
+languages: [ pt ]
+types: [ documentos, fotografia, publicacoes ]
+themes: [ indigena, territorio, ditadura ]
+formats: [ imagem, pdf, texto ]
+period:
+  start: 1979
+  note: "Segundo o site, a maior parte do material é das décadas de 1980 e 1990."
+size: "Mais de 3 mil documentos textuais e mais de mil documentos audiovisuais, segundo o site; o leitor do Armazém Memória mostra 42.363 páginas no fundo da Anaí."
+maintainers:
+  kind: ong
+  name: Anaí – Associação Nacional de Ação Indigenista
+  note: "Organização não governamental com sede em Salvador, criada em 1979. Segundo o site, a organização dos documentos textuais se deve a Rosa Costa, coordenadora executiva de 1987 a 2005; a digitalização das fotos veio de um edital da Bahia de 2016 e a dos documentos, de parceria com o Armazém Memória em 2022."
+  source: https://anaind.org.br/sobre-a-salvaguarda-do-acervo/
+access:
+  level: abre-direto
+  note: As fotos ficam no Google Fotos e os documentos no leitor DocReader do Armazém Memória, ambos fora do site da Anaí.
+care: "Os documentos tratam de conflitos de terra, assassinatos de lideranças e perseguições a povos indígenas, e as fotos mostram pessoas de várias comunidades, muitas ainda sem identificação nas legendas."
+sample:
+  title: "Acervo Anaí • Créditos: Marco Aurélio Martins"
+  url: https://photos.app.goo.gl/KfEr6dTTiY1b4X2N6
+  seen: "Álbum compartilhado no Google Fotos, aberto a partir do botão Ver Galeria da página Fotos, com dezenas de fotografias do acervo da Anaí."
+sources:
+  - text: Página "Sobre o Acervo"
+    url: https://anaind.org.br/sobre-o-acervo/
+  - text: Página "Sobre a Salvaguarda do Acervo"
+    url: https://anaind.org.br/sobre-a-salvaguarda-do-acervo/
+  - text: Página "Apresentação" da Anaí
+    url: https://anaind.org.br/apresentacao/
+checked_at: "2026-11-29"
+pending:
+  - Não foi possível abrir um documento específico no DocReader, só a lista de fundos; conferir uma página digitalizada.
+  - Conferir quantas fotos já estão publicadas e legendadas.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: anai-aiapan.jpg
+  page: https://anaind.org.br/sobre-o-acervo/
+  width: 980
+  height: 665
+screen:
+  file: anai-aiapan-detail.jpg
+  page: https://anaind.org.br/sobre-o-acervo/
+  width: 1280
+  height: 875

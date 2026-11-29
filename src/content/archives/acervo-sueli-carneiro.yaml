@@ -1,0 +1,73 @@
+id: acervo-sueli-carneiro
+name: Acervo Sueli Carneiro
+status: publicado
+axes:
+  - feminista
+  - negra
+  - movimentos
+kind: acervo
+summary:
+  text: Os documentos reunidos por Sueli Carneiro ao longo de sua trajetória encontram-se aqui disponibilizados em formato digital, acompanhados das referências dos livros que compõem sua biblioteca pessoal.
+  lang: pt
+  url: https://acervo.casasuelicarneiro.org.br/
+description: "Arquivo pessoal e biblioteca da filósofa e ativista Sueli Carneiro, com documentos do ativismo dela desde os anos 1970: folhetos de eventos, cartas, textos, fotografias e artigos de jornal. O arquivo está dividido nos grupos Ativismo, Geledés, Vida Civil e Vida Profissional, e cada item tem descrição, data, local e tipo documental; a biblioteca aparece só como referência dos livros e periódicos. Documentalistas da Casa montaram exposições virtuais a partir do acervo, como uma sobre Lélia Gonzalez e outra sobre os Cadernos Geledés."
+site: https://casasuelicarneiro.org.br/
+collection: https://acervo.casasuelicarneiro.org.br/acervo?secao=arquivo
+sections:
+  - label: Lélia Gonzalez no acervo de Sueli Carneiro
+    url: https://acervo.casasuelicarneiro.org.br/exposicao-virtual/lelia-gonzalez-no-acervo-de-sueli-carneiro
+    note: Exposição virtual com artigos, manuscritos, folhetos e um cartaz ligados a Lélia Gonzalez, incluindo o manuscrito de "Enegrecendo o Feminismo".
+  - label: Cadernos Geledés
+    url: https://acervo.casasuelicarneiro.org.br/exposicao-virtual/cadernos-geledes
+    note: Exposição virtual sobre os cadernos publicados pelo Geledés - Instituto da Mulher Negra, sobre direitos da população negra e saúde da mulher negra.
+place:
+  countries:
+    - BR
+  region: São Paulo
+  city: São Paulo
+languages:
+  - pt
+types:
+  - documentos
+  - jornais
+  - fotografia
+  - publicacoes
+themes:
+  - feminismos
+  - movimento-negro
+formats:
+  - imagem
+  - texto
+  - metadados
+size: "2.597 documentos de arquivo e 1.494 registros de biblioteca (1.184 livros e 310 periódicos), segundo os contadores da página inicial em novembro de 2026."
+maintainers:
+  kind: ong
+  name: Casa Sueli Carneiro
+  note: A Casa Sueli Carneiro organiza o acervo desde setembro de 2021, em acordo com Sueli Carneiro, que cedeu os direitos de uso, digitalização e publicação. A Casa funciona na antiga casa dela, em São Paulo, e o trabalho de organização serviu também para formar mulheres negras em arquivologia, segundo o site.
+  source: https://acervo.casasuelicarneiro.org.br/sobre
+access:
+  level: acesso-parcial
+  note: Parte dos itens do arquivo mostra a imagem do documento; outros têm só a descrição. Os livros da biblioteca aparecem só como referência.
+care: Sueli Carneiro e a família decidem quais documentos ficam públicos, segundo a página do projeto. Há documentos da vida civil e cartas pessoais.
+sample:
+  title: Aliança de parentesco (ASC_002604)
+  url: https://acervo.casasuelicarneiro.org.br/item/arquivo/asc_002604
+  seen: Imagem da página de Opinião do Correio Braziliense de 24 de julho de 2004 com o artigo de Sueli Carneiro sobre uma aliança entre mulheres indígenas e negras, com descrição e série.
+sources:
+  - text: Página "Sobre o projeto", com a história e o método de organização do acervo
+    url: https://acervo.casasuelicarneiro.org.br/sobre
+  - text: Ficha técnica, com a equipe e as instituições parceiras
+    url: https://acervo.casasuelicarneiro.org.br/ficha-tecnica
+checked_at: "2026-11-29"
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: acervo-sueli-carneiro.jpg
+  page: https://acervo.casasuelicarneiro.org.br/acervo?secao=arquivo
+  width: 980
+  height: 665
+screen:
+  file: acervo-sueli-carneiro-detail.jpg
+  page: https://acervo.casasuelicarneiro.org.br/acervo?secao=arquivo
+  width: 1280
+  height: 875

@@ -1,0 +1,73 @@
+id: acervo-lgbti-leci-brandao
+name: Acervo LGBTI+ Leci Brandão
+status: publicado
+axes:
+  - lgbt
+  - movimentos
+kind: acervo
+summary:
+  text: O Acervo LGBTI+ Leci Brandão é um acervo digital que tem como objetivo preservar e difundir a memória da cultura e do movimento LGBTI+ brasileiro por meio de fotografias, peças gráficas e imagens da imprensa
+  lang: pt
+  url: https://miradacoletiva.com.br/acervo/
+description: "Fotografias de atos, paradas e inaugurações do movimento LGBTI+, quase todas do Distrito Federal, vindas de acervos particulares de militantes, como o de Melissa Navarro, com fotos de 2008 da inauguração do Centro de Referência em Direitos LGBTTT de Brasília. As imagens ficam num perfil do Flickr, em álbuns por estado: em novembro de 2026 o álbum Distrito Federal tinha 74 fotos e os demais estados, de uma a quatro. Cada legenda traz o ano, o evento e o acervo de origem. O site da Mirada Coletiva tem ainda uma cronologia do movimento LGBTI+ brasileiro desde os anos 1960."
+site: https://miradacoletiva.com.br/
+collection: https://www.flickr.com/photos/205112474@N04/albums
+sections:
+  - label: Distrito Federal
+    url: https://www.flickr.com/photos/205112474@N04/albums/72177720336787420
+    note: Álbum com a maior parte do acervo, fotos de eventos e grupos LGBTI+ de Brasília, entre eles o Coturno de Vênus e o núcleo de lésbicas do Estruturação.
+  - label: Cronologia LGBTI+
+    url: https://miradacoletiva.com.br/cronologia-2/
+    note: Linha do tempo do movimento LGBTI+ brasileiro a partir dos anos 1960, separada em organizações, acontecimentos históricos e marcos legais.
+place:
+  countries:
+    - BR
+  region: Distrito Federal
+  city: Brasília
+languages:
+  - pt
+types:
+  - fotografia
+themes:
+  - memoria-lgbt
+  - memoria-lesbica
+formats:
+  - imagem
+size: "109 fotos no Flickr em novembro de 2026."
+maintainers:
+  kind: coletivo
+  name: Mirada Coletiva
+  note: Organização sem fins lucrativos fundada por Nina Ferreira e Lélia de Castro, ativa desde 2021 com atividades de cultura, memória e saúde da população LGBTI+. O acervo começou em 2025 com recursos do Fundo de Apoio à Cultura do Distrito Federal e aceita doação de materiais por formulário.
+  source: https://miradacoletiva.com.br/quem-somos/
+access:
+  level: abre-direto
+  note: As fotos abrem no Flickr, sem cadastro. O acervo não permite download.
+rights:
+  text: O Acervo LGBTI+ Leci Brandão não permite o download das imagens presentes no acervo. Caso deseje utilizar alguma das imagens, fale com a gente no coletiva.mirada@gmail.com
+  url: https://miradacoletiva.com.br/acervo/
+sample:
+  title: 2008. inauguração do Centro de Referência em Direitos LGBTTT de Brasília - Coturno de Vênus
+  url: https://www.flickr.com/photos/205112474@N04/55647065056/
+  seen: Foto da inauguração do centro de referência, do acervo particular de Melissa Navarro, no álbum Distrito Federal, com licença "Todos os direitos reservados".
+sources:
+  - text: Página do acervo no site da Mirada Coletiva
+    url: https://miradacoletiva.com.br/acervo/
+  - text: Página "Quem somos" da Mirada Coletiva
+    url: https://miradacoletiva.com.br/quem-somos/
+  - text: Correio da Manhã sobre a exposição do acervo no Espaço Cultural Renato Russo, novembro de 2026
+    url: https://www.correiodamanha.com.br/nacional/distrito-federal/cultura-df/2026/11/amp/334817-luta-lgbti-ocupa-os-vidros-do-renato-russo.html
+checked_at: "2026-11-29"
+pending:
+  - O site fala em peças gráficas e imagens da imprensa, mas o Flickr só foi conferido nas fotos do álbum Distrito Federal.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: acervo-lgbti-leci-brandao.jpg
+  page: https://www.flickr.com/photos/205112474@N04/albums
+  width: 980
+  height: 665
+screen:
+  file: acervo-lgbti-leci-brandao-detail.jpg
+  page: https://www.flickr.com/photos/205112474@N04/albums
+  width: 1280
+  height: 875

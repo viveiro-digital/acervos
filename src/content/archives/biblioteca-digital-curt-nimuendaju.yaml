@@ -1,0 +1,55 @@
+id: biblioteca-digital-curt-nimuendaju
+name: Biblioteca Digital Curt Nimuendajú
+status: publicado
+axes: [ indigena ]
+kind: biblioteca
+summary:
+  text: "A Biblioteca Digital Curt Nimuendaju é um repositório de recursos sobre línguas e culturas indígenas sul-americanas, incluindo livros raros, artigos, dissertações e teses"
+  lang: pt
+  url: https://www.etnolinguistica.org/
+description: "Reúne em PDF livros de edição esgotada, artigos, teses, dicionários e gramáticas de línguas indígenas da América do Sul, com a maior parte do material sobre o Brasil. Cada item tem página própria com referência bibliográfica, etiquetas por língua e povo e o arquivo para baixar. Também publica os Cadernos de Etnolingüística e mantém um cadastro de pesquisadores de línguas indígenas sul-americanas, com 272 perfis segundo o site."
+site: https://www.etnolinguistica.org/
+collection: https://www.etnolinguistica.org/index:bib
+sections:
+  - label: Etiquetas
+    url: https://www.etnolinguistica.org/index:tags
+    note: Índice das etiquetas por língua, família linguística e povo, que leva à lista de documentos de cada uma.
+  - label: Cadernos de Etnolingüística
+    url: https://www.etnolinguistica.org/cadernos
+    note: Revista online da mesma rede, com os números publicados e os artigos em PDF.
+place:
+  countries: [ BR, LATAM ]
+languages: [ pt, es, en ]
+types: [ publicacoes, dicionarios, documentos ]
+themes: [ indigena, linguas ]
+formats: [ pdf, texto ]
+maintainers:
+  kind: independente
+  name: Rede Etnolinguistica.Org
+  note: "O site diz que a biblioteca é uma iniciativa da rede Etnolinguistica.Org e pede que contribuições sejam enviadas aos administradores, mas não informa nomes nem vínculo institucional."
+  source: https://www.etnolinguistica.org/index:projeto
+access:
+  level: abre-direto
+sample:
+  title: Memórias e Dicionário Guató de Mathôdjárho (Ferreira 2026)
+  url: https://www.etnolinguistica.org/biblio:ferreira-2026-memorias
+  seen: "Página do livro de Dalva Maria de Souza Ferreira e outros autores (Nagô Editora, 2026), com etiqueta guató e um PDF de 25,57 MB para baixar."
+sources:
+  - text: Página "Sobre a Biblioteca"
+    url: https://www.etnolinguistica.org/index:projeto
+checked_at: "2026-11-29"
+pending:
+  - O site avisa que está migrando para a plataforma Tainacan; conferir se os endereços dos itens vão mudar.
+  - Conferir o número total de documentos, que o site não informa.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: biblioteca-digital-curt-nimuendaju.jpg
+  page: https://www.etnolinguistica.org/index:bib
+  width: 980
+  height: 665
+screen:
+  file: biblioteca-digital-curt-nimuendaju-detail.jpg
+  page: https://www.etnolinguistica.org/index:bib
+  width: 1280
+  height: 875

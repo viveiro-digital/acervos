@@ -1,0 +1,57 @@
+id: jornais-historicos-amapa
+name: Acervo Histórico Digital da Imprensa Oficial do Amapá
+short_name: Jornais históricos do Amapá
+status: publicado
+axes: [ grafica, territorio ]
+kind: acervo
+summary:
+  text: Acervo digital de edições semanais dos jornais oficiais Amapá e Novo Amapá, de 1945 a 1974, com um arquivo por edição.
+  lang: pt
+description: A página Acervo Histórico organiza as edições por ano, de 1945 a 1974, e por mês. Cada linha traz o número da edição, a data e um link "Abrir" que leva a um arquivo no Google Drive. O mesmo portal publica o Diário Oficial do estado.
+site: https://imprensaoficial.amapa.gov.br/
+collection: https://imprensaoficial.amapa.gov.br/acervo.html
+place:
+  countries: [ BR ]
+  region: Amapá
+  city: Macapá
+languages: [ pt ]
+types: [ jornais, documentos ]
+themes: [ territorio, cotidiano ]
+formats: [ pdf ]
+period:
+  start: 1945
+  end: 1974
+  note: Anos listados na página do acervo.
+maintainers:
+  kind: governo
+  name: Núcleo de Imprensa Oficial (NIO), governo do Amapá
+  note: O portal é do Núcleo de Imprensa Oficial do estado, que mantém o Diário Oficial e o acervo histórico.
+  source: https://imprensaoficial.amapa.gov.br/
+access:
+  level: abre-direto
+sample:
+  title: Edição nº 260, 04/03/1950
+  url: https://imprensaoficial.amapa.gov.br/acervo.html
+  seen: Ao escolher 1950 e março, a tabela mostra as edições nº 260 a 263, de 04, 11, 18 e 25/03/1950, cada uma com um link "Abrir" para um arquivo no Google Drive.
+sources:
+  - text: Página do acervo histórico digital
+    url: https://imprensaoficial.amapa.gov.br/acervo.html
+  - text: Portal da Imprensa Oficial do Amapá
+    url: https://imprensaoficial.amapa.gov.br/
+  - text: Notícia sobre a digitalização, Portal Amazônia
+    url: https://portalamazonia.com/cultura/amapa-acervo-jornais-historicos/
+checked_at: "2026-11-29"
+pending:
+  - Não foi conferido se todos os anos e meses têm todas as edições disponíveis.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: jornais-historicos-amapa.jpg
+  page: https://imprensaoficial.amapa.gov.br/acervo.html
+  width: 980
+  height: 665
+screen:
+  file: jornais-historicos-amapa-detail.jpg
+  page: https://imprensaoficial.amapa.gov.br/acervo.html
+  width: 1280
+  height: 875

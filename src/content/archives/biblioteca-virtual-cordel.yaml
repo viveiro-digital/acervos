@@ -1,0 +1,67 @@
+id: biblioteca-virtual-cordel
+name: Biblioteca Virtual Cordel
+status: publicado
+axes: [ grafica ]
+kind: biblioteca
+summary:
+  text: Acervo Raymond Cantel foi formado a partir da coleção de folhetos reunida por Raymond Cantel durante as suas viagens ao Brasil, desde 1959 até o início dos anos 80, sendo constituída por mais de 4000 documentos.
+  lang: pt
+  url: https://cordel.edel.univ-poitiers.fr/collections/show/3
+description: "Catálogo online dos folhetos de cordel que o professor francês Raymond Cantel comprou em viagens ao Brasil, com autor, cidade, editora, número de páginas e tipo de ilustração da capa. Parte dos folhetos tem as páginas digitalizadas e abre num leitor no próprio site; os demais aparecem só com a descrição. A busca aceita palavra-chave e há um mapa com a localização dos folhetos. Além dos folhetos brasileiros, o acervo tem livretos portugueses, franceses, espanhóis, catalães e italianos."
+site: https://cordel.edel.univ-poitiers.fr/
+collection: https://cordel.edel.univ-poitiers.fr/collections/show/3
+sections:
+  - label: Detalhes
+    url: https://cordel.edel.univ-poitiers.fr/detalhes
+    note: Texto sobre o projeto Corpus Cordel/Cantel, que digitalizou os folhetos e montou a catalogação por título, autor, tema, forma, lugar e ano.
+  - label: Mapa
+    url: https://cordel.edel.univ-poitiers.fr/geolocation/map/browse
+    note: Mapa com os folhetos posicionados pelo lugar de edição.
+place:
+  countries: [ BR ]
+  region: Nordeste
+languages: [ pt, fr ]
+types: [ cordel, publicacoes ]
+themes: [ cultura-popular, design-grafico ]
+formats: [ imagem, metadados ]
+period:
+  start: 1959
+  note: "A coleção foi reunida entre 1959 e o início dos anos 1980, segundo a página do acervo."
+size: "Mais de 4.000 documentos; a busca na coleção mostra 4.320, segundo o site."
+maintainers:
+  kind: universidade
+  name: Centre de Recherches Latino-Américaines (CRLA-Archivos), Université de Poitiers
+  note: "A família de Cantel doou a coleção à Universidade de Poitiers em 2001. O site foi ao ar em 2014 e as professoras Karina Marques e Angélica Amâncio são as responsáveis científicas, segundo a página do acervo."
+  source: https://cordel.edel.univ-poitiers.fr/collections/show/3
+access:
+  level: acesso-parcial
+  note: "Todas as descrições estão online, mas só alguns folhetos têm imagens. Os demais podem ser pedidos por e-mail às responsáveis, com assinatura de um termo de confidencialidade, segundo o site."
+rights:
+  text: "Os folhetos ficam acessíveis ao público conforme a situação dos direitos autorais o permitir, segundo a página Detalhes."
+  url: https://cordel.edel.univ-poitiers.fr/detalhes
+care: Muitos folhetos são de autores vivos ou com direitos em vigor; por isso a maior parte aparece só com a descrição.
+sample:
+  title: O casamento da raposa com o cão (Franklin Machado, Maxado Nordestino)
+  url: https://cordel.edel.univ-poitiers.fr/viewer/show/4649
+  seen: "O leitor abre a capa ilustrada por Maxado e a contracapa com o anúncio do Boletim Nacional de Cordel e o crédito da Gráfica e Editora GED, do Rio de Janeiro."
+sources:
+  - text: Página do Acervo Raymond Cantel, com a história da coleção e as regras de acesso
+    url: https://cordel.edel.univ-poitiers.fr/collections/show/3
+  - text: Página "Detalhes", sobre o projeto Corpus Cordel/Cantel
+    url: https://cordel.edel.univ-poitiers.fr/detalhes
+checked_at: "2026-11-29"
+pending:
+  - O site não informa quantos folhetos têm imagens disponíveis.
+  - Algumas páginas de folheto mostram erro de programação no campo de autor.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: biblioteca-virtual-cordel.jpg
+  page: https://cordel.edel.univ-poitiers.fr/collections/show/3
+  width: 980
+  height: 665
+screen:
+  file: biblioteca-virtual-cordel-detail.jpg
+  page: https://cordel.edel.univ-poitiers.fr/collections/show/3
+  width: 1280
+  height: 875

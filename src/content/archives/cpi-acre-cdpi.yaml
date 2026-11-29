@@ -1,0 +1,58 @@
+id: cpi-acre-cdpi
+name: Centro de Documentação e Pesquisa Indígena da CPI-Acre
+short_name: CDPI / CPI-Acre
+status: publicado
+axes: [ indigena ]
+kind: centro-de-documentacao
+summary:
+  text: "A Comissão Pró-Indígenas do Acre (CPI-Acre) é uma organização da sociedade civil brasileira fundada em 1979, sem fins lucrativos, com sede em Rio Branco, capital do estado do Acre."
+  lang: pt
+  url: https://cpiacre.org.br/quem-somos/
+description: "A página de publicações reúne cerca de 370 itens, entre livros e cartilhas, informativos, jornais, cartazes, mapas, desenhos, podcasts e vídeos, com filtros por tipo. Boa parte dos livros foi escrita por professores indígenas Apurinã, Ashaninka, Jaminawa, Huni Kuin, Katukina, Manchineri, Shawãdawa e Yawanawa nos cursos de formação que a CPI-Acre mantém desde 1983, e cada página traz um link para baixar o PDF. Uma segunda coleção reúne relatórios, mapas, estudos e documentos sobre a fronteira Brasil-Peru e os povos isolados."
+site: https://cpiacre.org.br/
+collection: https://cpiacre.org.br/publicacoes/
+sections:
+  - label: Acervo Fronteira Brasil-Peru
+    url: https://cpiacre.org.br/acervo/
+    note: Pouco mais de 100 documentos em PDF de 2003 a 2021, entre relatórios, mapas, atas, cartas abertas e estudos sobre a faixa de fronteira e os povos em isolamento voluntário.
+place:
+  countries: [ BR ]
+  region: Acre
+  city: Rio Branco
+languages: [ pt ]
+types: [ publicacoes, mapas, documentos, audiovisual ]
+themes: [ indigena, territorio, linguas ]
+formats: [ pdf, imagem, audio, video ]
+size: "Cerca de 370 itens na página de publicações, contados na listagem."
+maintainers:
+  kind: ong
+  name: Comissão Pró-Indígenas do Acre (CPI-Acre)
+  note: "O acervo fica no Centro de Documentação e Pesquisa Indígena (CDPI), construído em 2007 no Centro de Formação dos Povos da Floresta, em Rio Branco. Segundo o site, guarda a documentação acumulada pela CPI-Acre em mais de quatro décadas, material de autoria dos índios do Acre (as primeiras publicações são de 1983) e o acervo do antropólogo Terri Valle de Aquino, um dos fundadores."
+  source: https://cpiacre.org.br/centro-de-documentacao-e-pesquisa-indigena/
+access:
+  level: abre-direto
+  note: Os PDFs das publicações se baixam sem cadastro. O acervo físico do CDPI, com biblioteca, fotos e gravações de áudio, não está todo online.
+sample:
+  title: Atlas Geográfico Indígena do Acre
+  url: https://cpiacre.org.br/publicacao-acervo/atlas-geografico-indigena-do-acre/
+  seen: "Página do atlas feito por professores indígenas de oito povos em cursos de geografia de 1993 a 1996, organizado por Renato Gavazzi e Márcia Spyer, com link \"Baixe o PDF\" que abre o livro completo (2ª edição, 1998)."
+sources:
+  - text: Página "Quem somos" da CPI-Acre
+    url: https://cpiacre.org.br/quem-somos/
+  - text: Página do Centro de Documentação e Pesquisa Indígena
+    url: https://cpiacre.org.br/centro-de-documentacao-e-pesquisa-indigena/
+checked_at: "2026-11-29"
+pending:
+  - Conferir se os itens das categorias Podcasts e Vídeos tocam no site ou só levam a plataformas externas.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: cpi-acre-cdpi.jpg
+  page: https://cpiacre.org.br/publicacoes/
+  width: 980
+  height: 665
+screen:
+  file: cpi-acre-cdpi-detail.jpg
+  page: https://cpiacre.org.br/publicacoes/
+  width: 1280
+  height: 875

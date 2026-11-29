@@ -1,0 +1,57 @@
+id: salas-de-cinema-de-sao-paulo
+name: Salas de Cinema de São Paulo
+status: publicado
+axes: [ territorio ]
+kind: acervo
+summary:
+  text: RESGATE HISTÓRICO DOS CINEMAS DE SÃO PAULO
+  lang: pt
+  url: https://www.cinemasdesp.com.br/
+description: "Uma página por sala de cinema da capital paulista, da Grande São Paulo, do litoral e do interior, das salas do centro aos cinemas de bairro como o Penha Palace e o Íris, de Itaquera. Cada sala traz endereço, data de inauguração, filme de estreia, número de lugares, donos e fotos da fachada e da plateia, com as fontes usadas. Um segundo blog reúne crônicas de frequentadores, anúncios de jornais antigos e conjuntos de fotos de colecionadores."
+site: https://www.cinemasdesp.com.br/
+collection: https://www.cinemasdesp2.com.br/
+sections:
+  - label: Blog de textos
+    url: https://www.cinemasdesp.com.br/
+    note: Crônicas e memórias de frequentadores, notícias de reaberturas e conjuntos de fotos como o acervo de Caio Quintino.
+place:
+  countries: [ BR ]
+  region: São Paulo
+  city: São Paulo
+languages: [ pt ]
+types: [ fotografia, documentos ]
+themes: [ cinema, cotidiano, periferias ]
+formats: [ imagem, texto ]
+maintainers:
+  kind: independente
+  name: Antonio Ricardo Soriano
+  note: "O blog foi criado e é administrado por Antonio Ricardo Soriano, segundo texto de Theo Gama publicado no próprio site. Luiz Carlos Pereira da Silva e João Luiz Vieira aparecem como principais colaboradores."
+  source: https://www.cinemasdesp.com.br/2026/02/a-cidade-e-os-cinemas.html
+access:
+  level: abre-direto
+care: "As fotos vêm de revistas como Acrópole e de coleções particulares; o site cita os fotógrafos e colecionadores numa lista geral, sem crédito em cada imagem."
+sample:
+  title: Penha Palace (São Paulo - SP)
+  url: https://www.cinemasdesp2.com.br/2015/12/penha-palace-sao-paulo-sp.html
+  seen: "A página dá endereço na Praça 8 de Setembro, inauguração em 21/11/1955, cerca de 2.300 lugares, os filmes da estreia e a mudança de nome para Penharama em 1968, com 11 imagens da sala."
+sources:
+  - text: Blog de textos, com a menção a Antonio Ricardo Soriano
+    url: https://www.cinemasdesp.com.br/2026/02/a-cidade-e-os-cinemas.html
+  - text: Blog com as páginas das salas e a lista de fontes
+    url: https://www.cinemasdesp2.com.br/
+checked_at: "2026-11-29"
+pending:
+  - O site não informa o ano de criação nem o total de salas cadastradas.
+  - A página do Íris (Itaquera) não tem foto da sala; nem todas as salas têm imagens.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: salas-de-cinema-de-sao-paulo.jpg
+  page: https://www.cinemasdesp2.com.br/
+  width: 980
+  height: 665
+screen:
+  file: salas-de-cinema-de-sao-paulo-detail.jpg
+  page: https://www.cinemasdesp2.com.br/
+  width: 1280
+  height: 875

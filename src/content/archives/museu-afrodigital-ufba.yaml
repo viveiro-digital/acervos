@@ -1,0 +1,65 @@
+id: museu-afrodigital-ufba
+name: Museu Afrodigital da UFBA
+short_name: Museu Afrodigital
+alternative_names:
+  - Museu Afro-Digital da Memória Africana e Afro-Brasileira
+status: rascunho
+axes: [ negra ]
+kind: museu
+summary:
+  text: Nosso acervo digital interativo oferece cópias digitais de documentos, depoimentos, fotografias históricas e busca promover o reconhecimento e preservação do patrimônio cultural africano e afro-brasileiro.
+  lang: pt
+  url: https://museuafrodigitalufba.org/
+description: "O repositório, em Tainacan, reúne cerca de 30 coleções: registros de pesquisadores estrangeiros na Bahia dos anos 1930 e 1940 (Ruth Landes, Lorenzo Turner, Melville Herskovits, Franklin Frazier, Donald Pierson), registros sobre escravidão em livros de notas de Feira de Santana, arquivos de capoeira de Jair Moura e de Mestre Nô, fotos do Quilombo Dom João, em São Francisco do Conde, e os registros anuais do Bembé feitos por Roque Boa Morte. Os itens têm ficha com identificador, datas, procedência e arquivo para baixar. Parte do material está espelhada no atlas AMIRA, da Universidade de Bayreuth."
+site: https://museuafrodigitalufba.org/
+collection: https://museuafrodigitalufba.org/colecoes
+sections:
+  - label: Acervo Pessoal de Mestre Nô
+    url: https://museuafrodigitalufba.org/acervo-pessoal-de-mestre-no/
+    note: 44 fotos, documentos e áudios de Mestre Nô e da Associação de Capoeira Angola Palmares da Bahia, incluindo rodas ao ar livre e diplomas.
+  - label: Lorenzo Turner, 1940-1941
+    url: https://museuafrodigitalufba.org/acervo-lorenzo-turner-1940-1941/
+    note: 121 itens do período em que o linguista Lorenzo Turner pesquisou na Bahia.
+  - label: Cativos do Sertão
+    url: https://museuafrodigitalufba.org/acervo-sertao-colecao/
+    note: 150 registros sobre escravidão nos livros de notas do Tabelionato do 1º Ofício de Feira de Santana, de projetos coordenados por Lucilene Reginaldo (UEFS).
+  - label: "Bembé: A festa dos olhos do Rei (2022)"
+    url: https://museuafrodigitalufba.org/bembe-a-festa-dos-olhos-do-rei-2022/
+    note: Registros de percurso do artista-pesquisador Roque Boa Morte sobre o Bembé; há uma coleção para cada ano de 2018 a 2022, a de 2022 com mais de 4 mil itens.
+place:
+  countries: [ BR ]
+  region: Bahia
+  city: Salvador
+languages: [ pt, en ]
+types: [ fotografia, documentos, som, historia-oral ]
+themes: [ matriz-africana, quilombola, cultura-popular, movimento-negro ]
+formats: [ imagem, audio, texto ]
+period:
+  start: 1835
+  end: 2022
+  note: "Os registros de Feira de Santana vêm de projetos sobre 1835 a 1885 e 1880 a 1940; as coleções fotográficas vão de Ruth Landes (1938) ao Bembé de 2022."
+size: "Pouco mais de 11 mil itens no repositório, segundo a contagem da plataforma; a maior parte são os registros do Bembé."
+maintainers:
+  kind: universidade
+  name: Centro de Estudos Afro-Orientais (CEAO), UFBA
+  note: Coordenado na UFBA por Livio Sansone e Jamile Borges, com bolsistas. Faz parte de uma rede de museus afrodigitais com estações na UFMA, UFPE, UERJ, UFRN e na Universidade de Coimbra, e tem apoio da FAPESB e do Cluster Africa Multiple, da Universidade de Bayreuth.
+  source: https://museuafrodigitalufba.org/o-museu/
+access:
+  level: abre-direto
+  note: As imagens abrem em tamanho maior e têm botão para baixar.
+care: As coleções do Bembé, de Ruth Landes e de Lorenzo Turner registram festas e pessoas de candomblé. O arquivo de Mestre Nô é um acervo pessoal, com documentos e fotos de alunos e rodas.
+sample:
+  title: Diploma emitido ao Mestre No pela Academia de Capoeira Angola
+  url: https://museuafrodigitalufba.org/acervo-pessoal-de-mestre-no/diploma-emitido-ao-mestre-no-pela-academia-de-capoeira-angola/
+  seen: Imagem do diploma (JPEG com opção de baixar) com ficha que indica emissão em 18 de setembro de 1964, dono Norival Moreira de Oliveira e afiliação à Associação de Capoeira Angola Palmares da Bahia.
+sources:
+  - text: Página "O Museu", com histórico, coordenação e parceiros
+    url: https://museuafrodigitalufba.org/o-museu/
+  - text: Lista de coleções
+    url: https://museuafrodigitalufba.org/colecoes
+checked_at: "2026-11-29"
+pending:
+  - Há coleções duplicadas na lista (Lorenzo Turner, Ruth Landes e Jair Moura aparecem duas vezes).
+  - Não ficou claro se os áudios de Lorenzo Turner tocam no site ou só as fotos e fichas.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"

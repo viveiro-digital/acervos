@@ -31,7 +31,6 @@ Atualizado em 29/11/2026. Para ver a lista tirada direto das entradas, rode
 ## Entradas sem captura de tela
 
 - Por cuidado com quem aparece nas imagens: ACEA (El Alto), Atitlán, LGBTQIA+ e HIV na Venezuela, Museu Virtual Origens, Museu Afro Digital do Maranhão, Museu das Remoções e Imagoteca do Paraguai.
-- Porque a fonte bloqueia navegadores automáticos: La Información (Bluefields), MUPI e El Archivo (Caracas).
 
 Para as demais pendências das entradas novas, rode `pnpm review`.
 
@@ -40,3 +39,10 @@ Para as demais pendências das entradas novas, rode `pnpm review`.
 - Enviar uma resposta de teste pelo formulário e confirmar que ela chega à caixa de respostas.
 - Testar a navegação por teclado e com VoiceOver no Safari. Os testes automáticos rodam só no Chromium.
 - Confirmar no relatório do GA4 que o evento `archive_open` aparece.
+
+## Estado em 29/11/2026 (para a próxima sessão)
+
+- 85 acervos publicados, 16 em rascunho. Rascunhos sem imagem: Facebook ou login cobrindo a página (Acervo Origens, Chanacomchana, Museu Afrodigital UFBA), banner de anúncio (Velhos Mestres), material ritual (Iyá Davina), sem cópia no Internet Archive (La Información).
+- Norte ainda fraco: nenhum site verificável achado para marabaixo, carimbó, cartazes de aparelhagem, Curiaú, Mazagão ou Bailique. Vale pedir indicações a quem é da região.
+- Regras: entrada publicada precisa de imagem; nunca contornar bloqueio anti-robô (usar Internet Archive); site com spam de cassino ou que expõe dados pessoais sai sem registro público; agentes em Sonnet com esforço médio.
+- Fluxo: `pnpm screenshots <id>` → revisar imagem → `pnpm check:data` → build → testes.

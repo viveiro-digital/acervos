@@ -1,0 +1,59 @@
+id: centro-de-memoria-queixadas
+name: Centro de Memória Queixadas – Sebastião Silva de Souza
+short_name: Centro de Memória Queixadas
+status: publicado
+axes: [ movimentos, territorio ]
+kind: centro-de-documentacao
+summary:
+  text: Registrar, preservar, difundir e fortalecer as memórias e histórias da Fábrica de Cimento Portland Perus, sob a ótica dos Queixadas — movimento organizado por trabalhadores e seus familiares
+  lang: pt
+  url: https://novo.cmqueixadas.com.br/quemsomos/
+description: "Guarda a memória da Companhia Brasileira de Cimento Portland Perus e da Greve dos Queixadas, que os operários da fábrica sustentaram de 1962 a 1969, e dos movimentos que vieram depois no bairro, como o Movimento pela Reapropriação da Fábrica de Cimento. O acervo online tem três coleções: Coleções e Fundos, com fotos e documentos descritos com código de referência, datas e entidades relacionadas; História Oral, com entrevistas em vídeo de antigos trabalhadores e familiares; e a Peruspédia, com verbetes sobre lugares e iniciativas de Perus. O centro foi fundado em 2022 e tem sede física em Perus, em São Paulo."
+site: https://novo.cmqueixadas.com.br/
+collection: https://novo.cmqueixadas.com.br/colecoes-e-fundos/
+sections:
+  - label: História Oral
+    url: https://novo.cmqueixadas.com.br/historia-oral/
+    note: Cerca de 50 entrevistas em vídeo com moradores, ex-operários da fábrica e suas famílias.
+  - label: Peruspédia
+    url: https://novo.cmqueixadas.com.br/peruspedia/
+    note: Verbetes sobre lugares, coletivos e iniciativas de Perus, como o Cursinho Popular Queixadas.
+place:
+  countries: [ BR ]
+  region: São Paulo
+  city: São Paulo
+languages: [ pt ]
+types: [ documentos, fotografia, historia-oral, audiovisual ]
+themes: [ trabalho, periferias ]
+formats: [ imagem, video, texto ]
+maintainers:
+  kind: comunitario
+  name: Centro de Memória Queixadas – Sebastião Silva de Souza
+  note: "Surgiu da mobilização do território de Perus, articulada pelo Movimento pela Reapropriação da Fábrica de Cimento com a Biblioteca Municipal Padre José de Anchieta, segundo o site. Leva o nome de Sebastião Silva de Souza, militante dos Queixadas, cujo fundo pessoal está no acervo."
+  source: https://novo.cmqueixadas.com.br/quemsomos/
+access:
+  level: abre-direto
+sample:
+  title: 1° Caramanchão Cultural
+  url: https://novo.cmqueixadas.com.br/colecoes-e-fundos/1-caramanchao-cultural-4/
+  seen: "O item abriu com a foto de Sebastião Silva de Souza discursando no 1° Caramanchão Cultural, em 6 de março de 2014, botão para baixar e descrição arquivística completa: código CMQ SSS 06 00036, fundo, entidades relacionadas e forma de incorporação por doação."
+sources:
+  - text: Página "Quem somos"
+    url: https://novo.cmqueixadas.com.br/quemsomos/
+  - text: Caso de uso do Centro de Memória Queixadas no site do Tainacan
+    url: https://tainacan.org/casos-de-uso/centro-de-memoria-queixadas/
+checked_at: "2026-11-29"
+pending:
+  - O endereço cmqueixadas.com.br redireciona para novo.cmqueixadas.com.br; não está claro se o subdomínio "novo" será o definitivo.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: centro-de-memoria-queixadas.jpg
+  page: https://novo.cmqueixadas.com.br/colecoes-e-fundos/
+  width: 980
+  height: 665
+screen:
+  file: centro-de-memoria-queixadas-detail.jpg
+  page: https://novo.cmqueixadas.com.br/colecoes-e-fundos/
+  width: 1280
+  height: 875

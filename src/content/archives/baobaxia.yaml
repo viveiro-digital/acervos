@@ -1,0 +1,67 @@
+id: baobaxia
+name: Baobáxia
+alternative_names:
+  - Baobáxia, na Rota dos Baobás
+status: publicado
+axes: [ negra, territorio ]
+kind: plataforma
+summary:
+  text: É um acervo comunitário distribuído. Cada comunidade guarda seus próprios saberes (fotos, vídeos, artigos, eventos, coleções) do jeito dela, formando um território digital comunitário.
+  lang: pt
+  url: https://baobaxia.net/pt-BR/sobre
+description: "Cada comunidade instala no próprio território uma mucua, um computador que guarda fotos, vídeos, áudios e textos e sincroniza com as outras pela internet, por rádio ou por pendrive; o acervo funciona também sem conexão. As mucuas se agrupam em galáxias e territórios, e as Raízes reúnem saberes em listas e histórias, como a linha do tempo da Casa de Cultura Tainã desde 1970. Na parte publicada online há gravações de sambadas de coco, festas, oficinas, documentários e registros do cotidiano de quilombos, aldeias e coletivos de periferia."
+site: https://baobaxia.net/pt-BR
+collection: https://baobaxia.net/pt-BR/busca
+sections:
+  - label: "Raiz: Casa de Cultura Tainã"
+    url: https://pirriera.mocambos.net/pt-BR/raizes/e2ec242c-ee94-42c3-bfd8-d970ecf993b7
+    note: História da casa de Campinas em fotos e vídeos, do Grupo Teatro Evolução (1970) à reinauguração como Ponto de Cultura (2005) e projetos posteriores, com 2h37 de vídeo.
+  - label: Raízes
+    url: https://pirriera.mocambos.net/pt-BR/raizes
+    note: Coleções montadas pelas comunidades, como a série de documentários Quilombo Brasil e álbuns de música, além de tutoriais para instalar uma mucua.
+  - label: Mucuas
+    url: https://pirriera.mocambos.net/pt-BR/mucuas
+    note: Lista dos nós da rede, com o nome de cada mucua e os saberes que ela guarda.
+place:
+  countries: [ BR ]
+languages: [ pt ]
+types: [ audiovisual, fotografia, som ]
+themes: [ quilombola, periferias, cultura-popular, indigena ]
+formats: [ video, imagem, audio, texto, visualizacao ]
+size: "7.539 saberes em 67 mucuas e 19 territórios, segundo a página de estatísticas da rede."
+maintainers:
+  kind: coletivo
+  name: NPDD (Núcleo de Pesquisa e Desenvolvimento Digital) da Rede Mocambos
+  note: Software livre (GPLv3) feito pelo NPDD, com participação principal da Casa de Cultura Tainã, quilombo urbano de Campinas e núcleo fundador da Rede Mocambos, e da Ocupação Cultural Mercado Sul, de Taguatinga (DF). Cada comunidade decide o que guarda e publica na sua mucua.
+  source: https://baobaxia.net/pt-BR/sobre
+access:
+  level: abre-direto
+  note: O acervo publicado online abre sem cadastro; parte das mucuas funciona só na rede local da comunidade e não aparece na internet.
+care: Os saberes são publicados pelas próprias comunidades e mostram pessoas, festas e territórios. A rede inclui comunidades indígenas e assentamentos, além de quilombos.
+sample:
+  title: "Raiz: Casa de Cultura Tainã, História da Casa desde 1989 até hoje"
+  url: https://pirriera.mocambos.net/pt-BR/raizes/e2ec242c-ee94-42c3-bfd8-d970ecf993b7
+  seen: Linha do tempo com foto do Grupo Teatro Evolução (1970), foto de TC e Toninha (1989), vídeo sobre as Bases de Apoio à Cultura (por volta de 2004) e vídeo da reinauguração da casa em 2005, com botão para tocar tudo em sequência.
+sources:
+  - text: Página "Sobre", com o funcionamento da rede e quem faz
+    url: https://baobaxia.net/pt-BR/sobre
+  - text: Página da Baobáxia no site da Rede Mocambos
+    url: https://mocambos.net/tambor/pt/baobaxia
+  - text: Estatísticas da rede
+    url: https://pirriera.mocambos.net/pt-BR/stats
+checked_at: "2026-11-29"
+pending:
+  - Os itens não mostram licença na página; o botão de baixar cita metadados de licença sem exibir o valor.
+  - O endereço de cada item muda conforme a mucua usada para navegar (baobaxia.net, pirriera.mocambos.net); não há um endereço fixo único.
+created_at: "2026-11-29"
+updated_at: "2026-11-29"
+cover:
+  file: baobaxia.jpg
+  page: https://baobaxia.net/pt-BR/busca
+  width: 980
+  height: 665
+screen:
+  file: baobaxia-detail.jpg
+  page: https://baobaxia.net/pt-BR/busca
+  width: 1280
+  height: 875
