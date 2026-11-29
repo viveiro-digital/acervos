@@ -13,7 +13,6 @@ Atualizado em 29/11/2026. Para ver a lista tirada direto das entradas, rode
 | Nova Cartografia Social da Amazônia | Confirmar quem decide sobre a curadoria e a manutenção da coleção digital. |
 | Terreiro do Gantois | O site só funciona em http. Publicar quando houver https. |
 | Cantigas do Jarê | O certificado https do site está vencido. Publicar quando for renovado. |
-| Forró em Vinil | Oferece o áudio dos discos para baixar sem declarar direitos. Decidir se o catálogo linka. |
 | Archivo Rialta | Abrir no navegador as revistas digitalizadas e uma cópia digital de expediente. |
 | El Topo Blindado | Abrir o PDF da amostra e conferir autoria e data. |
 | Archivo Chile (CEME) | Ler um PDF da amostra; o arquivo testado estava protegido. |

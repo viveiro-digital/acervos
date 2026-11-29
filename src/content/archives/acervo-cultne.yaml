@@ -4,7 +4,7 @@ status: publicado
 axes: [ negra, movimentos, som ]
 kind: acervo
 summary:
-  text: O Instituto Cultne é uma organização sem fins lucrativos dedicada à Memória e História da População Negra, tendo como base o seu extenso acervo de cultura e produção intelectual negra, criado a partir de 1980.
+  text: O Instituto Cultne é uma organização sem fins lucrativos dedicada à Memória e História da População Negra, tendo como base o seu extenso acervo de cultura e produção intelectual negra.
   lang: pt
   url: https://cultne.org.br/
 description: "O acervo junta as gravações de duas produtoras, Enúgbárijo Comunicações e Cor da Pele Produções: mais de duas mil horas de bailes, encontros, entrevistas e atos do movimento negro, sobretudo no Rio de Janeiro. A plataforma organiza os vídeos por tema (conteúdo bruto, documentários, jornalismo, música, religião) e os exibe com player do YouTube. Em 2023 a Câmara Municipal do Rio declarou a Cultne patrimônio cultural da cidade."
@@ -18,9 +18,6 @@ languages: [ pt ]
 types: [ audiovisual, historia-oral ]
 themes: [ movimento-negro, musica, matriz-africana, cultura-popular ]
 formats: [ video ]
-period:
-  start: 1979
-  note: "Segundo o site do Instituto Cultne."
 size: "Mais de duas mil horas de vídeo, segundo o site."
 maintainers:
   kind: ong
