@@ -30,7 +30,7 @@ Atualizado em 29/11/2026. Para ver a lista tirada direto das entradas, rode
 
 ## Entradas sem captura de tela
 
-- Por cuidado com quem aparece nas imagens: ACEA (El Alto), Atitlán, LGBTQIA+ e HIV na Venezuela, Mapeamento dos Terreiros de Salvador, Museu Virtual Origens, Museu Afro Digital do Maranhão, Museu das Remoções e Imagoteca do Paraguai.
+- Por cuidado com quem aparece nas imagens: ACEA (El Alto), Atitlán, LGBTQIA+ e HIV na Venezuela, Museu Virtual Origens, Museu Afro Digital do Maranhão, Museu das Remoções e Imagoteca do Paraguai.
 - Porque a fonte bloqueia navegadores automáticos: La Información (Bluefields), MUPI e El Archivo (Caracas).
 
 Para as demais pendências das entradas novas, rode `pnpm review`.
