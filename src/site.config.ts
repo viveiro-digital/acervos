@@ -16,11 +16,9 @@ export const siteConfig = {
   contactUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScd36uSvVGrMqDMPIS7kQ7NP8kD6Y-TvEVmO4k2Hz90jSF8bQ/viewform',
   contactEmail: 'bibliotecadezines@gmail.com',
   repoUrl: 'https://github.com/viveiro-digital/acervos' as string | null,
-  /** Ainda sem site institucional: o link aponta para o repositório de documentação. */
   viveiro: {
     name: 'Viveiro Digital',
-    url: 'https://github.com/viveiro-digital/docs',
-    provisional: true,
+    url: 'https://viveiro-digital.github.io/',
   },
 };
 

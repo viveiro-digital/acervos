@@ -22,4 +22,4 @@ pnpm dev
 Para sugerir um acervo ou editar uma entrada, veja [Como contribuir](CONTRIBUTING.md).
 O que ainda falta conferir está em [Pendências](TODO.md).
 
-Um projeto do [Viveiro Digital](https://viveiro-digital.github.io/recursos/).
+Um projeto do [Viveiro Digital](https://viveiro-digital.github.io/).

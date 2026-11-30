@@ -2,7 +2,7 @@
 
 Um catálogo de acervos digitais do Brasil e da América Latina, com foco em iniciativas independentes e em contato com suas comunidades, que oferecem um espaço digital para navegar e perambular pelos seus registros. O objetivo deste site é compilar e organizar alguns deles num único lugar, para facilitar a descoberta e o acesso.
 
-Um projeto do [Viveiro Digital](https://github.com/viveiro-digital/docs). O ponto de partida foi o [*Guia dos Arquivos que não Existem*](https://doi.org/10.11606/9788580891874), organizado por Giselle Beiguelman (FAU-USP, 2026).
+Um projeto do [Viveiro Digital](https://viveiro-digital.github.io/). O ponto de partida foi o [*Guia dos Arquivos que não Existem*](https://doi.org/10.11606/9788580891874), organizado por Giselle Beiguelman (FAU-USP, 2026).
 
 ## O que entra
 
